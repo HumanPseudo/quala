@@ -1,0 +1,29 @@
+{
+  "name": "@quala/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "build": "tsc --noEmit",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "cf-typegen": "wrangler types --env-interface CloudflareBindings",
+    "db:migrate:local": "wrangler d1 migrations apply quala-brio-db --local",
+    "corpus": "tsx scripts/build_corpus.ts"
+  },
+  "dependencies": {
+    "@hono/zod-validator": "0.9.1",
+    "fflate": "^0.8.3",
+    "hono": "4.13.23",
+    "unpdf": "^1.6.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.7",
+    "tsx": "^4.23.15",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2",
+    "wrangler": "4.169.0"
+  }
+}

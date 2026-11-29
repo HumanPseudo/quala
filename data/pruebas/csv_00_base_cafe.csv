@@ -1,0 +1,121 @@
+registro_id,mes,marca,region,canal,punto_venta_id,presentacion,unidades,venta_neta_cop
+CF00001,2025-07,Montaña,Caribe,Tienda propia,T-0001,Bolsa 500 g,200,3600000
+CF00002,2025-07,Montaña,Caribe,Tienda propia,T-0002,Caja x12 cápsulas,200,4800000
+CF00003,2025-07,Montaña,Caribe,Supermercado,T-0003,Bolsa 500 g,200,3600000
+CF00004,2025-07,Montaña,Caribe,Supermercado,T-0004,Caja x12 cápsulas,200,4800000
+CF00005,2025-07,Montaña,Bogotá,Tienda propia,T-0005,Bolsa 500 g,200,3600000
+CF00006,2025-07,Montaña,Bogotá,Tienda propia,T-0006,Caja x12 cápsulas,200,4800000
+CF00007,2025-07,Montaña,Bogotá,Supermercado,T-0007,Bolsa 500 g,200,3600000
+CF00008,2025-07,Montaña,Bogotá,Supermercado,T-0008,Caja x12 cápsulas,200,4800000
+CF00009,2025-07,Montaña,Andina,Tienda propia,T-0009,Bolsa 500 g,200,3600000
+CF00010,2025-07,Montaña,Andina,Tienda propia,T-0010,Caja x12 cápsulas,200,4800000
+CF00011,2025-07,Montaña,Andina,Supermercado,T-0011,Bolsa 500 g,200,3600000
+CF00012,2025-07,Montaña,Andina,Supermercado,T-0012,Caja x12 cápsulas,200,4800000
+CF00013,2025-07,Montaña,Pacífico,Tienda propia,T-0013,Bolsa 500 g,200,3600000
+CF00014,2025-07,Montaña,Pacífico,Tienda propia,T-0014,Caja x12 cápsulas,200,4800000
+CF00015,2025-07,Montaña,Pacífico,Supermercado,T-0015,Bolsa 500 g,200,3600000
+CF00016,2025-07,Montaña,Pacífico,Supermercado,T-0016,Caja x12 cápsulas,200,4800000
+CF00017,2025-07,Montaña,Valle,Tienda propia,T-0017,Bolsa 500 g,200,3600000
+CF00018,2025-07,Montaña,Valle,Tienda propia,T-0018,Caja x12 cápsulas,200,4800000
+CF00019,2025-07,Montaña,Valle,Supermercado,T-0019,Bolsa 500 g,200,3600000
+CF00020,2025-07,Montaña,Valle,Supermercado,T-0020,Caja x12 cápsulas,200,4800000
+CF00021,2025-08,Montaña,Caribe,Tienda propia,T-0021,Bolsa 500 g,200,3600000
+CF00022,2025-08,Montaña,Caribe,Tienda propia,T-0022,Caja x12 cápsulas,200,4800000
+CF00023,2025-08,Montaña,Caribe,Supermercado,T-0023,Bolsa 500 g,200,3600000
+CF00024,2025-08,Montaña,Caribe,Supermercado,T-0024,Caja x12 cápsulas,200,4800000
+CF00025,2025-08,Montaña,Bogotá,Tienda propia,T-0025,Bolsa 500 g,200,3600000
+CF00026,2025-08,Montaña,Bogotá,Tienda propia,T-0026,Caja x12 cápsulas,200,4800000
+CF00027,2025-08,Montaña,Bogotá,Supermercado,T-0027,Bolsa 500 g,200,3600000
+CF00028,2025-08,Montaña,Bogotá,Supermercado,T-0028,Caja x12 cápsulas,200,4800000
+CF00029,2025-08,Montaña,Andina,Tienda propia,T-0029,Bolsa 500 g,200,3600000
+CF00030,2025-08,Montaña,Andina,Tienda propia,T-0030,Caja x12 cápsulas,200,4800000
+CF00031,2025-08,Montaña,Andina,Supermercado,T-0031,Bolsa 500 g,200,3600000
+CF00032,2025-08,Montaña,Andina,Supermercado,T-0032,Caja x12 cápsulas,200,4800000
+CF00033,2025-08,Montaña,Pacífico,Tienda propia,T-0033,Bolsa 500 g,200,3600000
+CF00034,2025-08,Montaña,Pacífico,Tienda propia,T-0034,Caja x12 cápsulas,200,4800000
+CF00035,2025-08,Montaña,Pacífico,Supermercado,T-0035,Bolsa 500 g,200,3600000
+CF00036,2025-08,Montaña,Pacífico,Supermercado,T-0036,Caja x12 cápsulas,200,4800000
+CF00037,2025-08,Montaña,Valle,Tienda propia,T-0037,Bolsa 500 g,200,3600000
+CF00038,2025-08,Montaña,Valle,Tienda propia,T-0038,Caja x12 cápsulas,200,4800000
+CF00039,2025-08,Montaña,Valle,Supermercado,T-0039,Bolsa 500 g,200,3600000
+CF00040,2025-08,Montaña,Valle,Supermercado,T-0040,Caja x12 cápsulas,200,4800000
+CF00041,2025-09,Montaña,Caribe,Tienda propia,T-0041,Bolsa 500 g,200,3600000
+CF00042,2025-09,Montaña,Caribe,Tienda propia,T-0042,Caja x12 cápsulas,200,4800000
+CF00043,2025-09,Montaña,Caribe,Supermercado,T-0043,Bolsa 500 g,200,3600000
+CF00044,2025-09,Montaña,Caribe,Supermercado,T-0044,Caja x12 cápsulas,200,4800000
+CF00045,2025-09,Montaña,Bogotá,Tienda propia,T-0045,Bolsa 500 g,200,3600000
+CF00046,2025-09,Montaña,Bogotá,Tienda propia,T-0046,Caja x12 cápsulas,200,4800000
+CF00047,2025-09,Montaña,Bogotá,Supermercado,T-0047,Bolsa 500 g,200,3600000
+CF00048,2025-09,Montaña,Bogotá,Supermercado,T-0048,Caja x12 cápsulas,200,4800000
+CF00049,2025-09,Montaña,Andina,Tienda propia,T-0049,Bolsa 500 g,200,3600000
+CF00050,2025-09,Montaña,Andina,Tienda propia,T-0050,Caja x12 cápsulas,200,4800000
+CF00051,2025-09,Montaña,Andina,Supermercado,T-0051,Bolsa 500 g,200,3600000
+CF00052,2025-09,Montaña,Andina,Supermercado,T-0052,Caja x12 cápsulas,200,4800000
+CF00053,2025-09,Montaña,Pacífico,Tienda propia,T-0053,Bolsa 500 g,200,3600000
+CF00054,2025-09,Montaña,Pacífico,Tienda propia,T-0054,Caja x12 cápsulas,200,4800000
+CF00055,2025-09,Montaña,Pacífico,Supermercado,T-0055,Bolsa 500 g,200,3600000
+CF00056,2025-09,Montaña,Pacífico,Supermercado,T-0056,Caja x12 cápsulas,200,4800000
+CF00057,2025-09,Montaña,Valle,Tienda propia,T-0057,Bolsa 500 g,200,3600000
+CF00058,2025-09,Montaña,Valle,Tienda propia,T-0058,Caja x12 cápsulas,200,4800000
+CF00059,2025-09,Montaña,Valle,Supermercado,T-0059,Bolsa 500 g,200,3600000
+CF00060,2025-09,Montaña,Valle,Supermercado,T-0060,Caja x12 cápsulas,200,4800000
+CF00061,2025-10,Montaña,Caribe,Tienda propia,T-0061,Bolsa 500 g,140,2520000
+CF00062,2025-10,Montaña,Caribe,Tienda propia,T-0062,Caja x12 cápsulas,140,3360000
+CF00063,2025-10,Montaña,Caribe,Supermercado,T-0063,Bolsa 500 g,140,2520000
+CF00064,2025-10,Montaña,Caribe,Supermercado,T-0064,Caja x12 cápsulas,140,3360000
+CF00065,2025-10,Montaña,Bogotá,Tienda propia,T-0065,Bolsa 500 g,180,3240000
+CF00066,2025-10,Montaña,Bogotá,Tienda propia,T-0066,Caja x12 cápsulas,180,4320000
+CF00067,2025-10,Montaña,Bogotá,Supermercado,T-0067,Bolsa 500 g,180,3240000
+CF00068,2025-10,Montaña,Bogotá,Supermercado,T-0068,Caja x12 cápsulas,180,4320000
+CF00069,2025-10,Montaña,Andina,Tienda propia,T-0069,Bolsa 500 g,184,3312000
+CF00070,2025-10,Montaña,Andina,Tienda propia,T-0070,Caja x12 cápsulas,184,4416000
+CF00071,2025-10,Montaña,Andina,Supermercado,T-0071,Bolsa 500 g,184,3312000
+CF00072,2025-10,Montaña,Andina,Supermercado,T-0072,Caja x12 cápsulas,184,4416000
+CF00073,2025-10,Montaña,Pacífico,Tienda propia,T-0073,Bolsa 500 g,190,3420000
+CF00074,2025-10,Montaña,Pacífico,Tienda propia,T-0074,Caja x12 cápsulas,190,4560000
+CF00075,2025-10,Montaña,Pacífico,Supermercado,T-0075,Bolsa 500 g,190,3420000
+CF00076,2025-10,Montaña,Pacífico,Supermercado,T-0076,Caja x12 cápsulas,190,4560000
+CF00077,2025-10,Montaña,Valle,Tienda propia,T-0077,Bolsa 500 g,210,3780000
+CF00078,2025-10,Montaña,Valle,Tienda propia,T-0078,Caja x12 cápsulas,210,5040000
+CF00079,2025-10,Montaña,Valle,Supermercado,T-0079,Bolsa 500 g,210,3780000
+CF00080,2025-10,Montaña,Valle,Supermercado,T-0080,Caja x12 cápsulas,210,5040000
+CF00081,2025-11,Montaña,Caribe,Tienda propia,T-0081,Bolsa 500 g,140,2520000
+CF00082,2025-11,Montaña,Caribe,Tienda propia,T-0082,Caja x12 cápsulas,140,3360000
+CF00083,2025-11,Montaña,Caribe,Supermercado,T-0083,Bolsa 500 g,140,2520000
+CF00084,2025-11,Montaña,Caribe,Supermercado,T-0084,Caja x12 cápsulas,140,3360000
+CF00085,2025-11,Montaña,Bogotá,Tienda propia,T-0085,Bolsa 500 g,180,3240000
+CF00086,2025-11,Montaña,Bogotá,Tienda propia,T-0086,Caja x12 cápsulas,180,4320000
+CF00087,2025-11,Montaña,Bogotá,Supermercado,T-0087,Bolsa 500 g,180,3240000
+CF00088,2025-11,Montaña,Bogotá,Supermercado,T-0088,Caja x12 cápsulas,180,4320000
+CF00089,2025-11,Montaña,Andina,Tienda propia,T-0089,Bolsa 500 g,184,3312000
+CF00090,2025-11,Montaña,Andina,Tienda propia,T-0090,Caja x12 cápsulas,184,4416000
+CF00091,2025-11,Montaña,Andina,Supermercado,T-0091,Bolsa 500 g,184,3312000
+CF00092,2025-11,Montaña,Andina,Supermercado,T-0092,Caja x12 cápsulas,184,4416000
+CF00093,2025-11,Montaña,Pacífico,Tienda propia,T-0093,Bolsa 500 g,190,3420000
+CF00094,2025-11,Montaña,Pacífico,Tienda propia,T-0094,Caja x12 cápsulas,190,4560000
+CF00095,2025-11,Montaña,Pacífico,Supermercado,T-0095,Bolsa 500 g,190,3420000
+CF00096,2025-11,Montaña,Pacífico,Supermercado,T-0096,Caja x12 cápsulas,190,4560000
+CF00097,2025-11,Montaña,Valle,Tienda propia,T-0097,Bolsa 500 g,210,3780000
+CF00098,2025-11,Montaña,Valle,Tienda propia,T-0098,Caja x12 cápsulas,210,5040000
+CF00099,2025-11,Montaña,Valle,Supermercado,T-0099,Bolsa 500 g,210,3780000
+CF00100,2025-11,Montaña,Valle,Supermercado,T-0100,Caja x12 cápsulas,210,5040000
+CF00101,2025-12,Montaña,Caribe,Tienda propia,T-0101,Bolsa 500 g,140,2520000
+CF00102,2025-12,Montaña,Caribe,Tienda propia,T-0102,Caja x12 cápsulas,140,3360000
+CF00103,2025-12,Montaña,Caribe,Supermercado,T-0103,Bolsa 500 g,140,2520000
+CF00104,2025-12,Montaña,Caribe,Supermercado,T-0104,Caja x12 cápsulas,140,3360000
+CF00105,2025-12,Montaña,Bogotá,Tienda propia,T-0105,Bolsa 500 g,180,3240000
+CF00106,2025-12,Montaña,Bogotá,Tienda propia,T-0106,Caja x12 cápsulas,180,4320000
+CF00107,2025-12,Montaña,Bogotá,Supermercado,T-0107,Bolsa 500 g,180,3240000
+CF00108,2025-12,Montaña,Bogotá,Supermercado,T-0108,Caja x12 cápsulas,180,4320000
+CF00109,2025-12,Montaña,Andina,Tienda propia,T-0109,Bolsa 500 g,184,3312000
+CF00110,2025-12,Montaña,Andina,Tienda propia,T-0110,Caja x12 cápsulas,184,4416000
+CF00111,2025-12,Montaña,Andina,Supermercado,T-0111,Bolsa 500 g,184,3312000
+CF00112,2025-12,Montaña,Andina,Supermercado,T-0112,Caja x12 cápsulas,184,4416000
+CF00113,2025-12,Montaña,Pacífico,Tienda propia,T-0113,Bolsa 500 g,190,3420000
+CF00114,2025-12,Montaña,Pacífico,Tienda propia,T-0114,Caja x12 cápsulas,190,4560000
+CF00115,2025-12,Montaña,Pacífico,Supermercado,T-0115,Bolsa 500 g,190,3420000
+CF00116,2025-12,Montaña,Pacífico,Supermercado,T-0116,Caja x12 cápsulas,190,4560000
+CF00117,2025-12,Montaña,Valle,Tienda propia,T-0117,Bolsa 500 g,210,3780000
+CF00118,2025-12,Montaña,Valle,Tienda propia,T-0118,Caja x12 cápsulas,210,5040000
+CF00119,2025-12,Montaña,Valle,Supermercado,T-0119,Bolsa 500 g,210,3780000
+CF00120,2025-12,Montaña,Valle,Supermercado,T-0120,Caja x12 cápsulas,210,5040000

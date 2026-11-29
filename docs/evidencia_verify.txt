@@ -1,0 +1,92 @@
+Evidencia de ejecución — 2026-11-29. Comando: npm run verify (salida íntegra, exit 0).
+
+
+> quala-brio@0.1.0 verify
+> npm run prepare:data && npm run lint && npm run typecheck && npm test && npm run build && npm run audit
+
+
+> quala-brio@0.1.0 prepare:data
+> python3 scripts/prepare_data.py && npm run corpus -w @quala/api
+
+OK: 4000 filas, CSV 05a505ecdee7…
+
+> @quala/api@0.1.0 corpus
+> tsx scripts/build_corpus.ts
+
+01_Contexto_Negocio.md: 23 fragmentos (CN)
+03_Investigacion_Consumidor.pdf: 28 fragmentos (IC)
+04_Observaciones_Canales.docx: 29 fragmentos (OC)
+05_Reporte_Comercial.pdf: 18 fragmentos (RC)
+OK: 4 documentos, 98 fragmentos, 1 bloqueados
+
+> quala-brio@0.1.0 lint
+> biome lint
+
+Checked 49 files in 46ms. No fixes applied.
+
+> quala-brio@0.1.0 typecheck
+> npm run typecheck -w @quala/api && npm run typecheck -w @quala/web
+
+
+> @quala/api@0.1.0 typecheck
+> tsc --noEmit
+
+
+> @quala/web@0.1.0 typecheck
+> astro check
+
+00:27:04 [types] Generated 55ms
+00:27:04 [check] Getting diagnostics for Astro files in /home/human/Dev/quala/apps/web...
+Result (5 files): 
+- 0 errors
+- 0 warnings
+- 0 hints
+
+
+> quala-brio@0.1.0 test
+> npm run test -w @quala/api
+
+
+> @quala/api@0.1.0 test
+> vitest run
+
+
+ RUN  v5.1.2 /home/human/Dev/quala/apps/api
+
+
+ Test Files  16 passed (16)
+      Tests  176 passed | 1 expected fail (177)
+   Start at  00:27:07
+   Duration  2.41s (tests 59%, import 37%, transform 3%, worker 1%)
+
+
+> quala-brio@0.1.0 build
+> npm run build -w @quala/web
+
+
+> @quala/web@0.1.0 build
+> astro build
+
+00:27:10 [types] Generated 40ms
+00:27:10 [build] output: "static"
+00:27:10 [build] mode: "static"
+00:27:10 [build] directory: /home/human/Dev/quala/apps/web/dist/
+00:27:10 [build] Collecting build info...
+00:27:10 [build] ✓ Completed in 59ms.
+00:27:10 [build] Building static entrypoints...
+00:27:10 [vite] ✓ built in 183ms
+00:27:10 [vite] ✓ built in 40ms
+00:27:10 [build] Rearranging server assets...
+
+ generating static routes 
+00:27:10   ├─ /index.html (+10ms) 
+00:27:10 ✓ Completed in 22ms.
+
+00:27:10 [build] ✓ Completed in 287ms.
+00:27:10 [build] 1 page(s) built in 349ms
+00:27:10 [build] Complete!
+
+> quala-brio@0.1.0 audit
+> npm audit --audit-level=moderate
+
+found 0 vulnerabilities

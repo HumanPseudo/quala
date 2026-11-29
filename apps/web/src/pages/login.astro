@@ -1,0 +1,53 @@
+---
+import "@fontsource/lato/400.css";
+import "@fontsource/lato/700.css";
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Ingresar · Analista verificable</title>
+  </head>
+  <body>
+    <header class="topbar"><strong>Analista verificable</strong></header>
+    <main>
+      <form id="login-form" class="card" novalidate>
+        <h1>Ingresar</h1>
+        <p class="lead">Escribe tu usuario y contraseña.</p>
+        <label>
+          <span>Usuario</span>
+          <input id="username" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="64" required autofocus />
+        </label>
+        <label>
+          <span>Contraseña</span>
+          <input id="password" name="password" type="password" autocomplete="current-password" maxlength="256" required />
+        </label>
+        <p id="login-error" class="error" role="alert" hidden></p>
+        <button id="login-button" type="submit">Ingresar</button>
+      </form>
+    </main>
+
+    <script src="../scripts/login.ts"></script>
+
+    <style is:global>
+      * { box-sizing: border-box; }
+      [hidden] { display: none !important; }
+      body { margin: 0; min-height: 100vh; background: #f3f3f3; color: #1d2733; font: 400 15px/1.55 "Lato", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+      .topbar { height: 56px; display: flex; align-items: center; padding: 0 20px; background: #1b62a9; color: #fff; font-size: 17px; }
+      main { display: grid; place-items: center; padding: 72px 16px; }
+      .card { width: min(380px, 100%); background: #fff; border: 1px solid #dde2e8; border-radius: 12px; padding: 32px 28px; display: grid; gap: 16px; box-shadow: 0 1px 2px rgb(6 66 107 / 6%); }
+      h1 { margin: 0; font-size: 24px; color: #06426b; }
+      .lead { margin: -8px 0 4px; color: #5b6672; font-size: 14px; }
+      label { display: grid; gap: 6px; font-weight: 700; font-size: 14px; }
+      input { font: inherit; font-weight: 400; padding: 10px 12px; border: 1px solid #c4ccd5; border-radius: 8px; background: #fff; color: inherit; }
+      input:focus-visible { outline: 2px solid #1b62a9; outline-offset: 1px; border-color: #1b62a9; }
+      button { font: inherit; font-weight: 700; padding: 11px 14px; border: 0; border-radius: 8px; background: #1b62a9; color: #fff; cursor: pointer; }
+      button:hover:not(:disabled) { background: #06426b; }
+      button:disabled { opacity: 0.7; cursor: progress; }
+      .error { margin: 0; padding: 8px 12px; border-radius: 8px; background: #fbeae8; color: #b42318; font-size: 14px; }
+    </style>
+  </body>
+</html>

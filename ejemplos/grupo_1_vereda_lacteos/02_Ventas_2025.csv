@@ -1,0 +1,1809 @@
+﻿registro_id,mes,marca,region,canal,punto_venta_id,presentacion,unidades,venta_neta_cop
+VL00001,2025-01,Alba,Caribe,Tradicional,C-T-001,Individual,194,770900
+VL00002,2025-01,Alba,Caribe,Tradicional,C-T-002,Individual,266,1127500
+VL00003,2025-01,Alba,Caribe,Tradicional,C-T-003,Individual,271,1160600
+VL00004,2025-01,Alba,Caribe,Tradicional,C-T-001,Familiar,253,3042600
+VL00005,2025-01,Alba,Caribe,Tradicional,C-T-002,Familiar,242,2862600
+VL00006,2025-01,Alba,Caribe,Tradicional,C-T-003,Familiar,276,3258200
+VL00007,2025-01,Alba,Caribe,Moderno,C-M-001,Individual,302,1308900
+VL00008,2025-01,Alba,Caribe,Moderno,C-M-002,Individual,193,837600
+VL00009,2025-01,Alba,Caribe,Moderno,C-M-003,Individual,201,854100
+VL00010,2025-01,Alba,Caribe,Moderno,C-M-001,Familiar,278,3124700
+VL00011,2025-01,Alba,Caribe,Moderno,C-M-002,Familiar,266,3199900
+VL00012,2025-01,Alba,Caribe,Moderno,C-M-003,Familiar,329,3929500
+VL00013,2025-01,Alba,Centro,Tradicional,C-T-001,Individual,579,2392500
+VL00014,2025-01,Alba,Centro,Tradicional,C-T-002,Individual,918,4039000
+VL00015,2025-01,Alba,Centro,Tradicional,C-T-003,Individual,678,2739900
+VL00016,2025-01,Alba,Centro,Tradicional,C-T-001,Familiar,819,9146100
+VL00017,2025-01,Alba,Centro,Tradicional,C-T-002,Familiar,588,6897900
+VL00018,2025-01,Alba,Centro,Tradicional,C-T-003,Familiar,900,10175800
+VL00019,2025-01,Alba,Centro,Moderno,C-M-001,Individual,780,3102900
+VL00020,2025-01,Alba,Centro,Moderno,C-M-002,Individual,825,3553700
+VL00021,2025-01,Alba,Centro,Moderno,C-M-003,Individual,975,3968400
+VL00022,2025-01,Alba,Centro,Moderno,C-M-001,Familiar,777,8555400
+VL00023,2025-01,Alba,Centro,Moderno,C-M-002,Familiar,1020,11417400
+VL00024,2025-01,Alba,Centro,Moderno,C-M-003,Familiar,564,7078000
+VL00025,2025-01,Alba,Centro Oriente,Tradicional,CO-T-001,Individual,185,793300
+VL00026,2025-01,Alba,Centro Oriente,Tradicional,CO-T-002,Individual,233,974000
+VL00027,2025-01,Alba,Centro Oriente,Tradicional,CO-T-003,Individual,233,917700
+VL00028,2025-01,Alba,Centro Oriente,Tradicional,CO-T-001,Familiar,218,2414200
+VL00029,2025-01,Alba,Centro Oriente,Tradicional,CO-T-002,Familiar,195,2414700
+VL00030,2025-01,Alba,Centro Oriente,Tradicional,CO-T-003,Familiar,236,2783600
+VL00031,2025-01,Alba,Centro Oriente,Moderno,CO-M-001,Individual,207,889600
+VL00032,2025-01,Alba,Centro Oriente,Moderno,CO-M-002,Individual,334,1407400
+VL00033,2025-01,Alba,Centro Oriente,Moderno,CO-M-003,Individual,220,886900
+VL00034,2025-01,Alba,Centro Oriente,Moderno,CO-M-001,Familiar,200,2307700
+VL00035,2025-01,Alba,Centro Oriente,Moderno,CO-M-002,Familiar,333,3751000
+VL00036,2025-01,Alba,Centro Oriente,Moderno,CO-M-003,Familiar,281,3377200
+VL00037,2025-01,Alba,Antioquia,Tradicional,A-T-001,Individual,346,1385200
+VL00038,2025-01,Alba,Antioquia,Tradicional,A-T-002,Individual,333,1357400
+VL00039,2025-01,Alba,Antioquia,Tradicional,A-T-003,Individual,392,1667000
+VL00040,2025-01,Alba,Antioquia,Tradicional,A-T-001,Familiar,273,3278900
+VL00041,2025-01,Alba,Antioquia,Tradicional,A-T-002,Familiar,372,4639400
+VL00042,2025-01,Alba,Antioquia,Tradicional,A-T-003,Familiar,305,3657900
+VL00043,2025-01,Alba,Antioquia,Moderno,A-M-001,Individual,435,1807200
+VL00044,2025-01,Alba,Antioquia,Moderno,A-M-002,Individual,455,1992300
+VL00045,2025-01,Alba,Antioquia,Moderno,A-M-003,Individual,414,1635900
+VL00046,2025-01,Alba,Antioquia,Moderno,A-M-001,Familiar,469,5382100
+VL00047,2025-01,Alba,Antioquia,Moderno,A-M-002,Familiar,364,4287300
+VL00048,2025-01,Alba,Antioquia,Moderno,A-M-003,Familiar,403,4637200
+VL00049,2025-01,Alba,Pacífico,Tradicional,P-T-001,Individual,65,283400
+VL00050,2025-01,Alba,Pacífico,Tradicional,P-T-002,Individual,71,295300
+VL00051,2025-01,Alba,Pacífico,Tradicional,P-T-003,Individual,84,349600
+VL00052,2025-01,Alba,Pacífico,Tradicional,P-T-001,Familiar,78,949800
+VL00053,2025-01,Alba,Pacífico,Tradicional,P-T-002,Familiar,91,1134900
+VL00054,2025-01,Alba,Pacífico,Tradicional,P-T-003,Familiar,102,1180800
+VL00055,2025-01,Alba,Pacífico,Moderno,P-M-001,Individual,79,313500
+VL00056,2025-01,Alba,Pacífico,Moderno,P-M-002,Individual,80,331800
+VL00057,2025-01,Alba,Pacífico,Moderno,P-M-003,Individual,86,350800
+VL00058,2025-01,Alba,Pacífico,Moderno,P-M-001,Familiar,109,1302000
+VL00059,2025-01,Alba,Pacífico,Moderno,P-M-002,Familiar,117,1313700
+VL00060,2025-01,Alba,Pacífico,Moderno,P-M-003,Familiar,82,954900
+VL00061,2025-01,Peña,Caribe,Tradicional,C-T-001,Individual,339,1490300
+VL00062,2025-01,Peña,Caribe,Tradicional,C-T-002,Individual,326,1449200
+VL00063,2025-01,Peña,Caribe,Tradicional,C-T-003,Individual,212,938600
+VL00064,2025-01,Peña,Caribe,Tradicional,C-T-001,Familiar,183,2138100
+VL00065,2025-01,Peña,Caribe,Tradicional,C-T-002,Familiar,320,3557000
+VL00066,2025-01,Peña,Caribe,Tradicional,C-T-003,Familiar,228,2504000
+VL00067,2025-01,Peña,Caribe,Moderno,C-M-001,Individual,335,1388900
+VL00068,2025-01,Peña,Caribe,Moderno,C-M-002,Individual,333,1330800
+VL00069,2025-01,Peña,Caribe,Moderno,C-M-003,Individual,312,1341400
+VL00070,2025-01,Peña,Caribe,Moderno,C-M-001,Familiar,193,2243900
+VL00071,2025-01,Peña,Caribe,Moderno,C-M-002,Familiar,189,2101600
+VL00072,2025-01,Peña,Caribe,Moderno,C-M-003,Familiar,199,2349000
+VL00073,2025-01,Peña,Centro,Tradicional,C-T-001,Individual,189,767400
+VL00074,2025-01,Peña,Centro,Tradicional,C-T-002,Individual,266,1180200
+VL00075,2025-01,Peña,Centro,Tradicional,C-T-003,Individual,336,1490200
+VL00076,2025-01,Peña,Centro,Tradicional,C-T-001,Familiar,232,2570900
+VL00077,2025-01,Peña,Centro,Tradicional,C-T-002,Familiar,310,3411300
+VL00078,2025-01,Peña,Centro,Tradicional,C-T-003,Familiar,262,2972500
+VL00079,2025-01,Peña,Centro,Moderno,C-M-001,Individual,280,1235000
+VL00080,2025-01,Peña,Centro,Moderno,C-M-002,Individual,299,1240000
+VL00081,2025-01,Peña,Centro,Moderno,C-M-003,Individual,264,1154000
+VL00082,2025-01,Peña,Centro,Moderno,C-M-001,Familiar,307,3402900
+VL00083,2025-01,Peña,Centro,Moderno,C-M-002,Familiar,200,2496600
+VL00084,2025-01,Peña,Centro,Moderno,C-M-003,Familiar,292,3331200
+VL00085,2025-01,Peña,Centro Oriente,Tradicional,CO-T-001,Individual,250,1114000
+VL00086,2025-01,Peña,Centro Oriente,Tradicional,CO-T-002,Individual,339,1402100
+VL00087,2025-01,Peña,Centro Oriente,Tradicional,CO-T-003,Individual,184,723400
+VL00088,2025-01,Peña,Centro Oriente,Tradicional,CO-T-001,Familiar,202,2316100
+VL00089,2025-01,Peña,Centro Oriente,Tradicional,CO-T-002,Familiar,267,2978500
+VL00090,2025-01,Peña,Centro Oriente,Tradicional,CO-T-003,Familiar,301,3630000
+VL00091,2025-01,Peña,Centro Oriente,Moderno,CO-M-001,Individual,220,962200
+VL00092,2025-01,Peña,Centro Oriente,Moderno,CO-M-002,Individual,299,1228600
+VL00093,2025-01,Peña,Centro Oriente,Moderno,CO-M-003,Individual,294,1170300
+VL00094,2025-01,Peña,Centro Oriente,Moderno,CO-M-001,Familiar,181,2275500
+VL00095,2025-01,Peña,Centro Oriente,Moderno,CO-M-002,Familiar,334,3957800
+VL00096,2025-01,Peña,Centro Oriente,Moderno,CO-M-003,Familiar,310,3497400
+VL00097,2025-01,Peña,Antioquia,Tradicional,A-T-001,Individual,276,1136700
+VL00098,2025-01,Peña,Antioquia,Tradicional,A-T-002,Individual,250,989300
+VL00099,2025-01,Peña,Antioquia,Tradicional,A-T-003,Individual,327,1353500
+VL00100,2025-01,Peña,Antioquia,Tradicional,A-T-001,Familiar,223,2741500
+VL00101,2025-01,Peña,Antioquia,Tradicional,A-T-002,Familiar,202,2488900
+VL00102,2025-01,Peña,Antioquia,Tradicional,A-T-003,Familiar,246,3013800
+VL00103,2025-01,Peña,Antioquia,Moderno,A-M-001,Individual,319,1362400
+VL00104,2025-01,Peña,Antioquia,Moderno,A-M-002,Individual,288,1202000
+VL00105,2025-01,Peña,Antioquia,Moderno,A-M-003,Individual,255,1057900
+VL00106,2025-01,Peña,Antioquia,Moderno,A-M-001,Familiar,220,2746900
+VL00107,2025-01,Peña,Antioquia,Moderno,A-M-002,Familiar,245,2793700
+VL00108,2025-01,Peña,Antioquia,Moderno,A-M-003,Familiar,202,2389100
+VL00109,2025-01,Peña,Pacífico,Tradicional,P-T-001,Individual,201,785900
+VL00110,2025-01,Peña,Pacífico,Tradicional,P-T-002,Individual,238,945100
+VL00111,2025-01,Peña,Pacífico,Tradicional,P-T-003,Individual,225,991200
+VL00112,2025-01,Peña,Pacífico,Tradicional,P-T-001,Familiar,306,3573700
+VL00113,2025-01,Peña,Pacífico,Tradicional,P-T-002,Familiar,279,3260600
+VL00114,2025-01,Peña,Pacífico,Tradicional,P-T-003,Familiar,232,2548900
+VL00115,2025-01,Peña,Pacífico,Moderno,P-M-001,Individual,213,896100
+VL00116,2025-01,Peña,Pacífico,Moderno,P-M-002,Individual,244,1077900
+VL00117,2025-01,Peña,Pacífico,Moderno,P-M-003,Individual,332,1336100
+VL00118,2025-01,Peña,Pacífico,Moderno,P-M-001,Familiar,274,3346200
+VL00119,2025-01,Peña,Pacífico,Moderno,P-M-002,Familiar,240,2998300
+VL00120,2025-01,Peña,Pacífico,Moderno,P-M-003,Familiar,316,3664600
+VL00121,2025-01,Pena,Caribe,Tradicional,C-T-001,Individual,233,990800
+VL00122,2025-01,Pena,Caribe,Tradicional,C-T-002,Individual,183,733000
+VL00123,2025-01,Pena,Caribe,Tradicional,C-T-003,Individual,293,1295900
+VL00124,2025-01,Pena,Caribe,Tradicional,C-T-001,Familiar,233,2606200
+VL00125,2025-01,Pena,Caribe,Tradicional,C-T-002,Familiar,219,2481000
+VL00126,2025-01,Pena,Caribe,Tradicional,C-T-003,Familiar,267,3092100
+VL00127,2025-01,Pena,Caribe,Moderno,C-M-001,Individual,200,873800
+VL00128,2025-01,Pena,Caribe,Moderno,C-M-002,Individual,281,1224400
+VL00129,2025-01,Pena,Caribe,Moderno,C-M-003,Individual,192,750800
+VL00130,2025-01,Pena,Caribe,Moderno,C-M-001,Familiar,219,2579500
+VL00131,2025-01,Pena,Caribe,Moderno,C-M-002,Familiar,219,2478000
+VL00132,2025-01,Pena,Caribe,Moderno,C-M-003,Familiar,237,2828600
+VL00133,2025-01,Pena,Centro,Tradicional,C-T-001,Individual,219,962600
+VL00134,2025-01,Pena,Centro,Tradicional,C-T-002,Individual,236,927200
+VL00135,2025-01,Pena,Centro,Tradicional,C-T-003,Individual,296,1281600
+VL00136,2025-01,Pena,Centro,Tradicional,C-T-001,Familiar,320,4001100
+VL00137,2025-01,Pena,Centro,Tradicional,C-T-002,Familiar,201,2350900
+VL00138,2025-01,Pena,Centro,Tradicional,C-T-003,Familiar,253,3005600
+VL00139,2025-01,Pena,Centro,Moderno,C-M-001,Individual,339,1398100
+VL00140,2025-01,Pena,Centro,Moderno,C-M-002,Individual,287,1163300
+VL00141,2025-01,Pena,Centro,Moderno,C-M-003,Individual,287,1207100
+VL00142,2025-01,Pena,Centro,Moderno,C-M-001,Familiar,242,2898100
+VL00143,2025-01,Pena,Centro,Moderno,C-M-002,Familiar,211,2587000
+VL00144,2025-01,Pena,Centro,Moderno,C-M-003,Familiar,210,2314000
+VL00145,2025-01,Pena,Centro Oriente,Tradicional,CO-T-001,Individual,209,882500
+VL00146,2025-01,Pena,Centro Oriente,Tradicional,CO-T-002,Individual,295,1226600
+VL00147,2025-01,Pena,Centro Oriente,Tradicional,CO-T-003,Individual,186,803700
+VL00148,2025-01,Pena,Centro Oriente,Tradicional,CO-T-001,Familiar,228,2784000
+VL00149,2025-01,Pena,Centro Oriente,Tradicional,CO-T-002,Familiar,249,3048900
+VL00150,2025-01,Pena,Centro Oriente,Tradicional,CO-T-003,Familiar,290,3319300
+VL00151,2025-01,Pena,Centro Oriente,Moderno,CO-M-001,Individual,272,1170000
+VL00152,2025-01,Pena,Centro Oriente,Moderno,CO-M-002,Individual,235,1051300
+VL00153,2025-01,Pena,Centro Oriente,Moderno,CO-M-003,Individual,278,1119900
+VL00154,2025-01,Pena,Centro Oriente,Moderno,CO-M-001,Familiar,310,3669200
+VL00155,2025-01,Pena,Centro Oriente,Moderno,CO-M-002,Familiar,330,3899200
+VL00156,2025-01,Pena,Centro Oriente,Moderno,CO-M-003,Familiar,249,3091600
+VL00157,2025-01,Pena,Antioquia,Tradicional,A-T-001,Individual,338,1477000
+VL00158,2025-01,Pena,Antioquia,Tradicional,A-T-002,Individual,327,1420000
+VL00159,2025-01,Pena,Antioquia,Tradicional,A-T-003,Individual,246,1024400
+VL00160,2025-01,Pena,Antioquia,Tradicional,A-T-001,Familiar,189,2106200
+VL00161,2025-01,Pena,Antioquia,Tradicional,A-T-002,Familiar,241,2801600
+VL00162,2025-01,Pena,Antioquia,Tradicional,A-T-003,Familiar,259,2979600
+VL00163,2025-01,Pena,Antioquia,Moderno,A-M-001,Individual,205,912900
+VL00164,2025-01,Pena,Antioquia,Moderno,A-M-002,Individual,277,1119700
+VL00165,2025-01,Pena,Antioquia,Moderno,A-M-003,Individual,267,1128300
+VL00166,2025-01,Pena,Antioquia,Moderno,A-M-001,Familiar,213,2522700
+VL00167,2025-01,Pena,Antioquia,Moderno,A-M-002,Familiar,286,3353300
+VL00168,2025-01,Pena,Antioquia,Moderno,A-M-003,Familiar,241,2749000
+VL00169,2025-01,Pena,Pacífico,Tradicional,P-T-001,Individual,195,836800
+VL00170,2025-01,Pena,Pacífico,Tradicional,P-T-002,Individual,335,1372900
+VL00171,2025-01,Pena,Pacífico,Tradicional,P-T-003,Individual,308,1310000
+VL00172,2025-01,Pena,Pacífico,Tradicional,P-T-001,Familiar,336,3729000
+VL00173,2025-01,Pena,Pacífico,Tradicional,P-T-002,Familiar,316,3859600
+VL00174,2025-01,Pena,Pacífico,Tradicional,P-T-003,Familiar,272,3308800
+VL00175,2025-01,Pena,Pacífico,Moderno,P-M-001,Individual,299,1323000
+VL00176,2025-01,Pena,Pacífico,Moderno,P-M-002,Individual,235,1039900
+VL00177,2025-01,Pena,Pacífico,Moderno,P-M-003,Individual,258,1124600
+VL00178,2025-01,Pena,Pacífico,Moderno,P-M-001,Familiar,243,2773700
+VL00179,2025-01,Pena,Pacífico,Moderno,P-M-002,Familiar,291,3206900
+VL00180,2025-01,Pena,Pacífico,Moderno,P-M-003,Familiar,181,2239400
+VL00181,2025-01,Trébol,Caribe,Tradicional,C-T-001,Individual,202,899100.50
+VL00182,2025-01,Trébol,Caribe,Tradicional,C-T-002,Individual,226,958500.50
+VL00183,2025-01,Trébol,Caribe,Tradicional,C-T-003,Individual,296,1292900.50
+VL00184,2025-01,Trébol,Caribe,Tradicional,C-T-001,Familiar,183,2173100.50
+VL00185,2025-01,Trébol,Caribe,Tradicional,C-T-002,Familiar,213,2475500
+VL00186,2025-01,Trébol,Caribe,Tradicional,C-T-003,Familiar,307,3849700
+VL00187,2025-01,Trébol,Caribe,Moderno,C-M-001,Individual,203,813500
+VL00188,2025-01,Trébol,Caribe,Moderno,C-M-002,Individual,273,1211000
+VL00189,2025-01,Trébol,Caribe,Moderno,C-M-003,Individual,201,846300
+VL00190,2025-01,Trébol,Caribe,Moderno,C-M-001,Familiar,245,2729700
+VL00191,2025-01,Trébol,Caribe,Moderno,C-M-002,Familiar,216,2521800
+VL00192,2025-01,Trébol,Caribe,Moderno,C-M-003,Familiar,309,3645900
+VL00193,2025-01,Trébol,Centro,Tradicional,C-T-001,Individual,297,1320000
+VL00194,2025-01,Trébol,Centro,Tradicional,C-T-002,Individual,319,1387700
+VL00195,2025-01,Trébol,Centro,Tradicional,C-T-003,Individual,275,1168100
+VL00196,2025-01,Trébol,Centro,Tradicional,C-T-001,Familiar,292,3212200
+VL00197,2025-01,Trébol,Centro,Tradicional,C-T-002,Familiar,315,3520400
+VL00198,2025-01,Trébol,Centro,Tradicional,C-T-003,Familiar,228,2675700
+VL00199,2025-01,Trébol,Centro,Moderno,C-M-001,Individual,196,794000
+VL00200,2025-01,Trébol,Centro,Moderno,C-M-002,Individual,278,1207300
+VL00201,2025-01,Trébol,Centro,Moderno,C-M-003,Individual,339,1478400
+VL00202,2025-01,Trébol,Centro,Moderno,C-M-001,Familiar,233,2831800
+VL00203,2025-01,Trébol,Centro,Moderno,C-M-002,Familiar,220,2681900
+VL00204,2025-01,Trébol,Centro,Moderno,C-M-003,Familiar,301,3727600
+VL00205,2025-01,Trébol,Centro Oriente,Tradicional,CO-T-001,Individual,234,921700
+VL00206,2025-01,Trébol,Centro Oriente,Tradicional,CO-T-002,Individual,251,1022800
+VL00207,2025-01,Trébol,Centro Oriente,Tradicional,CO-T-003,Individual,320,1292400
+VL00208,2025-01,Trébol,Centro Oriente,Tradicional,CO-T-001,Familiar,252,2913500
+VL00209,2025-01,Trébol,Centro Oriente,Tradicional,CO-T-002,Familiar,306,3475800
+VL00210,2025-01,Trébol,Centro Oriente,Tradicional,CO-T-003,Familiar,280,3391300
+VL00211,2025-01,Trébol,Centro Oriente,Moderno,CO-M-001,Individual,315,1344400
+VL00212,2025-01,Trébol,Centro Oriente,Moderno,CO-M-002,Individual,304,1206300
+VL00213,2025-01,Trébol,Centro Oriente,Moderno,CO-M-003,Individual,186,769700
+VL00214,2025-01,Trébol,Centro Oriente,Moderno,CO-M-001,Familiar,195,2322200
+VL00215,2025-01,Trébol,Centro Oriente,Moderno,CO-M-002,Familiar,301,3449600
+VL00216,2025-01,Trébol,Centro Oriente,Moderno,CO-M-003,Familiar,226,2628100
+VL00217,2025-01,Trébol,Antioquia,Tradicional,A-T-001,Individual,223,989500
+VL00218,2025-01,Trébol,Antioquia,Tradicional,A-T-002,Individual,322,1296500
+VL00219,2025-01,Trébol,Antioquia,Tradicional,A-T-003,Individual,248,1070700
+VL00220,2025-01,Trébol,Antioquia,Tradicional,A-T-001,Familiar,187,2096500
+VL00221,2025-01,Trébol,Antioquia,Tradicional,A-T-002,Familiar,257,3092600
+VL00222,2025-01,Trébol,Antioquia,Tradicional,A-T-003,Familiar,265,3087700
+VL00223,2025-01,Trébol,Antioquia,Moderno,A-M-001,Individual,204,833700
+VL00224,2025-01,Trébol,Antioquia,Moderno,A-M-002,Individual,181,714500
+VL00225,2025-01,Trébol,Antioquia,Moderno,A-M-003,Individual,270,1067800
+VL00226,2025-01,Trébol,Antioquia,Moderno,A-M-001,Familiar,189,2255800
+VL00227,2025-01,Trébol,Antioquia,Moderno,A-M-002,Familiar,290,3605000
+VL00228,2025-01,Trébol,Antioquia,Moderno,A-M-003,Familiar,295,3392800
+VL00229,2025-01,Trébol,Pacífico,Tradicional,P-T-001,Individual,277,1126500
+VL00230,2025-01,Trébol,Pacífico,Tradicional,P-T-002,Individual,333,1305200
+VL00231,2025-01,Trébol,Pacífico,Tradicional,P-T-003,Individual,278,1249300
+VL00232,2025-01,Trébol,Pacífico,Tradicional,P-T-001,Familiar,332,3730400
+VL00233,2025-01,Trébol,Pacífico,Tradicional,P-T-002,Familiar,315,3906400
+VL00234,2025-01,Trébol,Pacífico,Tradicional,P-T-003,Familiar,228,2564900
+VL00235,2025-01,Trébol,Pacífico,Moderno,P-M-001,Individual,185,735200
+VL00236,2025-01,Trébol,Pacífico,Moderno,P-M-002,Individual,321,1344400
+VL00237,2025-01,Trébol,Pacífico,Moderno,P-M-003,Individual,313,1304300
+VL00238,2025-01,Trébol,Pacífico,Moderno,P-M-001,Familiar,278,3053300
+VL00239,2025-01,Trébol,Pacífico,Moderno,P-M-002,Familiar,184,2250300
+VL00240,2025-01,Trébol,Pacífico,Moderno,P-M-003,Familiar,184,2223200
+VL00241,2025-01,Cumbre,Caribe,Tradicional,C-T-001,Individual,335,1336500
+VL00242,2025-01,Cumbre,Caribe,Tradicional,C-T-002,Individual,325,1317600
+VL00243,2025-01,Cumbre,Caribe,Tradicional,C-T-003,Individual,225,896000
+VL00244,2025-01,Cumbre,Caribe,Tradicional,C-T-001,Familiar,247,2881000
+VL00245,2025-01,Cumbre,Caribe,Tradicional,C-T-002,Familiar,203,2351300
+VL00246,2025-01,Cumbre,Caribe,Tradicional,C-T-003,Familiar,259,3164200
+VL00247,2025-01,Cumbre,Caribe,Moderno,C-M-001,Individual,262,1034700
+VL00248,2025-01,Cumbre,Caribe,Moderno,C-M-002,Individual,251,1022600
+VL00249,2025-01,Cumbre,Caribe,Moderno,C-M-003,Individual,191,758300
+VL00250,2025-01,Cumbre,Caribe,Moderno,C-M-001,Familiar,221,2723800
+VL00251,2025-01,Cumbre,Caribe,Moderno,C-M-002,Familiar,219,2418500
+VL00252,2025-01,Cumbre,Caribe,Moderno,C-M-003,Familiar,216,2528100
+VL00253,2025-01,Cumbre,Centro,Tradicional,C-T-001,Individual,252,1056400
+VL00254,2025-01,Cumbre,Centro,Tradicional,C-T-002,Individual,321,1314400
+VL00255,2025-01,Cumbre,Centro,Tradicional,C-T-003,Individual,221,868700
+VL00256,2025-01,Cumbre,Centro,Tradicional,C-T-001,Familiar,307,3571900
+VL00257,2025-01,Cumbre,Centro,Tradicional,C-T-002,Familiar,300,3341700
+VL00258,2025-01,Cumbre,Centro,Tradicional,C-T-003,Familiar,225,2534200
+VL00259,2025-01,Cumbre,Centro,Moderno,C-M-001,Individual,309,1234200
+VL00260,2025-01,Cumbre,Centro,Moderno,C-M-002,Individual,316,1279700
+VL00261,2025-01,Cumbre,Centro,Moderno,C-M-003,Individual,206,821600
+VL00262,2025-01,Cumbre,Centro,Moderno,C-M-001,Familiar,253,3077300
+VL00263,2025-01,Cumbre,Centro,Moderno,C-M-002,Familiar,271,3070300
+VL00264,2025-01,Cumbre,Centro,Moderno,C-M-003,Familiar,187,2132300
+VL00265,2025-01,Cumbre,Centro Oriente,Tradicional,CO-T-001,Individual,230,921300
+VL00266,2025-01,Cumbre,Centro Oriente,Tradicional,CO-T-002,Individual,270,1079500
+VL00267,2025-01,Cumbre,Centro Oriente,Tradicional,CO-T-003,Individual,253,1072700
+VL00268,2025-01,Cumbre,Centro Oriente,Tradicional,CO-T-001,Familiar,238,2787400
+VL00269,2025-01,Cumbre,Centro Oriente,Tradicional,CO-T-002,Familiar,300,3384200
+VL00270,2025-01,Cumbre,Centro Oriente,Tradicional,CO-T-003,Familiar,249,2951200
+VL00271,2025-01,Cumbre,Centro Oriente,Moderno,CO-M-001,Individual,282,1142600
+VL00272,2025-01,Cumbre,Centro Oriente,Moderno,CO-M-002,Individual,326,1349100
+VL00273,2025-01,Cumbre,Centro Oriente,Moderno,CO-M-003,Individual,242,1052900
+VL00274,2025-01,Cumbre,Centro Oriente,Moderno,CO-M-001,Familiar,300,3730200
+VL00275,2025-01,Cumbre,Centro Oriente,Moderno,CO-M-002,Familiar,244,2692200
+VL00276,2025-01,Cumbre,Centro Oriente,Moderno,CO-M-003,Familiar,201,2515300
+VL00277,2025-01,Cumbre,Antioquia,Tradicional,A-T-001,Individual,288,1246700
+VL00278,2025-01,Cumbre,Antioquia,Tradicional,A-T-002,Individual,268,1164800
+VL00279,2025-01,Cumbre,Antioquia,Tradicional,A-T-003,Individual,311,1376900
+VL00280,2025-01,Cumbre,Antioquia,Tradicional,A-T-001,Familiar,304,3551600
+VL00281,2025-01,Cumbre,Antioquia,Tradicional,A-T-002,Familiar,261,3211700
+VL00282,2025-01,Cumbre,Antioquia,Tradicional,A-T-003,Familiar,272,3033100
+VL00283,2025-01,Cumbre,Antioquia,Moderno,A-M-001,Individual,185,760300
+VL00284,2025-01,Cumbre,Antioquia,Moderno,A-M-002,Individual,304,1221200
+VL00285,2025-01,Cumbre,Antioquia,Moderno,A-M-003,Individual,308,1258400
+VL00286,2025-01,Cumbre,Antioquia,Moderno,A-M-001,Familiar,233,2657100
+VL00287,2025-01,Cumbre,Antioquia,Moderno,A-M-002,Familiar,226,2625000
+VL00288,2025-01,Cumbre,Antioquia,Moderno,A-M-003,Familiar,321,3733400
+VL00289,2025-01,Cumbre,Pacífico,Tradicional,P-T-001,Individual,212,949200
+VL00290,2025-01,Cumbre,Pacífico,Tradicional,P-T-002,Individual,306,1288400
+VL00291,2025-01,Cumbre,Pacífico,Tradicional,P-T-003,Individual,226,977400
+VL00292,2025-01,Cumbre,Pacífico,Tradicional,P-T-001,Familiar,337,3928100
+VL00293,2025-01,Cumbre,Pacífico,Tradicional,P-T-002,Familiar,313,3917900
+VL00294,2025-01,Cumbre,Pacífico,Tradicional,P-T-003,Familiar,249,2894300
+VL00295,2025-01,Cumbre,Pacífico,Moderno,P-M-001,Individual,270,1103300
+VL00296,2025-01,Cumbre,Pacífico,Moderno,P-M-002,Individual,312,1262700
+VL00297,2025-01,Cumbre,Pacífico,Moderno,P-M-003,Individual,255,1035600
+VL00298,2025-01,Cumbre,Pacífico,Moderno,P-M-001,Familiar,334,3982700
+VL00299,2025-01,Cumbre,Pacífico,Moderno,P-M-002,Familiar,321,4042100
+VL00300,2025-01,Cumbre,Pacífico,Moderno,P-M-003,Familiar,196,2245300
+VL00301,2025-02,Alba,Caribe,Tradicional,C-T-001,Individual,191,780300
+VL00302,2025-02,Alba,Caribe,Tradicional,C-T-002,Individual,327,1438400
+VL00303,2025-02,Alba,Caribe,Tradicional,C-T-003,Individual,265,1088000
+VL00304,2025-02,Alba,Caribe,Tradicional,C-T-001,Familiar,255,3123400
+VL00305,2025-02,Alba,Caribe,Tradicional,C-T-002,Familiar,283,3370600
+VL00306,2025-02,Alba,Caribe,Tradicional,C-T-003,Familiar,239,2828300
+VL00307,2025-02,Alba,Caribe,Moderno,C-M-001,Individual,328,1471500
+VL00308,2025-02,Alba,Caribe,Moderno,C-M-002,Individual,200,877000
+VL00309,2025-02,Alba,Caribe,Moderno,C-M-003,Individual,184,744000
+VL00310,2025-02,Alba,Caribe,Moderno,C-M-001,Familiar,276,3430300
+VL00311,2025-02,Alba,Caribe,Moderno,C-M-002,Familiar,314,3906900
+VL00312,2025-02,Alba,Caribe,Moderno,C-M-003,Familiar,190,2111900
+VL00313,2025-02,Alba,Centro,Tradicional,C-T-001,Individual,678,2748700
+VL00314,2025-02,Alba,Centro,Tradicional,C-T-002,Individual,774,3232600
+VL00315,2025-02,Alba,Centro,Tradicional,C-T-003,Individual,738,3210800
+VL00316,2025-02,Alba,Centro,Tradicional,C-T-001,Familiar,981,12377400
+VL00317,2025-02,Alba,Centro,Tradicional,C-T-002,Familiar,552,6846300
+VL00318,2025-02,Alba,Centro,Tradicional,C-T-003,Familiar,720,8937400
+VL00319,2025-02,Alba,Centro,Moderno,C-M-001,Individual,738,3008000
+VL00320,2025-02,Alba,Centro,Moderno,C-M-002,Individual,591,2579800
+VL00321,2025-02,Alba,Centro,Moderno,C-M-003,Individual,738,2971400
+VL00322,2025-02,Alba,Centro,Moderno,C-M-001,Familiar,963,11060300
+VL00323,2025-02,Alba,Centro,Moderno,C-M-002,Familiar,900,11085800
+VL00324,2025-02,Alba,Centro,Moderno,C-M-003,Familiar,879,9910900
+VL00325,2025-02,Alba,Centro Oriente,Tradicional,CO-T-001,Individual,249,1093700
+VL00326,2025-02,Alba,Centro Oriente,Tradicional,CO-T-002,Individual,290,1182900
+VL00327,2025-02,Alba,Centro Oriente,Tradicional,CO-T-003,Individual,283,1232700
+VL00328,2025-02,Alba,Centro Oriente,Tradicional,CO-T-001,Familiar,322,3933600
+VL00329,2025-02,Alba,Centro Oriente,Tradicional,CO-T-002,Familiar,265,3268100
+VL00330,2025-02,Alba,Centro Oriente,Tradicional,CO-T-003,Familiar,330,3851000
+VL00331,2025-02,Alba,Centro Oriente,Moderno,CO-M-001,Individual,275,1180100
+VL00332,2025-02,Alba,Centro Oriente,Moderno,CO-M-002,Individual,303,1208300
+VL00333,2025-02,Alba,Centro Oriente,Moderno,CO-M-003,Individual,211,827100
+VL00334,2025-02,Alba,Centro Oriente,Moderno,CO-M-001,Familiar,193,2303000
+VL00335,2025-02,Alba,Centro Oriente,Moderno,CO-M-002,Familiar,293,3577100
+VL00336,2025-02,Alba,Centro Oriente,Moderno,CO-M-003,Familiar,199,2283300
+VL00337,2025-02,Alba,Antioquia,Tradicional,A-T-001,Individual,459,1820000
+VL00338,2025-02,Alba,Antioquia,Tradicional,A-T-002,Individual,265,1147100
+VL00339,2025-02,Alba,Antioquia,Tradicional,A-T-003,Individual,417,1832800
+VL00340,2025-02,Alba,Antioquia,Tradicional,A-T-001,Familiar,263,3121500
+VL00341,2025-02,Alba,Antioquia,Tradicional,A-T-002,Familiar,461,5133500
+VL00342,2025-02,Alba,Antioquia,Tradicional,A-T-003,Familiar,346,3836900
+VL00343,2025-02,Alba,Antioquia,Moderno,A-M-001,Individual,259,1029100
+VL00344,2025-02,Alba,Antioquia,Moderno,A-M-002,Individual,363,1539100
+VL00345,2025-02,Alba,Antioquia,Moderno,A-M-003,Individual,470,1922100
+VL00346,2025-02,Alba,Antioquia,Moderno,A-M-001,Familiar,406,4905000
+VL00347,2025-02,Alba,Antioquia,Moderno,A-M-002,Familiar,428,4851700
+VL00348,2025-02,Alba,Antioquia,Moderno,A-M-003,Familiar,290,3653000
+VL00349,2025-02,Alba,Pacífico,Tradicional,P-T-001,Individual,83,368900
+VL00350,2025-02,Alba,Pacífico,Tradicional,P-T-002,Individual,79,329100
+VL00351,2025-02,Alba,Pacífico,Tradicional,P-T-003,Individual,111,461400
+VL00352,2025-02,Alba,Pacífico,Tradicional,P-T-001,Familiar,107,1326900
+VL00353,2025-02,Alba,Pacífico,Tradicional,P-T-002,Familiar,73,858400
+VL00354,2025-02,Alba,Pacífico,Tradicional,P-T-003,Familiar,111,1269300
+VL00355,2025-02,Alba,Pacífico,Moderno,P-M-001,Individual,88,369600
+VL00356,2025-02,Alba,Pacífico,Moderno,P-M-002,Individual,105,423300
+VL00357,2025-02,Alba,Pacífico,Moderno,P-M-003,Individual,64,256000
+VL00358,2025-02,Alba,Pacífico,Moderno,P-M-001,Familiar,77,888500
+VL00359,2025-02,Alba,Pacífico,Moderno,P-M-002,Familiar,82,999000
+VL00360,2025-02,Alba,Pacífico,Moderno,P-M-003,Familiar,100,1246700
+VL00361,2025-02,Peña,Caribe,Tradicional,C-T-001,Individual,290,1273700
+VL00362,2025-02,Peña,Caribe,Tradicional,C-T-002,Individual,273,1150700
+VL00363,2025-02,Peña,Caribe,Tradicional,C-T-003,Individual,307,1238200
+VL00364,2025-02,Peña,Caribe,Tradicional,C-T-001,Familiar,337,4069900
+VL00365,2025-02,Peña,Caribe,Tradicional,C-T-002,Familiar,334,4043000
+VL00366,2025-02,Peña,Caribe,Tradicional,C-T-003,Familiar,247,3066000
+VL00367,2025-02,Peña,Caribe,Moderno,C-M-001,Individual,330,1335800
+VL00368,2025-02,Peña,Caribe,Moderno,C-M-002,Individual,339,1427300
+VL00369,2025-02,Peña,Caribe,Moderno,C-M-003,Individual,251,998100
+VL00370,2025-02,Peña,Caribe,Moderno,C-M-001,Familiar,230,2845000
+VL00371,2025-02,Peña,Caribe,Moderno,C-M-002,Familiar,304,3495800
+VL00372,2025-02,Peña,Caribe,Moderno,C-M-003,Familiar,225,2701300
+VL00373,2025-02,Peña,Centro,Tradicional,C-T-001,Individual,292,1248900
+VL00374,2025-02,Peña,Centro,Tradicional,C-T-002,Individual,203,899300
+VL00375,2025-02,Peña,Centro,Tradicional,C-T-003,Individual,265,1147800
+VL00376,2025-02,Peña,Centro,Tradicional,C-T-001,Familiar,259,2861600
+VL00377,2025-02,Peña,Centro,Tradicional,C-T-002,Familiar,181,2241000
+VL00378,2025-02,Peña,Centro,Tradicional,C-T-003,Familiar,282,3536700
+VL00379,2025-02,Peña,Centro,Moderno,C-M-001,Individual,182,735400
+VL00380,2025-02,Peña,Centro,Moderno,C-M-002,Individual,280,1197500
+VL00381,2025-02,Peña,Centro,Moderno,C-M-003,Individual,182,716400
+VL00382,2025-02,Peña,Centro,Moderno,C-M-001,Familiar,310,3872400
+VL00383,2025-02,Peña,Centro,Moderno,C-M-002,Familiar,225,2727400
+VL00384,2025-02,Peña,Centro,Moderno,C-M-003,Familiar,229,2675700
+VL00385,2025-02,Peña,Centro Oriente,Tradicional,CO-T-001,Individual,295,1168700
+VL00386,2025-02,Peña,Centro Oriente,Tradicional,CO-T-002,Individual,272,1066200
+VL00387,2025-02,Peña,Centro Oriente,Tradicional,CO-T-003,Individual,235,999200
+VL00388,2025-02,Peña,Centro Oriente,Tradicional,CO-T-001,Familiar,301,3428100
+VL00389,2025-02,Peña,Centro Oriente,Tradicional,CO-T-002,Familiar,213,2494000
+VL00390,2025-02,Peña,Centro Oriente,Tradicional,CO-T-003,Familiar,237,2833600
+VL00391,2025-02,Peña,Centro Oriente,Moderno,CO-M-001,Individual,212,907200
+VL00392,2025-02,Peña,Centro Oriente,Moderno,CO-M-002,Individual,180,728200
+VL00393,2025-02,Peña,Centro Oriente,Moderno,CO-M-003,Individual,214,856900
+VL00394,2025-02,Peña,Centro Oriente,Moderno,CO-M-001,Familiar,317,3908100
+VL00395,2025-02,Peña,Centro Oriente,Moderno,CO-M-002,Familiar,201,2216100
+VL00396,2025-02,Peña,Centro Oriente,Moderno,CO-M-003,Familiar,338,4055500
+VL00397,2025-02,Peña,Antioquia,Tradicional,A-T-001,Individual,247,1020900
+VL00398,2025-02,Peña,Antioquia,Tradicional,A-T-002,Individual,252,1112500
+VL00399,2025-02,Peña,Antioquia,Tradicional,A-T-003,Individual,300,1261800
+VL00400,2025-02,Peña,Antioquia,Tradicional,A-T-001,Familiar,221,2749100
+VL00401,2025-02,Peña,Antioquia,Tradicional,A-T-002,Familiar,296,3619000
+VL00402,2025-02,Peña,Antioquia,Tradicional,A-T-003,Familiar,217,2390800
+VL00403,2025-02,Peña,Antioquia,Moderno,A-M-001,Individual,277,1089200
+VL00404,2025-02,Peña,Antioquia,Moderno,A-M-002,Individual,234,1009700
+VL00405,2025-02,Peña,Antioquia,Moderno,A-M-003,Individual,249,1009900
+VL00406,2025-02,Peña,Antioquia,Moderno,A-M-001,Familiar,231,2772300
+VL00407,2025-02,Peña,Antioquia,Moderno,A-M-002,Familiar,257,3060400
+VL00408,2025-02,Peña,Antioquia,Moderno,A-M-003,Familiar,213,2436700
+VL00409,2025-02,Peña,Pacífico,Tradicional,P-T-001,Individual,205,831300
+VL00410,2025-02,Peña,Pacífico,Tradicional,P-T-002,Individual,206,808100
+VL00411,2025-02,Peña,Pacífico,Tradicional,P-T-003,Individual,287,1232000
+VL00412,2025-02,Peña,Pacífico,Tradicional,P-T-001,Familiar,311,3812600
+VL00413,2025-02,Peña,Pacífico,Tradicional,P-T-002,Familiar,259,3196600
+VL00414,2025-02,Peña,Pacífico,Tradicional,P-T-003,Familiar,283,3281200
+VL00415,2025-02,Peña,Pacífico,Moderno,P-M-001,Individual,278,1114800
+VL00416,2025-02,Peña,Pacífico,Moderno,P-M-002,Individual,295,1270500
+VL00417,2025-02,Peña,Pacífico,Moderno,P-M-003,Individual,272,1142000
+VL00418,2025-02,Peña,Pacífico,Moderno,P-M-001,Familiar,265,3336600
+VL00419,2025-02,Peña,Pacífico,Moderno,P-M-002,Familiar,235,2679000
+VL00420,2025-02,Peña,Pacífico,Moderno,P-M-003,Familiar,312,3617600
+VL00421,2025-02,Pena,Caribe,Tradicional,C-T-001,Individual,256,1078700
+VL00422,2025-02,Pena,Caribe,Tradicional,C-T-002,Individual,292,1185900
+VL00423,2025-02,Pena,Caribe,Tradicional,C-T-003,Individual,340,1390100
+VL00424,2025-02,Pena,Caribe,Tradicional,C-T-001,Familiar,203,2497500
+VL00425,2025-02,Pena,Caribe,Tradicional,C-T-002,Familiar,306,3631500
+VL00426,2025-02,Pena,Caribe,Tradicional,C-T-003,Familiar,282,3344100
+VL00427,2025-02,Pena,Caribe,Moderno,C-M-001,Individual,251,1037400
+VL00428,2025-02,Pena,Caribe,Moderno,C-M-002,Individual,215,841200
+VL00429,2025-02,Pena,Caribe,Moderno,C-M-003,Individual,180,790900
+VL00430,2025-02,Pena,Caribe,Moderno,C-M-001,Familiar,228,2840000
+VL00431,2025-02,Pena,Caribe,Moderno,C-M-002,Familiar,337,3815500
+VL00432,2025-02,Pena,Caribe,Moderno,C-M-003,Familiar,260,2941500
+VL00433,2025-02,Pena,Centro,Tradicional,C-T-001,Individual,245,1038300
+VL00434,2025-02,Pena,Centro,Tradicional,C-T-002,Individual,209,886500
+VL00435,2025-02,Pena,Centro,Tradicional,C-T-003,Individual,200,891300
+VL00436,2025-02,Pena,Centro,Tradicional,C-T-001,Familiar,303,3791000
+VL00437,2025-02,Pena,Centro,Tradicional,C-T-002,Familiar,282,3345000
+VL00438,2025-02,Pena,Centro,Tradicional,C-T-003,Familiar,230,2872800
+VL00439,2025-02,Pena,Centro,Moderno,C-M-001,Individual,258,1067500
+VL00440,2025-02,Pena,Centro,Moderno,C-M-002,Individual,213,866000
+VL00441,2025-02,Pena,Centro,Moderno,C-M-003,Individual,226,892100
+VL00442,2025-02,Pena,Centro,Moderno,C-M-001,Familiar,194,2149700
+VL00443,2025-02,Pena,Centro,Moderno,C-M-002,Familiar,207,2556700
+VL00444,2025-02,Pena,Centro,Moderno,C-M-003,Familiar,290,3394700
+VL00445,2025-02,Pena,Centro Oriente,Tradicional,CO-T-001,Individual,330,1440500
+VL00446,2025-02,Pena,Centro Oriente,Tradicional,CO-T-002,Individual,192,856400
+VL00447,2025-02,Pena,Centro Oriente,Tradicional,CO-T-003,Individual,206,877600
+VL00448,2025-02,Pena,Centro Oriente,Tradicional,CO-T-001,Familiar,311,3752200
+VL00449,2025-02,Pena,Centro Oriente,Tradicional,CO-T-002,Familiar,190,2265100
+VL00450,2025-02,Pena,Centro Oriente,Tradicional,CO-T-003,Familiar,207,2375900
+VL00451,2025-02,Pena,Centro Oriente,Moderno,CO-M-001,Individual,290,1173800
+VL00452,2025-02,Pena,Centro Oriente,Moderno,CO-M-002,Individual,199,796200
+VL00453,2025-02,Pena,Centro Oriente,Moderno,CO-M-003,Individual,316,1307200
+VL00454,2025-02,Pena,Centro Oriente,Moderno,CO-M-001,Familiar,185,2326300
+VL00455,2025-02,Pena,Centro Oriente,Moderno,CO-M-002,Familiar,327,3998500
+VL00456,2025-02,Pena,Centro Oriente,Moderno,CO-M-003,Familiar,259,3195600
+VL00457,2025-02,Pena,Antioquia,Tradicional,A-T-001,Individual,262,1023700
+VL00458,2025-02,Pena,Antioquia,Tradicional,A-T-002,Individual,218,884300
+VL00459,2025-02,Pena,Antioquia,Tradicional,A-T-003,Individual,227,941600
+VL00460,2025-02,Pena,Antioquia,Tradicional,A-T-001,Familiar,293,3354300
+VL00461,2025-02,Pena,Antioquia,Tradicional,A-T-002,Familiar,192,2293100
+VL00462,2025-02,Pena,Antioquia,Tradicional,A-T-003,Familiar,258,3163300
+VL00463,2025-02,Pena,Antioquia,Moderno,A-M-001,Individual,240,1077400
+VL00464,2025-02,Pena,Antioquia,Moderno,A-M-002,Individual,338,1498200
+VL00465,2025-02,Pena,Antioquia,Moderno,A-M-003,Individual,195,870600
+VL00466,2025-02,Pena,Antioquia,Moderno,A-M-001,Familiar,230,2659200
+VL00467,2025-02,Pena,Antioquia,Moderno,A-M-002,Familiar,294,3260900
+VL00468,2025-02,Pena,Antioquia,Moderno,A-M-003,Familiar,197,2319400
+VL00469,2025-02,Pena,Pacífico,Tradicional,P-T-001,Individual,209,886600
+VL00470,2025-02,Pena,Pacífico,Tradicional,P-T-002,Individual,272,1136500
+VL00471,2025-02,Pena,Pacífico,Tradicional,P-T-003,Individual,281,1098200
+VL00472,2025-02,Pena,Pacífico,Tradicional,P-T-001,Familiar,219,2535200
+VL00473,2025-02,Pena,Pacífico,Tradicional,P-T-002,Familiar,229,2644200
+VL00474,2025-02,Pena,Pacífico,Tradicional,P-T-003,Familiar,308,3765000
+VL00475,2025-02,Pena,Pacífico,Moderno,P-M-001,Individual,192,802800
+VL00476,2025-02,Pena,Pacífico,Moderno,P-M-002,Individual,246,1080300
+VL00477,2025-02,Pena,Pacífico,Moderno,P-M-003,Individual,186,816300
+VL00478,2025-02,Pena,Pacífico,Moderno,P-M-001,Familiar,252,3088300
+VL00479,2025-02,Pena,Pacífico,Moderno,P-M-002,Familiar,211,2449500
+VL00480,2025-02,Pena,Pacífico,Moderno,P-M-003,Familiar,208,2511000
+VL00481,2025-02,Trébol,Caribe,Tradicional,C-T-001,Individual,328,1418700
+VL00482,2025-02,Trébol,Caribe,Tradicional,C-T-002,Individual,273,1143000
+VL00483,2025-02,Trébol,Caribe,Tradicional,C-T-003,Individual,220,937700
+VL00484,2025-02,Trébol,Caribe,Tradicional,C-T-001,Familiar,215,2377900
+VL00485,2025-02,Trébol,Caribe,Tradicional,C-T-002,Familiar,239,2955800
+VL00486,2025-02,Trébol,Caribe,Tradicional,C-T-003,Familiar,305,3731600
+VL00487,2025-02,Trébol,Caribe,Moderno,C-M-001,Individual,204,800400
+VL00488,2025-02,Trébol,Caribe,Moderno,C-M-002,Individual,302,1344700
+VL00489,2025-02,Trébol,Caribe,Moderno,C-M-003,Individual,294,1274200
+VL00490,2025-02,Trébol,Caribe,Moderno,C-M-001,Familiar,339,4269200
+VL00491,2025-02,Trébol,Caribe,Moderno,C-M-002,Familiar,214,2481900
+VL00492,2025-02,Trébol,Caribe,Moderno,C-M-003,Familiar,188,2170900
+VL00493,2025-02,Trébol,Centro,Tradicional,C-T-001,Individual,319,1399900
+VL00494,2025-02,Trébol,Centro,Tradicional,C-T-002,Individual,260,1063100
+VL00495,2025-02,Trébol,Centro,Tradicional,C-T-003,Individual,274,1112100
+VL00496,2025-02,Trébol,Centro,Tradicional,C-T-001,Familiar,181,2154000
+VL00497,2025-02,Trébol,Centro,Tradicional,C-T-002,Familiar,331,4088500
+VL00498,2025-02,Trébol,Centro,Tradicional,C-T-003,Familiar,185,2259100
+VL00499,2025-02,Trébol,Centro,Moderno,C-M-001,Individual,294,1317800
+VL00500,2025-02,Trébol,Centro,Moderno,C-M-002,Individual,207,881300
+VL00501,2025-02,Trébol,Centro,Moderno,C-M-003,Individual,216,942100
+VL00502,2025-02,Trébol,Centro,Moderno,C-M-001,Familiar,190,2116500
+VL00503,2025-02,Trébol,Centro,Moderno,C-M-002,Familiar,292,3429900
+VL00504,2025-02,Trébol,Centro,Moderno,C-M-003,Familiar,278,3240400
+VL00505,2025-02,Trébol,Centro Oriente,Tradicional,CO-T-001,Individual,186,745400
+VL00506,2025-02,Trébol,Centro Oriente,Tradicional,CO-T-002,Individual,241,1039500
+VL00507,2025-02,Trébol,Centro Oriente,Tradicional,CO-T-003,Individual,307,1304300
+VL00508,2025-02,Trébol,Centro Oriente,Tradicional,CO-T-001,Familiar,220,2488000
+VL00509,2025-02,Trébol,Centro Oriente,Tradicional,CO-T-002,Familiar,333,3668800
+VL00510,2025-02,Trébol,Centro Oriente,Tradicional,CO-T-003,Familiar,323,3962900
+VL00511,2025-02,Trébol,Centro Oriente,Moderno,CO-M-001,Individual,291,1289100
+VL00512,2025-02,Trébol,Centro Oriente,Moderno,CO-M-002,Individual,274,1197200
+VL00513,2025-02,Trébol,Centro Oriente,Moderno,CO-M-003,Individual,314,1303300
+VL00514,2025-02,Trébol,Centro Oriente,Moderno,CO-M-001,Familiar,318,3634900
+VL00515,2025-02,Trébol,Centro Oriente,Moderno,CO-M-002,Familiar,253,3038500
+VL00516,2025-02,Trébol,Centro Oriente,Moderno,CO-M-003,Familiar,277,3213100
+VL00517,2025-02,Trébol,Antioquia,Tradicional,A-T-001,Individual,283,1232300
+VL00518,2025-02,Trébol,Antioquia,Tradicional,A-T-002,Individual,295,1214900
+VL00519,2025-02,Trébol,Antioquia,Tradicional,A-T-003,Individual,298,1296400
+VL00520,2025-02,Trébol,Antioquia,Tradicional,A-T-001,Familiar,200,2294100
+VL00521,2025-02,Trébol,Antioquia,Tradicional,A-T-002,Familiar,340,4046800
+VL00522,2025-02,Trébol,Antioquia,Tradicional,A-T-003,Familiar,181,2153300
+VL00523,2025-02,Trébol,Antioquia,Moderno,A-M-001,Individual,279,1232300
+VL00524,2025-02,Trébol,Antioquia,Moderno,A-M-002,Individual,271,1189200
+VL00525,2025-02,Trébol,Antioquia,Moderno,A-M-003,Individual,206,814000
+VL00526,2025-02,Trébol,Antioquia,Moderno,A-M-001,Familiar,290,3603800
+VL00527,2025-02,Trébol,Antioquia,Moderno,A-M-002,Familiar,212,2363800
+VL00528,2025-02,Trébol,Antioquia,Moderno,A-M-003,Familiar,272,3163100
+VL00529,2025-02,Trébol,Pacífico,Tradicional,P-T-001,Individual,281,1151200
+VL00530,2025-02,Trébol,Pacífico,Tradicional,P-T-002,Individual,253,1007100
+VL00531,2025-02,Trébol,Pacífico,Tradicional,P-T-003,Individual,287,1261600
+VL00532,2025-02,Trébol,Pacífico,Tradicional,P-T-001,Familiar,320,3578300
+VL00533,2025-02,Trébol,Pacífico,Tradicional,P-T-002,Familiar,208,2309300
+VL00534,2025-02,Trébol,Pacífico,Tradicional,P-T-003,Familiar,283,3533000
+VL00535,2025-02,Trébol,Pacífico,Moderno,P-M-001,Individual,258,1091700
+VL00536,2025-02,Trébol,Pacífico,Moderno,P-M-002,Individual,245,1054300
+VL00537,2025-02,Trébol,Pacífico,Moderno,P-M-003,Individual,311,1265400
+VL00538,2025-02,Trébol,Pacífico,Moderno,P-M-001,Familiar,301,3615000
+VL00539,2025-02,Trébol,Pacífico,Moderno,P-M-002,Familiar,314,3554300
+VL00540,2025-02,Trébol,Pacífico,Moderno,P-M-003,Familiar,334,4067100
+VL00541,2025-02,Cumbre,Caribe,Tradicional,C-T-001,Individual,254,1041500
+VL00542,2025-02,Cumbre,Caribe,Tradicional,C-T-002,Individual,255,1083000
+VL00543,2025-02,Cumbre,Caribe,Tradicional,C-T-003,Individual,266,1091500
+VL00544,2025-02,Cumbre,Caribe,Tradicional,C-T-001,Familiar,234,2619000
+VL00545,2025-02,Cumbre,Caribe,Tradicional,C-T-002,Familiar,290,3240500
+VL00546,2025-02,Cumbre,Caribe,Tradicional,C-T-003,Familiar,322,3568700
+VL00547,2025-02,Cumbre,Caribe,Moderno,C-M-001,Individual,306,1225500
+VL00548,2025-02,Cumbre,Caribe,Moderno,C-M-002,Individual,245,1070800
+VL00549,2025-02,Cumbre,Caribe,Moderno,C-M-003,Individual,316,1344600
+VL00550,2025-02,Cumbre,Caribe,Moderno,C-M-001,Familiar,285,3289400
+VL00551,2025-02,Cumbre,Caribe,Moderno,C-M-002,Familiar,247,2728000
+VL00552,2025-02,Cumbre,Caribe,Moderno,C-M-003,Familiar,216,2392500
+VL00553,2025-02,Cumbre,Centro,Tradicional,C-T-001,Individual,258,1039900
+VL00554,2025-02,Cumbre,Centro,Tradicional,C-T-002,Individual,186,820700
+VL00555,2025-02,Cumbre,Centro,Tradicional,C-T-003,Individual,303,1246800
+VL00556,2025-02,Cumbre,Centro,Tradicional,C-T-001,Familiar,255,2959900
+VL00557,2025-02,Cumbre,Centro,Tradicional,C-T-002,Familiar,185,2104900
+VL00558,2025-02,Cumbre,Centro,Tradicional,C-T-003,Familiar,227,2795500
+VL00559,2025-02,Cumbre,Centro,Moderno,C-M-001,Individual,271,1160000
+VL00560,2025-02,Cumbre,Centro,Moderno,C-M-002,Individual,222,869800
+VL00561,2025-02,Cumbre,Centro,Moderno,C-M-003,Individual,196,834200
+VL00562,2025-02,Cumbre,Centro,Moderno,C-M-001,Familiar,189,2296000
+VL00563,2025-02,Cumbre,Centro,Moderno,C-M-002,Familiar,296,3408000
+VL00564,2025-02,Cumbre,Centro,Moderno,C-M-003,Familiar,315,3744700
+VL00565,2025-02,Cumbre,Centro Oriente,Tradicional,CO-T-001,Individual,220,982500
+VL00566,2025-02,Cumbre,Centro Oriente,Tradicional,CO-T-002,Individual,213,847100
+VL00567,2025-02,Cumbre,Centro Oriente,Tradicional,CO-T-003,Individual,266,1190600
+VL00568,2025-02,Cumbre,Centro Oriente,Tradicional,CO-T-001,Familiar,305,3724600
+VL00569,2025-02,Cumbre,Centro Oriente,Tradicional,CO-T-002,Familiar,182,2053200
+VL00570,2025-02,Cumbre,Centro Oriente,Tradicional,CO-T-003,Familiar,316,3842300
+VL00571,2025-02,Cumbre,Centro Oriente,Moderno,CO-M-001,Individual,277,1099800
+VL00572,2025-02,Cumbre,Centro Oriente,Moderno,CO-M-002,Individual,226,990200
+VL00573,2025-02,Cumbre,Centro Oriente,Moderno,CO-M-003,Individual,273,1098000
+VL00574,2025-02,Cumbre,Centro Oriente,Moderno,CO-M-001,Familiar,287,3315200
+VL00575,2025-02,Cumbre,Centro Oriente,Moderno,CO-M-002,Familiar,283,3203400
+VL00576,2025-02,Cumbre,Centro Oriente,Moderno,CO-M-003,Familiar,337,3763500
+VL00577,2025-02,Cumbre,Antioquia,Tradicional,A-T-001,Individual,252,1081800
+VL00578,2025-02,Cumbre,Antioquia,Tradicional,A-T-002,Individual,269,1087500
+VL00579,2025-02,Cumbre,Antioquia,Tradicional,A-T-003,Individual,212,899500
+VL00580,2025-02,Cumbre,Antioquia,Tradicional,A-T-001,Familiar,225,2739100
+VL00581,2025-02,Cumbre,Antioquia,Tradicional,A-T-002,Familiar,302,3475700
+VL00582,2025-02,Cumbre,Antioquia,Tradicional,A-T-003,Familiar,336,4141600
+VL00583,2025-02,Cumbre,Antioquia,Moderno,A-M-001,Individual,235,959800
+VL00584,2025-02,Cumbre,Antioquia,Moderno,A-M-002,Individual,183,799400
+VL00585,2025-02,Cumbre,Antioquia,Moderno,A-M-003,Individual,231,1003900
+VL00586,2025-02,Cumbre,Antioquia,Moderno,A-M-001,Familiar,317,3733300
+VL00587,2025-02,Cumbre,Antioquia,Moderno,A-M-002,Familiar,282,3559200
+VL00588,2025-02,Cumbre,Antioquia,Moderno,A-M-003,Familiar,255,2837300
+VL00589,2025-02,Cumbre,Pacífico,Tradicional,P-T-001,Individual,188,763600
+VL00590,2025-02,Cumbre,Pacífico,Tradicional,P-T-002,Individual,327,1467400
+VL00591,2025-02,Cumbre,Pacífico,Tradicional,P-T-003,Individual,206,826000
+VL00592,2025-02,Cumbre,Pacífico,Tradicional,P-T-001,Familiar,234,2845500
+VL00593,2025-02,Cumbre,Pacífico,Tradicional,P-T-002,Familiar,321,3823100
+VL00594,2025-02,Cumbre,Pacífico,Tradicional,P-T-003,Familiar,236,2922900
+VL00595,2025-02,Cumbre,Pacífico,Moderno,P-M-001,Individual,226,988100
+VL00596,2025-02,Cumbre,Pacífico,Moderno,P-M-002,Individual,216,908100
+VL00597,2025-02,Cumbre,Pacífico,Moderno,P-M-003,Individual,206,884200
+VL00598,2025-02,Cumbre,Pacífico,Moderno,P-M-001,Familiar,295,3571800
+VL00599,2025-02,Cumbre,Pacífico,Moderno,P-M-002,Familiar,330,3992600
+VL00600,2025-02,Cumbre,Pacífico,Moderno,P-M-003,Familiar,311,3517200
+VL00601,2025-03,Alba,Caribe,Tradicional,C-T-001,Individual,283,1158300
+VL00602,2025-03,Alba,Caribe,Tradicional,C-T-002,Individual,276,1211400
+VL00603,2025-03,Alba,Caribe,Tradicional,C-T-003,Individual,209,878800
+VL00604,2025-03,Alba,Caribe,Tradicional,C-T-001,Familiar,283,3511000
+VL00605,2025-03,Alba,Caribe,Tradicional,C-T-002,Familiar,331,4071000
+VL00606,2025-03,Alba,Caribe,Tradicional,C-T-003,Familiar,237,2751500
+VL00607,2025-03,Alba,Caribe,Moderno,C-M-001,Individual,222,874900
+VL00608,2025-03,Alba,Caribe,Moderno,C-M-002,Individual,310,1318700
+VL00609,2025-03,Alba,Caribe,Moderno,C-M-003,Individual,229,975900
+VL00610,2025-03,Alba,Caribe,Moderno,C-M-001,Familiar,276,3039500
+VL00611,2025-03,Alba,Caribe,Moderno,C-M-002,Familiar,253,3098900
+VL00612,2025-03,Alba,Caribe,Moderno,C-M-003,Familiar,317,3688200
+VL00613,2025-03,Alba,Centro,Tradicional,C-T-001,Individual,738,3215500
+VL00614,2025-03,Alba,Centro,Tradicional,C-T-002,Individual,585,2600200
+VL00615,2025-03,Alba,Centro,Tradicional,C-T-003,Individual,942,4011200
+VL00616,2025-03,Alba,Centro,Tradicional,C-T-001,Familiar,696,8375900
+VL00617,2025-03,Alba,Centro,Tradicional,C-T-002,Familiar,1005,11579400
+VL00618,2025-03,Alba,Centro,Tradicional,C-T-003,Familiar,861,10257000
+VL00619,2025-03,Alba,Centro,Moderno,C-M-001,Individual,993,4413700
+VL00620,2025-03,Alba,Centro,Moderno,C-M-002,Individual,942,3898000
+VL00621,2025-03,Alba,Centro,Moderno,C-M-003,Individual,813,3248600
+VL00622,2025-03,Alba,Centro,Moderno,C-M-001,Familiar,645,8063700
+VL00623,2025-03,Alba,Centro,Moderno,C-M-002,Familiar,1008,11284800
+VL00624,2025-03,Alba,Centro,Moderno,C-M-003,Familiar,588,7351800
+VL00625,2025-03,Alba,Centro Oriente,Tradicional,CO-T-001,Individual,243,1077700
+VL00626,2025-03,Alba,Centro Oriente,Tradicional,CO-T-002,Individual,222,883700
+VL00627,2025-03,Alba,Centro Oriente,Tradicional,CO-T-003,Individual,309,1286400
+VL00628,2025-03,Alba,Centro Oriente,Tradicional,CO-T-001,Familiar,287,3265300
+VL00629,2025-03,Alba,Centro Oriente,Tradicional,CO-T-002,Familiar,288,3256600
+VL00630,2025-03,Alba,Centro Oriente,Tradicional,CO-T-003,Familiar,280,3522900
+VL00631,2025-03,Alba,Centro Oriente,Moderno,CO-M-001,Individual,290,1259600
+VL00632,2025-03,Alba,Centro Oriente,Moderno,CO-M-002,Individual,263,1088200
+VL00633,2025-03,Alba,Centro Oriente,Moderno,CO-M-003,Individual,220,885500
+VL00634,2025-03,Alba,Centro Oriente,Moderno,CO-M-001,Familiar,195,2151600
+VL00635,2025-03,Alba,Centro Oriente,Moderno,CO-M-002,Familiar,258,3040900
+VL00636,2025-03,Alba,Centro Oriente,Moderno,CO-M-003,Familiar,238,2920000
+VL00637,2025-03,Alba,Antioquia,Tradicional,A-T-001,Individual,316,1351500
+VL00638,2025-03,Alba,Antioquia,Tradicional,A-T-002,Individual,396,1555400
+VL00639,2025-03,Alba,Antioquia,Tradicional,A-T-003,Individual,361,1411500
+VL00640,2025-03,Alba,Antioquia,Tradicional,A-T-001,Familiar,309,3465400
+VL00641,2025-03,Alba,Antioquia,Tradicional,A-T-002,Familiar,301,3547600
+VL00642,2025-03,Alba,Antioquia,Tradicional,A-T-003,Familiar,459,5414700
+VL00643,2025-03,Alba,Antioquia,Moderno,A-M-001,Individual,314,1288100
+VL00644,2025-03,Alba,Antioquia,Moderno,A-M-002,Individual,370,1482800
+VL00645,2025-03,Alba,Antioquia,Moderno,A-M-003,Individual,461,1966400
+VL00646,2025-03,Alba,Antioquia,Moderno,A-M-001,Familiar,451,5147500
+VL00647,2025-03,Alba,Antioquia,Moderno,A-M-002,Familiar,339,4105500
+VL00648,2025-03,Alba,Antioquia,Moderno,A-M-003,Familiar,398,4849700
+VL00649,2025-03,Alba,Pacífico,Tradicional,P-T-001,Individual,72,281300
+VL00650,2025-03,Alba,Pacífico,Tradicional,P-T-002,Individual,103,461500
+VL00651,2025-03,Alba,Pacífico,Tradicional,P-T-003,Individual,70,274300
+VL00652,2025-03,Alba,Pacífico,Tradicional,P-T-001,Familiar,78,899800
+VL00653,2025-03,Alba,Pacífico,Tradicional,P-T-002,Familiar,68,775800
+VL00654,2025-03,Alba,Pacífico,Tradicional,P-T-003,Familiar,112,1272300
+VL00655,2025-03,Alba,Pacífico,Moderno,P-M-001,Individual,78,320000
+VL00656,2025-03,Alba,Pacífico,Moderno,P-M-002,Individual,89,361500
+VL00657,2025-03,Alba,Pacífico,Moderno,P-M-003,Individual,86,369200
+VL00658,2025-03,Alba,Pacífico,Moderno,P-M-001,Familiar,102,1191400
+VL00659,2025-03,Alba,Pacífico,Moderno,P-M-002,Familiar,118,1466100
+VL00660,2025-03,Alba,Pacífico,Moderno,P-M-003,Familiar,117,1431000
+VL00661,2025-03,Peña,Caribe,Tradicional,C-T-001,Individual,274,1130500
+VL00662,2025-03,Peña,Caribe,Tradicional,C-T-002,Individual,219,895200
+VL00663,2025-03,Peña,Caribe,Tradicional,C-T-003,Individual,339,1387800
+VL00664,2025-03,Peña,Caribe,Tradicional,C-T-001,Familiar,241,3017400
+VL00665,2025-03,Peña,Caribe,Tradicional,C-T-002,Familiar,332,4011000
+VL00666,2025-03,Peña,Caribe,Tradicional,C-T-003,Familiar,231,2696000
+VL00667,2025-03,Peña,Caribe,Moderno,C-M-001,Individual,241,1057200
+VL00668,2025-03,Peña,Caribe,Moderno,C-M-002,Individual,185,781400
+VL00669,2025-03,Peña,Caribe,Moderno,C-M-003,Individual,329,1409400
+VL00670,2025-03,Peña,Caribe,Moderno,C-M-001,Familiar,214,2644300
+VL00671,2025-03,Peña,Caribe,Moderno,C-M-002,Familiar,288,3547300
+VL00672,2025-03,Peña,Caribe,Moderno,C-M-003,Familiar,270,3210200
+VL00673,2025-03,Peña,Centro,Tradicional,C-T-001,Individual,194,773400
+VL00674,2025-03,Peña,Centro,Tradicional,C-T-002,Individual,229,944800
+VL00675,2025-03,Peña,Centro,Tradicional,C-T-003,Individual,327,1362900
+VL00676,2025-03,Peña,Centro,Tradicional,C-T-001,Familiar,203,2234600
+VL00677,2025-03,Peña,Centro,Tradicional,C-T-002,Familiar,245,2863500
+VL00678,2025-03,Peña,Centro,Tradicional,C-T-003,Familiar,181,2222400
+VL00679,2025-03,Peña,Centro,Moderno,C-M-001,Individual,318,1421500
+VL00680,2025-03,Peña,Centro,Moderno,C-M-002,Individual,299,1194900
+VL00681,2025-03,Peña,Centro,Moderno,C-M-003,Individual,234,987000
+VL00682,2025-03,Peña,Centro,Moderno,C-M-001,Familiar,225,2606200
+VL00683,2025-03,Peña,Centro,Moderno,C-M-002,Familiar,208,2593900
+VL00684,2025-03,Peña,Centro,Moderno,C-M-003,Familiar,181,2239200
+VL00685,2025-03,Peña,Centro Oriente,Tradicional,CO-T-001,Individual,247,1006400
+VL00686,2025-03,Peña,Centro Oriente,Tradicional,CO-T-002,Individual,302,1208900
+VL00687,2025-03,Peña,Centro Oriente,Tradicional,CO-T-003,Individual,319,1257200
+VL00688,2025-03,Peña,Centro Oriente,Tradicional,CO-T-001,Familiar,209,2531400
+VL00689,2025-03,Peña,Centro Oriente,Tradicional,CO-T-002,Familiar,300,3728600
+VL00690,2025-03,Peña,Centro Oriente,Tradicional,CO-T-003,Familiar,196,2310200
+VL00691,2025-03,Peña,Centro Oriente,Moderno,CO-M-001,Individual,316,1351700
+VL00692,2025-03,Peña,Centro Oriente,Moderno,CO-M-002,Individual,251,1015700
+VL00693,2025-03,Peña,Centro Oriente,Moderno,CO-M-003,Individual,239,950600
+VL00694,2025-03,Peña,Centro Oriente,Moderno,CO-M-001,Familiar,329,3683100
+VL00695,2025-03,Peña,Centro Oriente,Moderno,CO-M-002,Familiar,308,3643300
+VL00696,2025-03,Peña,Centro Oriente,Moderno,CO-M-003,Familiar,257,3003800
+VL00697,2025-03,Peña,Antioquia,Tradicional,A-T-001,Individual,260,1026800
+VL00698,2025-03,Peña,Antioquia,Tradicional,A-T-002,Individual,255,1006100
+VL00699,2025-03,Peña,Antioquia,Tradicional,A-T-003,Individual,180,760100
+VL00700,2025-03,Peña,Antioquia,Tradicional,A-T-001,Familiar,235,2895500
+VL00701,2025-03,Peña,Antioquia,Tradicional,A-T-002,Familiar,207,2506500
+VL00702,2025-03,Peña,Antioquia,Tradicional,A-T-003,Familiar,234,2826200
+VL00703,2025-03,Peña,Antioquia,Moderno,A-M-001,Individual,286,1152500
+VL00704,2025-03,Peña,Antioquia,Moderno,A-M-002,Individual,338,1423100
+VL00705,2025-03,Peña,Antioquia,Moderno,A-M-003,Individual,187,804500
+VL00706,2025-03,Peña,Antioquia,Moderno,A-M-001,Familiar,276,3207500
+VL00707,2025-03,Peña,Antioquia,Moderno,A-M-002,Familiar,288,3345900
+VL00708,2025-03,Peña,Antioquia,Moderno,A-M-003,Familiar,293,3266900
+VL00709,2025-03,Peña,Pacífico,Tradicional,P-T-001,Individual,195,814200
+VL00710,2025-03,Peña,Pacífico,Tradicional,P-T-002,Individual,281,1229800
+VL00711,2025-03,Peña,Pacífico,Tradicional,P-T-003,Individual,222,960900
+VL00712,2025-03,Peña,Pacífico,Tradicional,P-T-001,Familiar,311,3687100
+VL00713,2025-03,Peña,Pacífico,Tradicional,P-T-002,Familiar,200,2460000
+VL00714,2025-03,Peña,Pacífico,Tradicional,P-T-003,Familiar,223,2793800
+VL00715,2025-03,Peña,Pacífico,Moderno,P-M-001,Individual,250,980600
+VL00716,2025-03,Peña,Pacífico,Moderno,P-M-002,Individual,321,1414400
+VL00717,2025-03,Peña,Pacífico,Moderno,P-M-003,Individual,326,1464000
+VL00718,2025-03,Peña,Pacífico,Moderno,P-M-001,Familiar,288,3444900
+VL00719,2025-03,Peña,Pacífico,Moderno,P-M-002,Familiar,249,2901900
+VL00720,2025-03,Peña,Pacífico,Moderno,P-M-003,Familiar,245,3073600
+VL00721,2025-03,Pena,Caribe,Tradicional,C-T-001,Individual,194,843900
+VL00722,2025-03,Pena,Caribe,Tradicional,C-T-002,Individual,213,936600
+VL00723,2025-03,Pena,Caribe,Tradicional,C-T-003,Individual,218,860100
+VL00724,2025-03,Pena,Caribe,Tradicional,C-T-001,Familiar,307,3398100
+VL00725,2025-03,Pena,Caribe,Tradicional,C-T-002,Familiar,211,2482100
+VL00726,2025-03,Pena,Caribe,Tradicional,C-T-003,Familiar,319,3713100
+VL00727,2025-03,Pena,Caribe,Moderno,C-M-001,Individual,182,724900
+VL00728,2025-03,Pena,Caribe,Moderno,C-M-002,Individual,264,1062800
+VL00729,2025-03,Pena,Caribe,Moderno,C-M-003,Individual,278,1192900
+VL00730,2025-03,Pena,Caribe,Moderno,C-M-001,Familiar,204,2379900
+VL00731,2025-03,Pena,Caribe,Moderno,C-M-002,Familiar,210,2339400
+VL00732,2025-03,Pena,Caribe,Moderno,C-M-003,Familiar,248,2725100
+VL00733,2025-03,Pena,Centro,Tradicional,C-T-001,Individual,248,1074600
+VL00734,2025-03,Pena,Centro,Tradicional,C-T-002,Individual,230,906600
+VL00735,2025-03,Pena,Centro,Tradicional,C-T-003,Individual,254,1015600
+VL00736,2025-03,Pena,Centro,Tradicional,C-T-001,Familiar,185,2297800
+VL00737,2025-03,Pena,Centro,Tradicional,C-T-002,Familiar,180,1997300
+VL00738,2025-03,Pena,Centro,Tradicional,C-T-003,Familiar,185,2104600
+VL00739,2025-03,Pena,Centro,Moderno,C-M-001,Individual,300,1209700
+VL00740,2025-03,Pena,Centro,Moderno,C-M-002,Individual,244,1008000
+VL00741,2025-03,Pena,Centro,Moderno,C-M-003,Individual,299,1334500
+VL00742,2025-03,Pena,Centro,Moderno,C-M-001,Familiar,250,2896000
+VL00743,2025-03,Pena,Centro,Moderno,C-M-002,Familiar,290,3492800
+VL00744,2025-03,Pena,Centro,Moderno,C-M-003,Familiar,218,2410200
+VL00745,2025-03,Pena,Centro Oriente,Tradicional,CO-T-001,Individual,194,870100
+VL00746,2025-03,Pena,Centro Oriente,Tradicional,CO-T-002,Individual,274,1175200
+VL00747,2025-03,Pena,Centro Oriente,Tradicional,CO-T-003,Individual,301,1323800
+VL00748,2025-03,Pena,Centro Oriente,Tradicional,CO-T-001,Familiar,236,2717800
+VL00749,2025-03,Pena,Centro Oriente,Tradicional,CO-T-002,Familiar,316,3919800
+VL00750,2025-03,Pena,Centro Oriente,Tradicional,CO-T-003,Familiar,331,4115600
+VL00751,2025-03,Pena,Centro Oriente,Moderno,CO-M-001,Individual,282,1131100
+VL00752,2025-03,Pena,Centro Oriente,Moderno,CO-M-002,Individual,291,1256000
+VL00753,2025-03,Pena,Centro Oriente,Moderno,CO-M-003,Individual,330,1335100
+VL00754,2025-03,Pena,Centro Oriente,Moderno,CO-M-001,Familiar,275,3460600
+VL00755,2025-03,Pena,Centro Oriente,Moderno,CO-M-002,Familiar,254,3036600
+VL00756,2025-03,Pena,Centro Oriente,Moderno,CO-M-003,Familiar,271,3041500
+VL00757,2025-03,Pena,Antioquia,Tradicional,A-T-001,Individual,261,1118900
+VL00758,2025-03,Pena,Antioquia,Tradicional,A-T-002,Individual,197,774700
+VL00759,2025-03,Pena,Antioquia,Tradicional,A-T-003,Individual,274,1121000
+VL00760,2025-03,Pena,Antioquia,Tradicional,A-T-001,Familiar,233,2665600
+VL00761,2025-03,Pena,Antioquia,Tradicional,A-T-002,Familiar,195,2392100
+VL00762,2025-03,Pena,Antioquia,Tradicional,A-T-003,Familiar,306,3419000
+VL00763,2025-03,Pena,Antioquia,Moderno,A-M-001,Individual,234,1028200
+VL00764,2025-03,Pena,Antioquia,Moderno,A-M-002,Individual,258,1039000
+VL00765,2025-03,Pena,Antioquia,Moderno,A-M-003,Individual,315,1398500
+VL00766,2025-03,Pena,Antioquia,Moderno,A-M-001,Familiar,328,3972400
+VL00767,2025-03,Pena,Antioquia,Moderno,A-M-002,Familiar,296,3438000
+VL00768,2025-03,Pena,Antioquia,Moderno,A-M-003,Familiar,195,2460000
+VL00769,2025-03,Pena,Pacífico,Tradicional,P-T-001,Individual,200,875800
+VL00770,2025-03,Pena,Pacífico,Tradicional,P-T-002,Individual,211,840300
+VL00771,2025-03,Pena,Pacífico,Tradicional,P-T-003,Individual,266,1160400
+VL00772,2025-03,Pena,Pacífico,Tradicional,P-T-001,Familiar,181,2163300
+VL00773,2025-03,Pena,Pacífico,Tradicional,P-T-002,Familiar,180,1983000
+VL00774,2025-03,Pena,Pacífico,Tradicional,P-T-003,Familiar,302,3592500
+VL00775,2025-03,Pena,Pacífico,Moderno,P-M-001,Individual,271,1072700
+VL00776,2025-03,Pena,Pacífico,Moderno,P-M-002,Individual,201,859000
+VL00777,2025-03,Pena,Pacífico,Moderno,P-M-003,Individual,229,933400
+VL00778,2025-03,Pena,Pacífico,Moderno,P-M-001,Familiar,311,3688900
+VL00779,2025-03,Pena,Pacífico,Moderno,P-M-002,Familiar,328,3927400
+VL00780,2025-03,Pena,Pacífico,Moderno,P-M-003,Familiar,238,2933500
+VL00781,2025-03,Trébol,Caribe,Tradicional,C-T-001,Individual,214,886300
+VL00782,2025-03,Trébol,Caribe,Tradicional,C-T-002,Individual,215,911500
+VL00783,2025-03,Trébol,Caribe,Tradicional,C-T-003,Individual,205,892900
+VL00784,2025-03,Trébol,Caribe,Tradicional,C-T-001,Familiar,279,3314500
+VL00785,2025-03,Trébol,Caribe,Tradicional,C-T-002,Familiar,215,2583200
+VL00786,2025-03,Trébol,Caribe,Tradicional,C-T-003,Familiar,266,2943600
+VL00787,2025-03,Trébol,Caribe,Moderno,C-M-001,Individual,197,867600
+VL00788,2025-03,Trébol,Caribe,Moderno,C-M-002,Individual,199,858300
+VL00789,2025-03,Trébol,Caribe,Moderno,C-M-003,Individual,272,1068200
+VL00790,2025-03,Trébol,Caribe,Moderno,C-M-001,Familiar,209,2499800
+VL00791,2025-03,Trébol,Caribe,Moderno,C-M-002,Familiar,205,2536400
+VL00792,2025-03,Trébol,Caribe,Moderno,C-M-003,Familiar,203,2300400
+VL00793,2025-03,Trébol,Centro,Tradicional,C-T-001,Individual,183,810100
+VL00794,2025-03,Trébol,Centro,Tradicional,C-T-002,Individual,293,1154800
+VL00795,2025-03,Trébol,Centro,Tradicional,C-T-003,Individual,207,898800
+VL00796,2025-03,Trébol,Centro,Tradicional,C-T-001,Familiar,296,3407700
+VL00797,2025-03,Trébol,Centro,Tradicional,C-T-002,Familiar,187,2055100
+VL00798,2025-03,Trébol,Centro,Tradicional,C-T-003,Familiar,323,4046700
+VL00799,2025-03,Trébol,Centro,Moderno,C-M-001,Individual,209,856000
+VL00800,2025-03,Trébol,Centro,Moderno,C-M-002,Individual,252,1041100
+VL00801,2025-03,Trébol,Centro,Moderno,C-M-003,Individual,265,1073000
+VL00802,2025-03,Trébol,Centro,Moderno,C-M-001,Familiar,257,2879400
+VL00803,2025-03,Trébol,Centro,Moderno,C-M-002,Familiar,291,3202800
+VL00804,2025-03,Trébol,Centro,Moderno,C-M-003,Familiar,210,2370700
+VL00805,2025-03,Trébol,Centro Oriente,Tradicional,CO-T-001,Individual,306,1354300
+VL00806,2025-03,Trébol,Centro Oriente,Tradicional,CO-T-002,Individual,181,773400
+VL00807,2025-03,Trébol,Centro Oriente,Tradicional,CO-T-003,Individual,188,752800
+VL00808,2025-03,Trébol,Centro Oriente,Tradicional,CO-T-001,Familiar,255,3157800
+VL00809,2025-03,Trébol,Centro Oriente,Tradicional,CO-T-002,Familiar,265,2981700
+VL00810,2025-03,Trébol,Centro Oriente,Tradicional,CO-T-003,Familiar,339,4073700
+VL00811,2025-03,Trébol,Centro Oriente,Moderno,CO-M-001,Individual,308,1281900
+VL00812,2025-03,Trébol,Centro Oriente,Moderno,CO-M-002,Individual,230,946500
+VL00813,2025-03,Trébol,Centro Oriente,Moderno,CO-M-003,Individual,227,975900
+VL00814,2025-03,Trébol,Centro Oriente,Moderno,CO-M-001,Familiar,275,3343300
+VL00815,2025-03,Trébol,Centro Oriente,Moderno,CO-M-002,Familiar,283,3495400
+VL00816,2025-03,Trébol,Centro Oriente,Moderno,CO-M-003,Familiar,278,3229800
+VL00817,2025-03,Trébol,Antioquia,Tradicional,A-T-001,Individual,310,1235600
+VL00818,2025-03,Trébol,Antioquia,Tradicional,A-T-002,Individual,293,1244500
+VL00819,2025-03,Trébol,Antioquia,Tradicional,A-T-003,Individual,203,826400
+VL00820,2025-03,Trébol,Antioquia,Tradicional,A-T-001,Familiar,204,2310500
+VL00821,2025-03,Trébol,Antioquia,Tradicional,A-T-002,Familiar,180,1979400
+VL00822,2025-03,Trébol,Antioquia,Tradicional,A-T-003,Familiar,285,3186100
+VL00823,2025-03,Trébol,Antioquia,Moderno,A-M-001,Individual,305,1225600
+VL00824,2025-03,Trébol,Antioquia,Moderno,A-M-002,Individual,279,1229700
+VL00825,2025-03,Trébol,Antioquia,Moderno,A-M-003,Individual,333,1414400
+VL00826,2025-03,Trébol,Antioquia,Moderno,A-M-001,Familiar,289,3598300
+VL00827,2025-03,Trébol,Antioquia,Moderno,A-M-002,Familiar,309,3662700
+VL00828,2025-03,Trébol,Antioquia,Moderno,A-M-003,Familiar,214,2631100
+VL00829,2025-03,Trébol,Pacífico,Tradicional,P-T-001,Individual,189,801100
+VL00830,2025-03,Trébol,Pacífico,Tradicional,P-T-002,Individual,328,1356700
+VL00831,2025-03,Trébol,Pacífico,Tradicional,P-T-003,Individual,271,1119300
+VL00832,2025-03,Trébol,Pacífico,Tradicional,P-T-001,Familiar,254,3181800
+VL00833,2025-03,Trébol,Pacífico,Tradicional,P-T-002,Familiar,303,3690400
+VL00834,2025-03,Trébol,Pacífico,Tradicional,P-T-003,Familiar,202,2414200
+VL00835,2025-03,Trébol,Pacífico,Moderno,P-M-001,Individual,213,931300
+VL00836,2025-03,Trébol,Pacífico,Moderno,P-M-002,Individual,218,970100
+VL00837,2025-03,Trébol,Pacífico,Moderno,P-M-003,Individual,187,781000
+VL00838,2025-03,Trébol,Pacífico,Moderno,P-M-001,Familiar,222,2605400
+VL00839,2025-03,Trébol,Pacífico,Moderno,P-M-002,Familiar,184,2097600
+VL00840,2025-03,Trébol,Pacífico,Moderno,P-M-003,Familiar,248,2945400
+VL00841,2025-03,Cumbre,Caribe,Tradicional,C-T-001,Individual,208,858000
+VL00842,2025-03,Cumbre,Caribe,Tradicional,C-T-002,Individual,315,1307800
+VL00843,2025-03,Cumbre,Caribe,Tradicional,C-T-003,Individual,260,1150100
+VL00844,2025-03,Cumbre,Caribe,Tradicional,C-T-001,Familiar,295,3514800
+VL00845,2025-03,Cumbre,Caribe,Tradicional,C-T-002,Familiar,194,2243600
+VL00846,2025-03,Cumbre,Caribe,Tradicional,C-T-003,Familiar,197,2169100
+VL00847,2025-03,Cumbre,Caribe,Moderno,C-M-001,Individual,267,1093500
+VL00848,2025-03,Cumbre,Caribe,Moderno,C-M-002,Individual,267,1123700
+VL00849,2025-03,Cumbre,Caribe,Moderno,C-M-003,Individual,222,874800
+VL00850,2025-03,Cumbre,Caribe,Moderno,C-M-001,Familiar,214,2517200
+VL00851,2025-03,Cumbre,Caribe,Moderno,C-M-002,Familiar,225,2508100
+VL00852,2025-03,Cumbre,Caribe,Moderno,C-M-003,Familiar,223,2532600
+VL00853,2025-03,Cumbre,Centro,Tradicional,C-T-001,Individual,217,877300
+VL00854,2025-03,Cumbre,Centro,Tradicional,C-T-002,Individual,215,949600
+VL00855,2025-03,Cumbre,Centro,Tradicional,C-T-003,Individual,225,996500
+VL00856,2025-03,Cumbre,Centro,Tradicional,C-T-001,Familiar,320,3931200
+VL00857,2025-03,Cumbre,Centro,Tradicional,C-T-002,Familiar,205,2468400
+VL00858,2025-03,Cumbre,Centro,Tradicional,C-T-003,Familiar,317,3640200
+VL00859,2025-03,Cumbre,Centro,Moderno,C-M-001,Individual,231,992100
+VL00860,2025-03,Cumbre,Centro,Moderno,C-M-002,Individual,319,1393600
+VL00861,2025-03,Cumbre,Centro,Moderno,C-M-003,Individual,245,1003300
+VL00862,2025-03,Cumbre,Centro,Moderno,C-M-001,Familiar,191,2131100
+VL00863,2025-03,Cumbre,Centro,Moderno,C-M-002,Familiar,272,3212500
+VL00864,2025-03,Cumbre,Centro,Moderno,C-M-003,Familiar,292,3594100
+VL00865,2025-03,Cumbre,Centro Oriente,Tradicional,CO-T-001,Individual,256,1088900
+VL00866,2025-03,Cumbre,Centro Oriente,Tradicional,CO-T-002,Individual,206,859900
+VL00867,2025-03,Cumbre,Centro Oriente,Tradicional,CO-T-003,Individual,257,1062100
+VL00868,2025-03,Cumbre,Centro Oriente,Tradicional,CO-T-001,Familiar,249,2825100
+VL00869,2025-03,Cumbre,Centro Oriente,Tradicional,CO-T-002,Familiar,233,2626700
+VL00870,2025-03,Cumbre,Centro Oriente,Tradicional,CO-T-003,Familiar,216,2618100
+VL00871,2025-03,Cumbre,Centro Oriente,Moderno,CO-M-001,Individual,267,1056700
+VL00872,2025-03,Cumbre,Centro Oriente,Moderno,CO-M-002,Individual,223,965100
+VL00873,2025-03,Cumbre,Centro Oriente,Moderno,CO-M-003,Individual,213,917500
+VL00874,2025-03,Cumbre,Centro Oriente,Moderno,CO-M-001,Familiar,226,2699800
+VL00875,2025-03,Cumbre,Centro Oriente,Moderno,CO-M-002,Familiar,245,2880400
+VL00876,2025-03,Cumbre,Centro Oriente,Moderno,CO-M-003,Familiar,190,2094600
+VL00877,2025-03,Cumbre,Antioquia,Tradicional,A-T-001,Individual,327,1294400
+VL00878,2025-03,Cumbre,Antioquia,Tradicional,A-T-002,Individual,255,1114100
+VL00879,2025-03,Cumbre,Antioquia,Tradicional,A-T-003,Individual,318,1426200
+VL00880,2025-03,Cumbre,Antioquia,Tradicional,A-T-001,Familiar,204,2308200
+VL00881,2025-03,Cumbre,Antioquia,Tradicional,A-T-002,Familiar,235,2879000
+VL00882,2025-03,Cumbre,Antioquia,Tradicional,A-T-003,Familiar,278,3188700
+VL00883,2025-03,Cumbre,Antioquia,Moderno,A-M-001,Individual,190,811600
+VL00884,2025-03,Cumbre,Antioquia,Moderno,A-M-002,Individual,285,1230000
+VL00885,2025-03,Cumbre,Antioquia,Moderno,A-M-003,Individual,290,1294300
+VL00886,2025-03,Cumbre,Antioquia,Moderno,A-M-001,Familiar,286,3166500
+VL00887,2025-03,Cumbre,Antioquia,Moderno,A-M-002,Familiar,232,2763100
+VL00888,2025-03,Cumbre,Antioquia,Moderno,A-M-003,Familiar,288,3355500
+VL00889,2025-03,Cumbre,Pacífico,Tradicional,P-T-001,Individual,241,1020200
+VL00890,2025-03,Cumbre,Pacífico,Tradicional,P-T-002,Individual,196,796200
+VL00891,2025-03,Cumbre,Pacífico,Tradicional,P-T-003,Individual,223,959100
+VL00892,2025-03,Cumbre,Pacífico,Tradicional,P-T-001,Familiar,315,3941400
+VL00893,2025-03,Cumbre,Pacífico,Tradicional,P-T-002,Familiar,225,2779500
+VL00894,2025-03,Cumbre,Pacífico,Tradicional,P-T-003,Familiar,302,3648300
+VL00895,2025-03,Cumbre,Pacífico,Moderno,P-M-001,Individual,193,761600
+VL00896,2025-03,Cumbre,Pacífico,Moderno,P-M-002,Individual,194,822900
+VL00897,2025-03,Cumbre,Pacífico,Moderno,P-M-003,Individual,219,887800
+VL00898,2025-03,Cumbre,Pacífico,Moderno,P-M-001,Familiar,319,3790700
+VL00899,2025-03,Cumbre,Pacífico,Moderno,P-M-002,Familiar,288,3411500
+VL00900,2025-03,Cumbre,Pacífico,Moderno,P-M-003,Familiar,193,2121000
+VL00901,2025-04,Alba,Caribe,Tradicional,C-T-001,Individual,207,868300
+VL00902,2025-04,Alba,Caribe,Tradicional,C-T-002,Individual,304,1291500
+VL00903,2025-04,Alba,Caribe,Tradicional,C-T-003,Individual,202,826000
+VL00904,2025-04,Alba,Caribe,Tradicional,C-T-001,Familiar,202,2472700
+VL00905,2025-04,Alba,Caribe,Tradicional,C-T-002,Familiar,298,3720200
+VL00906,2025-04,Alba,Caribe,Tradicional,C-T-003,Familiar,355,4004300
+VL00907,2025-04,Alba,Caribe,Moderno,C-M-001,Individual,277,1226100
+VL00908,2025-04,Alba,Caribe,Moderno,C-M-002,Individual,201,884700
+VL00909,2025-04,Alba,Caribe,Moderno,C-M-003,Individual,339,1472900
+VL00910,2025-04,Alba,Caribe,Moderno,C-M-001,Familiar,262,3001100
+VL00911,2025-04,Alba,Caribe,Moderno,C-M-002,Familiar,298,3390200
+VL00912,2025-04,Alba,Caribe,Moderno,C-M-003,Familiar,339,4110500
+VL00913,2025-04,Alba,Centro,Tradicional,C-T-001,Individual,766,3387400
+VL00914,2025-04,Alba,Centro,Tradicional,C-T-002,Individual,626,2621200
+VL00915,2025-04,Alba,Centro,Tradicional,C-T-003,Individual,631,2818900
+VL00916,2025-04,Alba,Centro,Tradicional,C-T-001,Familiar,876,10302400
+VL00917,2025-04,Alba,Centro,Tradicional,C-T-002,Familiar,486,5951600
+VL00918,2025-04,Alba,Centro,Tradicional,C-T-003,Familiar,866,10354900
+VL00919,2025-04,Alba,Centro,Moderno,C-M-001,Individual,795,3283700
+VL00920,2025-04,Alba,Centro,Moderno,C-M-002,Individual,488,2017300
+VL00921,2025-04,Alba,Centro,Moderno,C-M-003,Individual,520,2110600
+VL00922,2025-04,Alba,Centro,Moderno,C-M-001,Familiar,607,7361600
+VL00923,2025-04,Alba,Centro,Moderno,C-M-002,Familiar,607,6684300
+VL00924,2025-04,Alba,Centro,Moderno,C-M-003,Familiar,898,9994200
+VL00925,2025-04,Alba,Centro-Oriente,Tradicional,CO-T-001,Individual,187,774200
+VL00926,2025-04,Alba,Centro Oriente,Tradicional,CO-T-002,Individual,293,1219600
+VL00927,2025-04,Alba,Centro Oriente,Tradicional,CO-T-003,Individual,263,1141400
+VL00928,2025-04,Alba,Centro-Oriente,Tradicional,CO-T-001,Familiar,270,3136200
+VL00929,2025-04,Alba,Centro-Oriente,Tradicional,CO-T-002,Familiar,249,3009600
+VL00930,2025-04,Alba,Centro Oriente,Tradicional,CO-T-003,Familiar,178,2095400
+VL00931,2025-04,Alba,Centro-Oriente,Moderno,CO-M-001,Individual,198,787800
+VL00932,2025-04,Alba,Centro-Oriente,Moderno,CO-M-002,Individual,303,1304100
+VL00933,2025-04,Alba,Centro-Oriente,Moderno,CO-M-003,Individual,209,850400
+VL00934,2025-04,Alba,Centro Oriente,Moderno,CO-M-001,Familiar,233,2713900
+VL00935,2025-04,Alba,Centro Oriente,Moderno,CO-M-002,Familiar,188,2139400
+VL00936,2025-04,Alba,Centro Oriente,Moderno,CO-M-003,Familiar,278,3470700
+VL00937,2025-04,Alba,Antioquia,Tradicional,A-T-001,Individual,256,1126400
+VL00938,2025-04,Alba,Antioquia,Tradicional,A-T-002,Individual,298,1203800
+VL00939,2025-04,Alba,Antioquia,Tradicional,A-T-003,Individual,307,1304200
+VL00940,2025-04,Alba,Antioquia,Tradicional,A-T-001,Familiar,264,3110000
+VL00941,2025-04,Alba,Antioquia,Tradicional,A-T-002,Familiar,388,4765800
+VL00942,2025-04,Alba,Antioquia,Tradicional,A-T-003,Familiar,303,3662100
+VL00943,2025-04,Alba,Antioquia,Moderno,A-M-001,Individual,413,1777500
+VL00944,2025-04,Alba,Antioquia,Moderno,A-M-002,Individual,249,1046200
+VL00945,2025-04,Alba,Antioquia,Moderno,A-M-003,Individual,363,1512700
+VL00946,2025-04,Alba,Antioquia,Moderno,A-M-001,Familiar,359,4027300
+VL00947,2025-04,Alba,Antioquia,Moderno,A-M-002,Familiar,331,4022900
+VL00948,2025-04,Alba,Antioquia,Moderno,A-M-003,Familiar,345,3880800
+VL00949,2025-04,Alba,Pacífico,Tradicional,P-T-001,Individual,48,214400
+VL00950,2025-04,Alba,Pacífico,Tradicional,P-T-002,Individual,62,252100
+VL00951,2025-04,Alba,Pacífico,Tradicional,P-T-003,Individual,69,275400
+VL00952,2025-04,Alba,Pacífico,Tradicional,P-T-001,Familiar,54,638100
+VL00953,2025-04,Alba,Pacífico,Tradicional,P-T-002,Familiar,48,528700
+VL00954,2025-04,Alba,Pacífico,Tradicional,P-T-003,Familiar,72,833300
+VL00955,2025-04,Alba,Pacífico,Moderno,P-M-001,Individual,44,183200
+VL00956,2025-04,Alba,Pacífico,Moderno,P-M-002,Individual,49,193900
+VL00957,2025-04,Alba,Pacífico,Moderno,P-M-003,Individual,62,256100
+VL00958,2025-04,Alba,Pacífico,Moderno,P-M-001,Familiar,63,730800
+VL00959,2025-04,Alba,Pacífico,Moderno,P-M-002,Familiar,52,627600
+VL00960,2025-04,Alba,Pacífico,Moderno,P-M-003,Familiar,43,474200
+VL00961,2025-04,Peña,Caribe,Tradicional,C-T-001,Individual,145,647500
+VL00962,2025-04,Peña,Caribe,Tradicional,C-T-002,Individual,241,1071200
+VL00963,2025-04,Peña,Caribe,Tradicional,C-T-003,Individual,213,922200
+VL00964,2025-04,Peña,Caribe,Tradicional,C-T-001,Familiar,164,1812200
+VL00965,2025-04,Peña,Caribe,Tradicional,C-T-002,Familiar,224,2491500
+VL00966,2025-04,Peña,Caribe,Tradicional,C-T-003,Familiar,239,2997100
+VL00967,2025-04,Peña,Caribe,Moderno,C-M-001,Individual,171,707900
+VL00968,2025-04,Peña,Caribe,Moderno,C-M-002,Individual,178,748900
+VL00969,2025-04,Peña,Caribe,Moderno,C-M-003,Individual,210,856100
+VL00970,2025-04,Peña,Caribe,Moderno,C-M-001,Familiar,185,2226800
+VL00971,2025-04,Peña,Caribe,Moderno,C-M-002,Familiar,262,3165200
+VL00972,2025-04,Peña,Caribe,Moderno,C-M-003,Familiar,167,2004200
+VL00973,2025-04,Peña,Centro,Tradicional,C-T-001,Individual,181,797500
+VL00974,2025-04,Peña,Centro,Tradicional,C-T-002,Individual,165,653800
+VL00975,2025-04,Peña,Centro,Tradicional,C-T-003,Individual,226,965200
+VL00976,2025-04,Peña,Centro,Tradicional,C-T-001,Familiar,234,2759800
+VL00977,2025-04,Peña,Centro,Tradicional,C-T-002,Familiar,146,1784200
+VL00978,2025-04,Peña,Centro,Tradicional,C-T-003,Familiar,189,2347400
+VL00979,2025-04,Peña,Centro,Moderno,C-M-001,Individual,188,760200
+VL00980,2025-04,Peña,Centro,Moderno,C-M-002,Individual,238,994600
+VL00981,2025-04,Peña,Centro,Moderno,C-M-003,Individual,157,656400
+VL00982,2025-04,Peña,Centro,Moderno,C-M-001,Familiar,225,2581700
+VL00983,2025-04,Peña,Centro,Moderno,C-M-002,Familiar,194,2228300
+VL00984,2025-04,Peña,Centro,Moderno,C-M-003,Familiar,144,1747800
+VL00985,2025-04,Peña,Centro Oriente,Tradicional,CO-T-001,Individual,246,1032100
+VL00986,2025-04,Peña,Centro Oriente,Tradicional,CO-T-002,Individual,218,943300
+VL00987,2025-04,Peña,Centro Oriente,Tradicional,CO-T-003,Individual,191,764400
+VL00988,2025-04,Peña,Centro Oriente,Tradicional,CO-T-001,Familiar,234,2937000
+VL00989,2025-04,Peña,Centro Oriente,Tradicional,CO-T-002,Familiar,253,3116400
+VL00990,2025-04,Peña,Centro Oriente,Tradicional,CO-T-003,Familiar,154,1810600
+VL00991,2025-04,Peña,Centro Oriente,Moderno,CO-M-001,Individual,239,993100
+VL00992,2025-04,Peña,Centro Oriente,Moderno,CO-M-002,Individual,247,1053800
+VL00993,2025-04,Peña,Centro Oriente,Moderno,CO-M-003,Individual,228,1008300
+VL00994,2025-04,Peña,Centro Oriente,Moderno,CO-M-001,Familiar,214,2700600
+VL00995,2025-04,Peña,Centro Oriente,Moderno,CO-M-002,Familiar,260,3124400
+VL00996,2025-04,Peña,Centro Oriente,Moderno,CO-M-003,Familiar,261,3279600
+VL00997,2025-04,Peña,Antioquia,Tradicional,A-T-001,Individual,262,1064800
+VL00998,2025-04,Peña,Antioquia,Tradicional,A-T-002,Individual,250,1047400
+VL00999,2025-04,Peña,Antioquia,Tradicional,A-T-003,Individual,208,821700
+VL01000,2025-04,Peña,Antioquia,Tradicional,A-T-001,Familiar,270,3081500
+VL01001,2025-04,Peña,Antioquia,Tradicional,A-T-002,Familiar,220,2647600
+VL01002,2025-04,Peña,Antioquia,Tradicional,A-T-003,Familiar,264,3159100
+VL01003,2025-04,Peña,Antioquia,Moderno,A-M-001,Individual,185,775800
+VL01004,2025-04,Peña,Antioquia,Moderno,A-M-002,Individual,250,1015700
+VL01005,2025-04,Peña,Antioquia,Moderno,A-M-003,Individual,246,1073300
+VL01006,2025-04,Peña,Antioquia,Moderno,A-M-001,Familiar,229,2533900
+VL01007,2025-04,Peña,Antioquia,Moderno,A-M-002,Familiar,160,1903100
+VL01008,2025-04,Peña,Antioquia,Moderno,A-M-003,Familiar,170,1942800
+VL01009,2025-04,Peña,Pacífico,Tradicional,P-T-001,Individual,241,1037000
+VL01010,2025-04,Peña,Pacífico,Tradicional,P-T-002,Individual,254,1118100
+VL01011,2025-04,Peña,Pacífico,Tradicional,P-T-003,Individual,248,976400
+VL01012,2025-04,Peña,Pacífico,Tradicional,P-T-001,Familiar,255,2825700
+VL01013,2025-04,Peña,Pacífico,Tradicional,P-T-002,Familiar,197,2399400
+VL01014,2025-04,Peña,Pacífico,Tradicional,P-T-003,Familiar,197,2317500
+VL01015,2025-04,Peña,Pacífico,Moderno,P-M-001,Individual,188,809600
+VL01016,2025-04,Peña,Pacífico,Moderno,P-M-002,Individual,206,812300
+VL01017,2025-04,Peña,Pacífico,Moderno,P-M-003,Individual,270,1156200
+VL01018,2025-04,Peña,Pacífico,Moderno,P-M-001,Familiar,226,2707100
+VL01019,2025-04,Peña,Pacífico,Moderno,P-M-002,Familiar,252,2861000
+VL01020,2025-04,Peña,Pacífico,Moderno,P-M-003,Familiar,260,2877100
+VL01021,2025-04,Pena,Caribe,Tradicional,C-T-001,Individual,363,1612200
+VL01022,2025-04,Pena,Caribe,Tradicional,C-T-002,Individual,204,888300
+VL01023,2025-04,Pena,Caribe,Tradicional,C-T-003,Individual,234,949200
+VL01024,2025-04,Pena,Caribe,Tradicional,C-T-001,Familiar,352,4098500
+VL01025,2025-04,Pena,Caribe,Tradicional,C-T-002,Familiar,301,3637600
+VL01026,2025-04,Pena,Caribe,Tradicional,C-T-003,Familiar,308,3871200
+VL01027,2025-04,Pena,Caribe,Moderno,C-M-001,Individual,333,1469300
+VL01028,2025-04,Pena,Caribe,Moderno,C-M-002,Individual,243,999100
+VL01029,2025-04,Pena,Caribe,Moderno,C-M-003,Individual,233,982400
+VL01030,2025-04,Pena,Caribe,Moderno,C-M-001,Familiar,327,3646500
+VL01031,2025-04,Pena,Caribe,Moderno,C-M-002,Familiar,349,4305100
+VL01032,2025-04,Pena,Caribe,Moderno,C-M-003,Familiar,343,4129200
+VL01033,2025-04,Pena,Centro,Tradicional,C-T-001,Individual,231,915500
+VL01034,2025-04,Pena,Centro,Tradicional,C-T-002,Individual,207,914300
+VL01035,2025-04,Pena,Centro,Tradicional,C-T-003,Individual,211,937700
+VL01036,2025-04,Pena,Centro,Tradicional,C-T-001,Familiar,286,3168600
+VL01037,2025-04,Pena,Centro,Tradicional,C-T-002,Familiar,308,3518500
+VL01038,2025-04,Pena,Centro,Tradicional,C-T-003,Familiar,365,4325800
+VL01039,2025-04,Pena,Centro,Moderno,C-M-001,Individual,282,1121000
+VL01040,2025-04,Pena,Centro,Moderno,C-M-002,Individual,317,1374400
+VL01041,2025-04,Pena,Centro,Moderno,C-M-003,Individual,290,1177000
+VL01042,2025-04,Pena,Centro,Moderno,C-M-001,Familiar,242,2809000
+VL01043,2025-04,Pena,Centro,Moderno,C-M-002,Familiar,299,3692200
+VL01044,2025-04,Pena,Centro,Moderno,C-M-003,Familiar,338,4129400
+VL01045,2025-04,Pena,Centro Oriente,Tradicional,CO-T-001,Individual,322,1406900
+VL01046,2025-04,Pena,Centro Oriente,Tradicional,CO-T-002,Individual,220,946400
+VL01047,2025-04,Pena,Centro Oriente,Tradicional,CO-T-003,Individual,286,1248600
+VL01048,2025-04,Pena,Centro Oriente,Tradicional,CO-T-001,Familiar,328,3936200
+VL01049,2025-04,Pena,Centro Oriente,Tradicional,CO-T-002,Familiar,342,4046700
+VL01050,2025-04,Pena,Centro Oriente,Tradicional,CO-T-003,Familiar,282,3550400
+VL01051,2025-04,Pena,Centro Oriente,Moderno,CO-M-001,Individual,210,941900
+VL01052,2025-04,Pena,Centro Oriente,Moderno,CO-M-002,Individual,234,1027200
+VL01053,2025-04,Pena,Centro Oriente,Moderno,CO-M-003,Individual,270,1080300
+VL01054,2025-04,Pena,Centro Oriente,Moderno,CO-M-001,Familiar,248,3084000
+VL01055,2025-04,Pena,Centro Oriente,Moderno,CO-M-002,Familiar,321,3988300
+VL01056,2025-04,Pena,Centro Oriente,Moderno,CO-M-003,Familiar,299,3472700
+VL01057,2025-04,Pena,Antioquia,Tradicional,A-T-001,Individual,331,1418300
+VL01058,2025-04,Pena,Antioquia,Tradicional,A-T-002,Individual,306,1318900
+VL01059,2025-04,Pena,Antioquia,Tradicional,A-T-003,Individual,204,844500
+VL01060,2025-04,Pena,Antioquia,Tradicional,A-T-001,Familiar,307,3437200
+VL01061,2025-04,Pena,Antioquia,Tradicional,A-T-002,Familiar,253,3099800
+VL01062,2025-04,Pena,Antioquia,Tradicional,A-T-003,Familiar,329,3762700
+VL01063,2025-04,Pena,Antioquia,Moderno,A-M-001,Individual,370,1549400
+VL01064,2025-04,Pena,Antioquia,Moderno,A-M-002,Individual,251,1052500
+VL01065,2025-04,Pena,Antioquia,Moderno,A-M-003,Individual,298,1324100
+VL01066,2025-04,Pena,Antioquia,Moderno,A-M-001,Familiar,359,4242100
+VL01067,2025-04,Pena,Antioquia,Moderno,A-M-002,Familiar,358,4170000
+VL01068,2025-04,Pena,Antioquia,Moderno,A-M-003,Familiar,240,2904300
+VL01069,2025-04,Pena,Pacífico,Tradicional,P-T-001,Individual,231,905000
+VL01070,2025-04,Pena,Pacífico,Tradicional,P-T-002,Individual,253,1110300
+VL01071,2025-04,Pena,Pacífico,Tradicional,P-T-003,Individual,331,1385000
+VL01072,2025-04,Pena,Pacífico,Tradicional,P-T-001,Familiar,365,4200800
+VL01073,2025-04,Pena,Pacífico,Tradicional,P-T-002,Familiar,318,3681100
+VL01074,2025-04,Pena,Pacífico,Tradicional,P-T-003,Familiar,246,2737300
+VL01075,2025-04,Pena,Pacífico,Moderno,P-M-001,Individual,329,1371500
+VL01076,2025-04,Pena,Pacífico,Moderno,P-M-002,Individual,285,1163700
+VL01077,2025-04,Pena,Pacífico,Moderno,P-M-003,Individual,316,1253100
+VL01078,2025-04,Pena,Pacífico,Moderno,P-M-001,Familiar,211,2547800
+VL01079,2025-04,Pena,Pacífico,Moderno,P-M-002,Familiar,292,3225700
+VL01080,2025-04,Pena,Pacífico,Moderno,P-M-003,Familiar,370,4576200
+VL01081,2025-04,Trébol,Caribe,Tradicional,C-T-001,Individual,191,853000
+VL01082,2025-04,Trébol,Caribe,Tradicional,C-T-002,Individual,327,1394300
+VL01083,2025-04,Trébol,Caribe,Tradicional,C-T-003,Individual,264,1068100
+VL01084,2025-04,Trébol,Caribe,Tradicional,C-T-001,Familiar,331,3634700
+VL01085,2025-04,Trébol,Caribe,Tradicional,C-T-002,Familiar,327,3624000
+VL01086,2025-04,Trébol,Caribe,Tradicional,C-T-003,Familiar,311,3509300
+VL01087,2025-04,Trébol,Caribe,Moderno,C-M-001,Individual,296,1248400
+VL01088,2025-04,Trébol,Caribe,Moderno,C-M-002,Individual,338,1493900
+VL01089,2025-04,Trébol,Caribe,Moderno,C-M-003,Individual,273,1215100
+VL01090,2025-04,Trébol,Caribe,Moderno,C-M-001,Familiar,227,2716700
+VL01091,2025-04,Trébol,Caribe,Moderno,C-M-002,Familiar,290,3379700
+VL01092,2025-04,Trébol,Caribe,Moderno,C-M-003,Familiar,203,2361100
+VL01093,2025-04,Trébol,Centro,Tradicional,C-T-001,Individual,264,1172100
+VL01094,2025-04,Trébol,Centro,Tradicional,C-T-002,Individual,255,1100900
+VL01095,2025-04,Trébol,Centro,Tradicional,C-T-003,Individual,216,923200
+VL01096,2025-04,Trébol,Centro,Tradicional,C-T-001,Familiar,231,2899300
+VL01097,2025-04,Trébol,Centro,Tradicional,C-T-002,Familiar,289,3645200
+VL01098,2025-04,Trébol,Centro,Tradicional,C-T-003,Familiar,198,2424000
+VL01099,2025-04,Trébol,Centro,Moderno,C-M-001,Individual,278,1091300
+VL01100,2025-04,Trébol,Centro,Moderno,C-M-002,Individual,298,1213700
+VL01101,2025-04,Trébol,Centro,Moderno,C-M-003,Individual,240,1014300
+VL01102,2025-04,Trébol,Centro,Moderno,C-M-001,Familiar,225,2646900
+VL01103,2025-04,Trébol,Centro,Moderno,C-M-002,Familiar,269,3300200
+VL01104,2025-04,Trébol,Centro,Moderno,C-M-003,Familiar,197,2209100
+VL01105,2025-04,Trébol,Centro Oriente,Tradicional,CO-T-001,Individual,263,1151700
+VL01106,2025-04,Trébol,Centro Oriente,Tradicional,CO-T-002,Individual,304,1192600
+VL01107,2025-04,Trébol,Centro Oriente,Tradicional,CO-T-003,Individual,287,1221500
+VL01108,2025-04,Trébol,Centro Oriente,Tradicional,CO-T-001,Familiar,280,3329400
+VL01109,2025-04,Trébol,Centro Oriente,Tradicional,CO-T-002,Familiar,249,2776700
+VL01110,2025-04,Trébol,Centro Oriente,Tradicional,CO-T-003,Familiar,322,3970300
+VL01111,2025-04,Trébol,Centro Oriente,Moderno,CO-M-001,Individual,265,1061200
+VL01112,2025-04,Trébol,Centro Oriente,Moderno,CO-M-002,Individual,258,1145800
+VL01113,2025-04,Trébol,Centro Oriente,Moderno,CO-M-003,Individual,254,1012900
+VL01114,2025-04,Trébol,Centro Oriente,Moderno,CO-M-001,Familiar,318,3546800
+VL01115,2025-04,Trébol,Centro Oriente,Moderno,CO-M-002,Familiar,193,2340400
+VL01116,2025-04,Trébol,Centro Oriente,Moderno,CO-M-003,Familiar,227,2728500
+VL01117,2025-04,Trébol,Antioquia,Tradicional,A-T-001,Individual,304,1304100
+VL01118,2025-04,Trébol,Antioquia,Tradicional,A-T-002,Individual,265,1054900
+VL01119,2025-04,Trébol,Antioquia,Tradicional,A-T-003,Individual,247,1003700
+VL01120,2025-04,Trébol,Antioquia,Tradicional,A-T-001,Familiar,315,3520500
+VL01121,2025-04,Trébol,Antioquia,Tradicional,A-T-002,Familiar,260,2911200
+VL01122,2025-04,Trébol,Antioquia,Tradicional,A-T-003,Familiar,282,3195300
+VL01123,2025-04,Trébol,Antioquia,Moderno,A-M-001,Individual,283,1248800
+VL01124,2025-04,Trébol,Antioquia,Moderno,A-M-002,Individual,208,921800
+VL01125,2025-04,Trébol,Antioquia,Moderno,A-M-003,Individual,222,994700
+VL01126,2025-04,Trébol,Antioquia,Moderno,A-M-001,Familiar,335,4150900
+VL01127,2025-04,Trébol,Antioquia,Moderno,A-M-002,Familiar,184,2317900
+VL01128,2025-04,Trébol,Antioquia,Moderno,A-M-003,Familiar,223,2473400
+VL01129,2025-04,Trébol,Pacífico,Tradicional,P-T-001,Individual,330,1357000
+VL01130,2025-04,Trébol,Pacífico,Tradicional,P-T-002,Individual,296,1202000
+VL01131,2025-04,Trébol,Pacífico,Tradicional,P-T-003,Individual,296,1279100
+VL01132,2025-04,Trébol,Pacífico,Tradicional,P-T-001,Familiar,277,3489400
+VL01133,2025-04,Trébol,Pacífico,Tradicional,P-T-002,Familiar,310,3660700
+VL01134,2025-04,Trébol,Pacífico,Tradicional,P-T-003,Familiar,266,2968900
+VL01135,2025-04,Trébol,Pacífico,Moderno,P-M-001,Individual,213,951800
+VL01136,2025-04,Trébol,Pacífico,Moderno,P-M-002,Individual,294,1168100
+VL01137,2025-04,Trébol,Pacífico,Moderno,P-M-003,Individual,327,1310600
+VL01138,2025-04,Trébol,Pacífico,Moderno,P-M-001,Familiar,228,2553600
+VL01139,2025-04,Trébol,Pacífico,Moderno,P-M-002,Familiar,262,3304900
+VL01140,2025-04,Trébol,Pacífico,Moderno,P-M-003,Familiar,270,3015200
+VL01141,2025-04,Cumbre,Caribe,Tradicional,C-T-001,Individual,201,812200
+VL01142,2025-04,Cumbre,Caribe,Tradicional,C-T-002,Individual,333,1405000
+VL01143,2025-04,Cumbre,Caribe,Tradicional,C-T-003,Individual,293,1183000
+VL01144,2025-04,Cumbre,Caribe,Tradicional,C-T-001,Familiar,215,2380100
+VL01145,2025-04,Cumbre,Caribe,Tradicional,C-T-002,Familiar,334,4000800
+VL01146,2025-04,Cumbre,Caribe,Tradicional,C-T-003,Familiar,186,2107700
+VL01147,2025-04,Cumbre,Caribe,Moderno,C-M-001,Individual,225,918600
+VL01148,2025-04,Cumbre,Caribe,Moderno,C-M-002,Individual,185,813400
+VL01149,2025-04,Cumbre,Caribe,Moderno,C-M-003,Individual,182,805300
+VL01150,2025-04,Cumbre,Caribe,Moderno,C-M-001,Familiar,228,2690500
+VL01151,2025-04,Cumbre,Caribe,Moderno,C-M-002,Familiar,249,2955500
+VL01152,2025-04,Cumbre,Caribe,Moderno,C-M-003,Familiar,288,3351500
+VL01153,2025-04,Cumbre,Centro,Tradicional,C-T-001,Individual,209,861800
+VL01154,2025-04,Cumbre,Centro,Tradicional,C-T-002,Individual,251,1042500
+VL01155,2025-04,Cumbre,Centro,Tradicional,C-T-003,Individual,203,903000
+VL01156,2025-04,Cumbre,Centro,Tradicional,C-T-001,Familiar,264,3078800
+VL01157,2025-04,Cumbre,Centro,Tradicional,C-T-002,Familiar,298,3300900
+VL01158,2025-04,Cumbre,Centro,Tradicional,C-T-003,Familiar,320,3696100
+VL01159,2025-04,Cumbre,Centro,Moderno,C-M-001,Individual,263,1147000
+VL01160,2025-04,Cumbre,Centro,Moderno,C-M-002,Individual,319,1382900
+VL01161,2025-04,Cumbre,Centro,Moderno,C-M-003,Individual,252,1069700
+VL01162,2025-04,Cumbre,Centro,Moderno,C-M-001,Familiar,286,3152300
+VL01163,2025-04,Cumbre,Centro,Moderno,C-M-002,Familiar,291,3208000
+VL01164,2025-04,Cumbre,Centro,Moderno,C-M-003,Familiar,257,3011600
+VL01165,2025-04,Cumbre,Centro Oriente,Tradicional,CO-T-001,Individual,316,1386800
+VL01166,2025-04,Cumbre,Centro Oriente,Tradicional,CO-T-002,Individual,208,885500
+VL01167,2025-04,Cumbre,Centro Oriente,Tradicional,CO-T-003,Individual,210,904700
+VL01168,2025-04,Cumbre,Centro Oriente,Tradicional,CO-T-001,Familiar,296,3422700
+VL01169,2025-04,Cumbre,Centro Oriente,Tradicional,CO-T-002,Familiar,200,2356900
+VL01170,2025-04,Cumbre,Centro Oriente,Tradicional,CO-T-003,Familiar,242,3006700
+VL01171,2025-04,Cumbre,Centro Oriente,Moderno,CO-M-001,Individual,289,1136300
+VL01172,2025-04,Cumbre,Centro Oriente,Moderno,CO-M-002,Individual,306,1349400
+VL01173,2025-04,Cumbre,Centro Oriente,Moderno,CO-M-003,Individual,192,843700
+VL01174,2025-04,Cumbre,Centro Oriente,Moderno,CO-M-001,Familiar,218,2478400
+VL01175,2025-04,Cumbre,Centro Oriente,Moderno,CO-M-002,Familiar,222,2465800
+VL01176,2025-04,Cumbre,Centro Oriente,Moderno,CO-M-003,Familiar,283,3177500
+VL01177,2025-04,Cumbre,Antioquia,Tradicional,A-T-001,Individual,313,1243600
+VL01178,2025-04,Cumbre,Antioquia,Tradicional,A-T-002,Individual,216,875500
+VL01179,2025-04,Cumbre,Antioquia,Tradicional,A-T-003,Individual,242,1068600
+VL01180,2025-04,Cumbre,Antioquia,Tradicional,A-T-001,Familiar,255,3115400
+VL01181,2025-04,Cumbre,Antioquia,Tradicional,A-T-002,Familiar,206,2366600
+VL01182,2025-04,Cumbre,Antioquia,Tradicional,A-T-003,Familiar,194,2346700
+VL01183,2025-04,Cumbre,Antioquia,Moderno,A-M-001,Individual,262,1135000
+VL01184,2025-04,Cumbre,Antioquia,Moderno,A-M-002,Individual,285,1116900
+VL01185,2025-04,Cumbre,Antioquia,Moderno,A-M-003,Individual,329,1361400
+VL01186,2025-04,Cumbre,Antioquia,Moderno,A-M-001,Familiar,272,3310600
+VL01187,2025-04,Cumbre,Antioquia,Moderno,A-M-002,Familiar,306,3749200
+VL01188,2025-04,Cumbre,Antioquia,Moderno,A-M-003,Familiar,251,2862100
+VL01189,2025-04,Cumbre,Pacífico,Tradicional,P-T-001,Individual,290,1247200
+VL01190,2025-04,Cumbre,Pacífico,Tradicional,P-T-002,Individual,185,820000
+VL01191,2025-04,Cumbre,Pacífico,Tradicional,P-T-003,Individual,227,995500
+VL01192,2025-04,Cumbre,Pacífico,Tradicional,P-T-001,Familiar,264,3037600
+VL01193,2025-04,Cumbre,Pacífico,Tradicional,P-T-002,Familiar,208,2565400
+VL01194,2025-04,Cumbre,Pacífico,Tradicional,P-T-003,Familiar,200,2201200
+VL01195,2025-04,Cumbre,Pacífico,Moderno,P-M-001,Individual,191,822600
+VL01196,2025-04,Cumbre,Pacífico,Moderno,P-M-002,Individual,217,893700
+VL01197,2025-04,Cumbre,Pacífico,Moderno,P-M-003,Individual,269,1128500
+VL01198,2025-04,Cumbre,Pacífico,Moderno,P-M-001,Familiar,283,3439200
+VL01199,2025-04,Cumbre,Pacífico,Moderno,P-M-002,Familiar,334,4064100
+VL01200,2025-04,Cumbre,Pacífico,Moderno,P-M-003,Familiar,334,4183400
+VL01201,2025-05,Alba,Caribe,Tradicional,C-T-001,Individual,320,1320200
+VL01202,2025-05,Alba,Caribe,Tradicional,C-T-002,Individual,272,1194300
+VL01203,2025-05,Alba,Caribe,Tradicional,C-T-003,Individual,213,851200
+VL01204,2025-05,Alba,Caribe,Tradicional,C-T-001,Familiar,342,3786200
+VL01205,2025-05,Alba,Caribe,Tradicional,C-T-002,Familiar,245,2693300
+VL01206,2025-05,Alba,Caribe,Tradicional,C-T-003,Familiar,245,2703400
+VL01207,2025-05,Alba,Caribe,Moderno,C-M-001,Individual,212,866500
+VL01208,2025-05,Alba,Caribe,Moderno,C-M-002,Individual,209,820100
+VL01209,2025-05,Alba,Caribe,Moderno,C-M-003,Individual,346,1448100
+VL01210,2025-05,Alba,Caribe,Moderno,C-M-001,Familiar,193,2290400
+VL01211,2025-05,Alba,Caribe,Moderno,C-M-002,Familiar,341,4032800
+VL01212,2025-05,Alba,Caribe,Moderno,C-M-003,Familiar,332,3715900
+VL01213,2025-05,Alba,Centro,Tradicional,C-T-001,Individual,821,3312500
+VL01214,2025-05,Alba,Centro,Tradicional,C-T-002,Individual,697,3040400
+VL01215,2025-05,Alba,Centro,Tradicional,C-T-003,Individual,832,3629300
+VL01216,2025-05,Alba,Centro,Tradicional,C-T-001,Familiar,818,9337700
+VL01217,2025-05,Alba,Centro,Tradicional,C-T-002,Familiar,552,6878000
+VL01218,2025-05,Alba,Centro,Tradicional,C-T-003,Familiar,845,10213800
+VL01219,2025-05,Alba,Centro,Moderno,C-M-001,Individual,620,2451900
+VL01220,2025-05,Alba,Centro,Moderno,C-M-002,Individual,895,3984800
+VL01221,2025-05,Alba,Centro,Moderno,C-M-003,Individual,517,2292400
+VL01222,2025-05,Alba,Centro,Moderno,C-M-001,Familiar,517,6103800
+VL01223,2025-05,Alba,Centro,Moderno,C-M-002,Familiar,507,6098700
+VL01224,2025-05,Alba,Centro,Moderno,C-M-003,Familiar,491,5475400
+VL01225,2025-05,Alba,Centro-Oriente,Tradicional,CO-T-001,Individual,186,727400
+VL01226,2025-05,Alba,Centro Oriente,Tradicional,CO-T-002,Individual,214,900800
+VL01227,2025-05,Alba,Centro-Oriente,Tradicional,CO-T-003,Individual,212,923200
+VL01228,2025-05,Alba,Centro-Oriente,Tradicional,CO-T-001,Familiar,256,3109100
+VL01229,2025-05,Alba,Centro-Oriente,Tradicional,CO-T-002,Familiar,214,2462200
+VL01230,2025-05,Alba,Centro Oriente,Tradicional,CO-T-003,Familiar,247,2924800
+VL01231,2025-05,Alba,Centro Oriente,Moderno,CO-M-001,Individual,236,1036000
+VL01232,2025-05,Alba,Centro Oriente,Moderno,CO-M-002,Individual,275,1234200
+VL01233,2025-05,Alba,Centro-Oriente,Moderno,CO-M-003,Individual,259,1064200
+VL01234,2025-05,Alba,Centro Oriente,Moderno,CO-M-001,Familiar,195,2364300
+VL01235,2025-05,Alba,Centro Oriente,Moderno,CO-M-002,Familiar,325,3711500
+VL01236,2025-05,Alba,Centro Oriente,Moderno,CO-M-003,Familiar,233,2641400
+VL01237,2025-05,Alba,Antioquia,Tradicional,A-T-001,Individual,415,1840100
+VL01238,2025-05,Alba,Antioquia,Tradicional,A-T-002,Individual,309,1349200
+VL01239,2025-05,Alba,Antioquia,Tradicional,A-T-003,Individual,395,1606000
+VL01240,2025-05,Alba,Antioquia,Tradicional,A-T-001,Familiar,425,4908200
+VL01241,2025-05,Alba,Antioquia,Tradicional,A-T-002,Familiar,278,3286100
+VL01242,2025-05,Alba,Antioquia,Tradicional,A-T-003,Familiar,300,3748200
+VL01243,2025-05,Alba,Antioquia,Moderno,A-M-001,Individual,359,1463600
+VL01244,2025-05,Alba,Antioquia,Moderno,A-M-002,Individual,323,1316900
+VL01245,2025-05,Alba,Antioquia,Moderno,A-M-003,Individual,269,1174600
+VL01246,2025-05,Alba,Antioquia,Moderno,A-M-001,Familiar,243,2913800
+VL01247,2025-05,Alba,Antioquia,Moderno,A-M-002,Familiar,394,4384200
+VL01248,2025-05,Alba,Antioquia,Moderno,A-M-003,Familiar,325,3812800
+VL01249,2025-05,Alba,Pacífico,Tradicional,P-T-001,Individual,60,266000
+VL01250,2025-05,Alba,Pacífico,Tradicional,P-T-002,Individual,42,185400
+VL01251,2025-05,Alba,Pacífico,Tradicional,P-T-003,Individual,53,217800
+VL01252,2025-05,Alba,Pacífico,Tradicional,P-T-001,Familiar,42,520400
+VL01253,2025-05,Alba,Pacífico,Tradicional,P-T-002,Familiar,59,706400
+VL01254,2025-05,Alba,Pacífico,Tradicional,P-T-003,Familiar,42,474700
+VL01255,2025-05,Alba,Pacífico,Moderno,P-M-001,Individual,62,258700
+VL01256,2025-05,Alba,Pacífico,Moderno,P-M-002,Individual,48,209000
+VL01257,2025-05,Alba,Pacífico,Moderno,P-M-003,Individual,73,319700
+VL01258,2025-05,Alba,Pacífico,Moderno,P-M-001,Familiar,45,502600
+VL01259,2025-05,Alba,Pacífico,Moderno,P-M-002,Familiar,53,646300
+VL01260,2025-05,Alba,Pacífico,Moderno,P-M-003,Familiar,58,708100
+VL01261,2025-05,Peña,Caribe,Tradicional,C-T-001,Individual,262,1121200
+VL01262,2025-05,Peña,Caribe,Tradicional,C-T-002,Individual,182,781700
+VL01263,2025-05,Peña,Caribe,Tradicional,C-T-003,Individual,243,1014800
+VL01264,2025-05,Peña,Caribe,Tradicional,C-T-001,Familiar,225,2473600
+VL01265,2025-05,Peña,Caribe,Tradicional,C-T-002,Familiar,220,2542300
+VL01266,2025-05,Peña,Caribe,Tradicional,C-T-003,Familiar,149,1740300
+VL01267,2025-05,Peña,Caribe,Moderno,C-M-001,Individual,251,989700
+VL01268,2025-05,Peña,Caribe,Moderno,C-M-002,Individual,149,596100
+VL01269,2025-05,Peña,Caribe,Moderno,C-M-003,Individual,173,691500
+VL01270,2025-05,Peña,Caribe,Moderno,C-M-001,Familiar,153,1753500
+VL01271,2025-05,Peña,Caribe,Moderno,C-M-002,Familiar,165,2058200
+VL01272,2025-05,Peña,Caribe,Moderno,C-M-003,Familiar,201,2296800
+VL01273,2025-05,Peña,Centro,Tradicional,C-T-001,Individual,200,802800
+VL01274,2025-05,Peña,Centro,Tradicional,C-T-002,Individual,222,928700
+VL01275,2025-05,Peña,Centro,Tradicional,C-T-003,Individual,181,713100
+VL01276,2025-05,Peña,Centro,Tradicional,C-T-001,Familiar,224,2652100
+VL01277,2025-05,Peña,Centro,Tradicional,C-T-002,Familiar,152,1761100
+VL01278,2025-05,Peña,Centro,Tradicional,C-T-003,Familiar,188,2102500
+VL01279,2025-05,Peña,Centro,Moderno,C-M-001,Individual,230,927600
+VL01280,2025-05,Peña,Centro,Moderno,C-M-002,Individual,238,947500
+VL01281,2025-05,Peña,Centro,Moderno,C-M-003,Individual,194,840900
+VL01282,2025-05,Peña,Centro,Moderno,C-M-001,Familiar,154,1919400
+VL01283,2025-05,Peña,Centro,Moderno,C-M-002,Familiar,158,1734600
+VL01284,2025-05,Peña,Centro,Moderno,C-M-003,Familiar,214,2474100
+VL01285,2025-05,Peña,Centro Oriente,Tradicional,CO-T-001,Individual,233,952100
+VL01286,2025-05,Peña,Centro Oriente,Tradicional,CO-T-002,Individual,266,1192400
+VL01287,2025-05,Peña,Centro Oriente,Tradicional,CO-T-003,Individual,160,689900
+VL01288,2025-05,Peña,Centro Oriente,Tradicional,CO-T-001,Familiar,234,2887800
+VL01289,2025-05,Peña,Centro Oriente,Tradicional,CO-T-002,Familiar,258,3087800
+VL01290,2025-05,Peña,Centro Oriente,Tradicional,CO-T-003,Familiar,230,2747100
+VL01291,2025-05,Peña,Centro Oriente,Moderno,CO-M-001,Individual,205,911100
+VL01292,2025-05,Peña,Centro Oriente,Moderno,CO-M-002,Individual,206,845800
+VL01293,2025-05,Peña,Centro Oriente,Moderno,CO-M-003,Individual,186,761700
+VL01294,2025-05,Peña,Centro Oriente,Moderno,CO-M-001,Familiar,193,2279900
+VL01295,2025-05,Peña,Centro Oriente,Moderno,CO-M-002,Familiar,177,1972000
+VL01296,2025-05,Peña,Centro Oriente,Moderno,CO-M-003,Familiar,246,2909200
+VL01297,2025-05,Peña,Antioquia,Tradicional,A-T-001,Individual,192,799800
+VL01298,2025-05,Peña,Antioquia,Tradicional,A-T-002,Individual,265,1086500
+VL01299,2025-05,Peña,Antioquia,Tradicional,A-T-003,Individual,248,1102900
+VL01300,2025-05,Peña,Antioquia,Tradicional,A-T-001,Familiar,202,2429800
+VL01301,2025-05,Peña,Antioquia,Tradicional,A-T-002,Familiar,217,2565700
+VL01302,2025-05,Peña,Antioquia,Tradicional,A-T-003,Familiar,182,2239300
+VL01303,2025-05,Peña,Antioquia,Moderno,A-M-001,Individual,208,921800
+VL01304,2025-05,Peña,Antioquia,Moderno,A-M-002,Individual,229,996200
+VL01305,2025-05,Peña,Antioquia,Moderno,A-M-003,Individual,192,755500
+VL01306,2025-05,Peña,Antioquia,Moderno,A-M-001,Familiar,212,2341100
+VL01307,2025-05,Peña,Antioquia,Moderno,A-M-002,Familiar,153,1756500
+VL01308,2025-05,Peña,Antioquia,Moderno,A-M-003,Familiar,224,2609300
+VL01309,2025-05,Peña,Pacífico,Tradicional,P-T-001,Individual,269,1051100
+VL01310,2025-05,Peña,Pacífico,Tradicional,P-T-002,Individual,261,1158200
+VL01311,2025-05,Peña,Pacífico,Tradicional,P-T-003,Individual,216,912600
+VL01312,2025-05,Peña,Pacífico,Tradicional,P-T-001,Familiar,246,2762700
+VL01313,2025-05,Peña,Pacífico,Tradicional,P-T-002,Familiar,241,2863600
+VL01314,2025-05,Peña,Pacífico,Tradicional,P-T-003,Familiar,260,3186500
+VL01315,2025-05,Peña,Pacífico,Moderno,P-M-001,Individual,222,897600
+VL01316,2025-05,Peña,Pacífico,Moderno,P-M-002,Individual,162,646900
+VL01317,2025-05,Peña,Pacífico,Moderno,P-M-003,Individual,212,907400
+VL01318,2025-05,Peña,Pacífico,Moderno,P-M-001,Familiar,146,1706300
+VL01319,2025-05,Peña,Pacífico,Moderno,P-M-002,Familiar,185,2132700
+VL01320,2025-05,Peña,Pacífico,Moderno,P-M-003,Familiar,250,2967900
+VL01321,2025-05,Pena,Caribe,Tradicional,C-T-001,Individual,331,1482800
+VL01322,2025-05,Pena,Caribe,Tradicional,C-T-002,Individual,274,1158900
+VL01323,2025-05,Pena,Caribe,Tradicional,C-T-003,Individual,370,1486100
+VL01324,2025-05,Pena,Caribe,Tradicional,C-T-001,Familiar,310,3614200
+VL01325,2025-05,Pena,Caribe,Tradicional,C-T-002,Familiar,206,2504600
+VL01326,2025-05,Pena,Caribe,Tradicional,C-T-003,Familiar,308,3804600
+VL01327,2025-05,Pena,Caribe,Moderno,C-M-001,Individual,298,1266700
+VL01328,2025-05,Pena,Caribe,Moderno,C-M-002,Individual,205,836900
+VL01329,2025-05,Pena,Caribe,Moderno,C-M-003,Individual,358,1566800
+VL01330,2025-05,Pena,Caribe,Moderno,C-M-001,Familiar,204,2343400
+VL01331,2025-05,Pena,Caribe,Moderno,C-M-002,Familiar,365,4344300
+VL01332,2025-05,Pena,Caribe,Moderno,C-M-003,Familiar,336,4059700
+VL01333,2025-05,Pena,Centro,Tradicional,C-T-001,Individual,265,1127600
+VL01334,2025-05,Pena,Centro,Tradicional,C-T-002,Individual,266,1079000
+VL01335,2025-05,Pena,Centro,Tradicional,C-T-003,Individual,373,1534900
+VL01336,2025-05,Pena,Centro,Tradicional,C-T-001,Familiar,210,2307000
+VL01337,2025-05,Pena,Centro,Tradicional,C-T-002,Familiar,352,3962900
+VL01338,2025-05,Pena,Centro,Tradicional,C-T-003,Familiar,264,3177400
+VL01339,2025-05,Pena,Centro,Moderno,C-M-001,Individual,254,1017000
+VL01340,2025-05,Pena,Centro,Moderno,C-M-002,Individual,237,1063100
+VL01341,2025-05,Pena,Centro,Moderno,C-M-003,Individual,316,1312700
+VL01342,2025-05,Pena,Centro,Moderno,C-M-001,Familiar,213,2521300
+VL01343,2025-05,Pena,Centro,Moderno,C-M-002,Familiar,213,2357000
+VL01344,2025-05,Pena,Centro,Moderno,C-M-003,Familiar,278,3445300
+VL01345,2025-05,Pena,Centro Oriente,Tradicional,CO-T-001,Individual,234,949500
+VL01346,2025-05,Pena,Centro Oriente,Tradicional,CO-T-002,Individual,336,1409200
+VL01347,2025-05,Pena,Centro Oriente,Tradicional,CO-T-003,Individual,221,975800
+VL01348,2025-05,Pena,Centro Oriente,Tradicional,CO-T-001,Familiar,251,2813900
+VL01349,2025-05,Pena,Centro Oriente,Tradicional,CO-T-002,Familiar,337,4212000
+VL01350,2025-05,Pena,Centro Oriente,Tradicional,CO-T-003,Familiar,268,3332700
+VL01351,2025-05,Pena,Centro Oriente,Moderno,CO-M-001,Individual,297,1174100
+VL01352,2025-05,Pena,Centro Oriente,Moderno,CO-M-002,Individual,200,805100
+VL01353,2025-05,Pena,Centro Oriente,Moderno,CO-M-003,Individual,321,1283900
+VL01354,2025-05,Pena,Centro Oriente,Moderno,CO-M-001,Familiar,364,4297700
+VL01355,2025-05,Pena,Centro Oriente,Moderno,CO-M-002,Familiar,345,3908800
+VL01356,2025-05,Pena,Centro Oriente,Moderno,CO-M-003,Familiar,257,2956900
+VL01357,2025-05,Pena,Antioquia,Tradicional,A-T-001,Individual,321,1288000
+VL01358,2025-05,Pena,Antioquia,Tradicional,A-T-002,Individual,260,1116500
+VL01359,2025-05,Pena,Antioquia,Tradicional,A-T-003,Individual,301,1306500
+VL01360,2025-05,Pena,Antioquia,Tradicional,A-T-001,Familiar,362,4336700
+VL01361,2025-05,Pena,Antioquia,Tradicional,A-T-002,Familiar,292,3263300
+VL01362,2025-05,Pena,Antioquia,Tradicional,A-T-003,Familiar,248,2822700
+VL01363,2025-05,Pena,Antioquia,Moderno,A-M-001,Individual,282,1254100
+VL01364,2025-05,Pena,Antioquia,Moderno,A-M-002,Individual,201,794100
+VL01365,2025-05,Pena,Antioquia,Moderno,A-M-003,Individual,353,1393700
+VL01366,2025-05,Pena,Antioquia,Moderno,A-M-001,Familiar,319,3855500
+VL01367,2025-05,Pena,Antioquia,Moderno,A-M-002,Familiar,201,2336000
+VL01368,2025-05,Pena,Antioquia,Moderno,A-M-003,Familiar,219,2684600
+VL01369,2025-05,Pena,Pacífico,Tradicional,P-T-001,Individual,333,1466100
+VL01370,2025-05,Pena,Pacífico,Tradicional,P-T-002,Individual,228,898400
+VL01371,2025-05,Pena,Pacífico,Tradicional,P-T-003,Individual,326,1370900
+VL01372,2025-05,Pena,Pacífico,Tradicional,P-T-001,Familiar,235,2659400
+VL01373,2025-05,Pena,Pacífico,Tradicional,P-T-002,Familiar,229,2522200
+VL01374,2025-05,Pena,Pacífico,Tradicional,P-T-003,Familiar,216,2379400
+VL01375,2025-05,Pena,Pacífico,Moderno,P-M-001,Individual,220,926400
+VL01376,2025-05,Pena,Pacífico,Moderno,P-M-002,Individual,334,1314300
+VL01377,2025-05,Pena,Pacífico,Moderno,P-M-003,Individual,219,877600
+VL01378,2025-05,Pena,Pacífico,Moderno,P-M-001,Familiar,266,3178400
+VL01379,2025-05,Pena,Pacífico,Moderno,P-M-002,Familiar,299,3692600
+VL01380,2025-05,Pena,Pacífico,Moderno,P-M-003,Familiar,207,2429500
+VL01381,2025-05,Trébol,Caribe,Tradicional,C-T-001,Individual,297,1316000
+VL01382,2025-05,Trébol,Caribe,Tradicional,C-T-002,Individual,317,1288700
+VL01383,2025-05,Trébol,Caribe,Tradicional,C-T-003,Individual,226,967600
+VL01384,2025-05,Trébol,Caribe,Tradicional,C-T-001,Familiar,220,2433600
+VL01385,2025-05,Trébol,Caribe,Tradicional,C-T-002,Familiar,246,2733000
+VL01386,2025-05,Trébol,Caribe,Tradicional,C-T-003,Familiar,325,4000800
+VL01387,2025-05,Trébol,Caribe,Moderno,C-M-001,Individual,316,1387500
+VL01388,2025-05,Trébol,Caribe,Moderno,C-M-002,Individual,275,1093500
+VL01389,2025-05,Trébol,Caribe,Moderno,C-M-003,Individual,216,949600
+VL01390,2025-05,Trébol,Caribe,Moderno,C-M-001,Familiar,228,2856200
+VL01391,2025-05,Trébol,Caribe,Moderno,C-M-002,Familiar,210,2349900
+VL01392,2025-05,Trébol,Caribe,Moderno,C-M-003,Familiar,324,4031400
+VL01393,2025-05,Trébol,Centro,Tradicional,C-T-001,Individual,272,1166800
+VL01394,2025-05,Trébol,Centro,Tradicional,C-T-002,Individual,247,1025400
+VL01395,2025-05,Trébol,Centro,Tradicional,C-T-003,Individual,246,961200
+VL01396,2025-05,Trébol,Centro,Tradicional,C-T-001,Familiar,198,2496300
+VL01397,2025-05,Trébol,Centro,Tradicional,C-T-002,Familiar,310,3588100
+VL01398,2025-05,Trébol,Centro,Tradicional,C-T-003,Familiar,227,2710700
+VL01399,2025-05,Trébol,Centro,Moderno,C-M-001,Individual,268,1086300
+VL01400,2025-05,Trébol,Centro,Moderno,C-M-002,Individual,287,1203600
+VL01401,2025-05,Trébol,Centro,Moderno,C-M-003,Individual,214,926400
+VL01402,2025-05,Trébol,Centro,Moderno,C-M-001,Familiar,248,3001700
+VL01403,2025-05,Trébol,Centro,Moderno,C-M-002,Familiar,260,2861800
+VL01404,2025-05,Trébol,Centro,Moderno,C-M-003,Familiar,257,3126000
+VL01405,2025-05,Trébol,Centro Oriente,Tradicional,CO-T-001,Individual,188,773800
+VL01406,2025-05,Trébol,Centro Oriente,Tradicional,CO-T-002,Individual,254,1120100
+VL01407,2025-05,Trébol,Centro Oriente,Tradicional,CO-T-003,Individual,237,1019100
+VL01408,2025-05,Trébol,Centro Oriente,Tradicional,CO-T-001,Familiar,187,2161800
+VL01409,2025-05,Trébol,Centro Oriente,Tradicional,CO-T-002,Familiar,235,2589800
+VL01410,2025-05,Trébol,Centro Oriente,Tradicional,CO-T-003,Familiar,245,3014200
+VL01411,2025-05,Trébol,Centro Oriente,Moderno,CO-M-001,Individual,245,1026700
+VL01412,2025-05,Trébol,Centro Oriente,Moderno,CO-M-002,Individual,320,1322600
+VL01413,2025-05,Trébol,Centro Oriente,Moderno,CO-M-003,Individual,216,845300
+VL01414,2025-05,Trébol,Centro Oriente,Moderno,CO-M-001,Familiar,307,3391600
+VL01415,2025-05,Trébol,Centro Oriente,Moderno,CO-M-002,Familiar,190,2321800
+VL01416,2025-05,Trébol,Centro Oriente,Moderno,CO-M-003,Familiar,283,3241600
+VL01417,2025-05,Trébol,Antioquia,Tradicional,A-T-001,Individual,200,861200
+VL01418,2025-05,Trébol,Antioquia,Tradicional,A-T-002,Individual,260,1024000
+VL01419,2025-05,Trébol,Antioquia,Tradicional,A-T-003,Individual,223,971200
+VL01420,2025-05,Trébol,Antioquia,Tradicional,A-T-001,Familiar,301,3468700
+VL01421,2025-05,Trébol,Antioquia,Tradicional,A-T-002,Familiar,214,2650800
+VL01422,2025-05,Trébol,Antioquia,Tradicional,A-T-003,Familiar,196,2267400
+VL01423,2025-05,Trébol,Antioquia,Moderno,A-M-001,Individual,324,1296900
+VL01424,2025-05,Trébol,Antioquia,Moderno,A-M-002,Individual,221,955900
+VL01425,2025-05,Trébol,Antioquia,Moderno,A-M-003,Individual,235,942300
+VL01426,2025-05,Trébol,Antioquia,Moderno,A-M-001,Familiar,269,3050900
+VL01427,2025-05,Trébol,Antioquia,Moderno,A-M-002,Familiar,296,3681400
+VL01428,2025-05,Trébol,Antioquia,Moderno,A-M-003,Familiar,190,2310900
+VL01429,2025-05,Trébol,Pacífico,Tradicional,P-T-001,Individual,331,1439100
+VL01430,2025-05,Trébol,Pacífico,Tradicional,P-T-002,Individual,244,1076200
+VL01431,2025-05,Trébol,Pacífico,Tradicional,P-T-003,Individual,315,1243400
+VL01432,2025-05,Trébol,Pacífico,Tradicional,P-T-001,Familiar,307,3563300
+VL01433,2025-05,Trébol,Pacífico,Tradicional,P-T-002,Familiar,320,3725800
+VL01434,2025-05,Trébol,Pacífico,Tradicional,P-T-003,Familiar,290,3215100
+VL01435,2025-05,Trébol,Pacífico,Moderno,P-M-001,Individual,287,1196100
+VL01436,2025-05,Trébol,Pacífico,Moderno,P-M-002,Individual,312,1305700
+VL01437,2025-05,Trébol,Pacífico,Moderno,P-M-003,Individual,303,1312900
+VL01438,2025-05,Trébol,Pacífico,Moderno,P-M-001,Familiar,257,2867900
+VL01439,2025-05,Trébol,Pacífico,Moderno,P-M-002,Familiar,226,2762700
+VL01440,2025-05,Trébol,Pacífico,Moderno,P-M-003,Familiar,259,3036900
+VL01441,2025-05,Cumbre,Caribe,Tradicional,C-T-001,Individual,259,1074200
+VL01442,2025-05,Cumbre,Caribe,Tradicional,C-T-002,Individual,202,845500
+VL01443,2025-05,Cumbre,Caribe,Tradicional,C-T-003,Individual,254,1103500
+VL01444,2025-05,Cumbre,Caribe,Tradicional,C-T-001,Familiar,250,3093100
+VL01445,2025-05,Cumbre,Caribe,Tradicional,C-T-002,Familiar,331,3967300
+VL01446,2025-05,Cumbre,Caribe,Tradicional,C-T-003,Familiar,232,2864700
+VL01447,2025-05,Cumbre,Caribe,Moderno,C-M-001,Individual,241,1001900
+VL01448,2025-05,Cumbre,Caribe,Moderno,C-M-002,Individual,239,978500
+VL01449,2025-05,Cumbre,Caribe,Moderno,C-M-003,Individual,225,984900
+VL01450,2025-05,Cumbre,Caribe,Moderno,C-M-001,Familiar,282,3222300
+VL01451,2025-05,Cumbre,Caribe,Moderno,C-M-002,Familiar,208,2441700
+VL01452,2025-05,Cumbre,Caribe,Moderno,C-M-003,Familiar,262,3055800
+VL01453,2025-05,Cumbre,Centro,Tradicional,C-T-001,Individual,208,924800
+VL01454,2025-05,Cumbre,Centro,Tradicional,C-T-002,Individual,333,1422600
+VL01455,2025-05,Cumbre,Centro,Tradicional,C-T-003,Individual,206,822200
+VL01456,2025-05,Cumbre,Centro,Tradicional,C-T-001,Familiar,228,2800500
+VL01457,2025-05,Cumbre,Centro,Tradicional,C-T-002,Familiar,182,2294400
+VL01458,2025-05,Cumbre,Centro,Tradicional,C-T-003,Familiar,278,3110500
+VL01459,2025-05,Cumbre,Centro,Moderno,C-M-001,Individual,250,988300
+VL01460,2025-05,Cumbre,Centro,Moderno,C-M-002,Individual,313,1373700
+VL01461,2025-05,Cumbre,Centro,Moderno,C-M-003,Individual,220,885700
+VL01462,2025-05,Cumbre,Centro,Moderno,C-M-001,Familiar,185,2161400
+VL01463,2025-05,Cumbre,Centro,Moderno,C-M-002,Familiar,198,2245500
+VL01464,2025-05,Cumbre,Centro,Moderno,C-M-003,Familiar,222,2602200
+VL01465,2025-05,Cumbre,Centro Oriente,Tradicional,CO-T-001,Individual,288,1222400
+VL01466,2025-05,Cumbre,Centro Oriente,Tradicional,CO-T-002,Individual,286,1272600
+VL01467,2025-05,Cumbre,Centro Oriente,Tradicional,CO-T-003,Individual,308,1339800
+VL01468,2025-05,Cumbre,Centro Oriente,Tradicional,CO-T-001,Familiar,310,3622300
+VL01469,2025-05,Cumbre,Centro Oriente,Tradicional,CO-T-002,Familiar,286,3336700
+VL01470,2025-05,Cumbre,Centro Oriente,Tradicional,CO-T-003,Familiar,234,2608800
+VL01471,2025-05,Cumbre,Centro Oriente,Moderno,CO-M-001,Individual,280,1256100
+VL01472,2025-05,Cumbre,Centro Oriente,Moderno,CO-M-002,Individual,324,1380200
+VL01473,2025-05,Cumbre,Centro Oriente,Moderno,CO-M-003,Individual,327,1466400
+VL01474,2025-05,Cumbre,Centro Oriente,Moderno,CO-M-001,Familiar,236,2819500
+VL01475,2025-05,Cumbre,Centro Oriente,Moderno,CO-M-002,Familiar,340,4137400
+VL01476,2025-05,Cumbre,Centro Oriente,Moderno,CO-M-003,Familiar,203,2487500
+VL01477,2025-05,Cumbre,Antioquia,Tradicional,A-T-001,Individual,322,1357900
+VL01478,2025-05,Cumbre,Antioquia,Tradicional,A-T-002,Individual,256,1085900
+VL01479,2025-05,Cumbre,Antioquia,Tradicional,A-T-003,Individual,218,917300
+VL01480,2025-05,Cumbre,Antioquia,Tradicional,A-T-001,Familiar,231,2864100
+VL01481,2025-05,Cumbre,Antioquia,Tradicional,A-T-002,Familiar,300,3757100
+VL01482,2025-05,Cumbre,Antioquia,Tradicional,A-T-003,Familiar,337,3734400
+VL01483,2025-05,Cumbre,Antioquia,Moderno,A-M-001,Individual,278,1212900
+VL01484,2025-05,Cumbre,Antioquia,Moderno,A-M-002,Individual,183,757600
+VL01485,2025-05,Cumbre,Antioquia,Moderno,A-M-003,Individual,257,1049200
+VL01486,2025-05,Cumbre,Antioquia,Moderno,A-M-001,Familiar,308,3648000
+VL01487,2025-05,Cumbre,Antioquia,Moderno,A-M-002,Familiar,259,3010300
+VL01488,2025-05,Cumbre,Antioquia,Moderno,A-M-003,Familiar,258,2931100
+VL01489,2025-05,Cumbre,Pacífico,Tradicional,P-T-001,Individual,273,1155300
+VL01490,2025-05,Cumbre,Pacífico,Tradicional,P-T-002,Individual,272,1116700
+VL01491,2025-05,Cumbre,Pacífico,Tradicional,P-T-003,Individual,271,1102900
+VL01492,2025-05,Cumbre,Pacífico,Tradicional,P-T-001,Familiar,201,2495100
+VL01493,2025-05,Cumbre,Pacífico,Tradicional,P-T-002,Familiar,255,2953300
+VL01494,2025-05,Cumbre,Pacífico,Tradicional,P-T-003,Familiar,258,3129200
+VL01495,2025-05,Cumbre,Pacífico,Moderno,P-M-001,Individual,338,1418300
+VL01496,2025-05,Cumbre,Pacífico,Moderno,P-M-002,Individual,330,1295700
+VL01497,2025-05,Cumbre,Pacífico,Moderno,P-M-003,Individual,307,1341800
+VL01498,2025-05,Cumbre,Pacífico,Moderno,P-M-001,Familiar,280,3359200
+VL01499,2025-05,Cumbre,Pacífico,Moderno,P-M-002,Familiar,278,3174100
+VL01500,2025-05,Cumbre,Pacífico,Moderno,P-M-003,Familiar,222,2624900
+VL01501,2025-06,Alba,Caribe,Tradicional,C-T-001,Individual,199,807500
+VL01502,2025-06,Alba,Caribe,Tradicional,C-T-002,Individual,192,808300
+VL01503,2025-06,Alba,Caribe,Tradicional,C-T-003,Individual,236,1006300
+VL01504,2025-06,Alba,Caribe,Tradicional,C-T-001,Familiar,333,3987100
+VL01505,2025-06,Alba,Caribe,Tradicional,C-T-002,Familiar,323,3875500
+VL01506,2025-06,Alba,Caribe,Tradicional,C-T-003,Familiar,234,2638200
+VL01507,2025-06,Alba,Caribe,Moderno,C-M-001,Individual,268,1172200
+VL01508,2025-06,Alba,Caribe,Moderno,C-M-002,Individual,202,901500
+VL01509,2025-06,Alba,Caribe,Moderno,C-M-003,Individual,338,1352600
+VL01510,2025-06,Alba,Caribe,Moderno,C-M-001,Familiar,236,2969100
+VL01511,2025-06,Alba,Caribe,Moderno,C-M-002,Familiar,231,2658100
+VL01512,2025-06,Alba,Caribe,Moderno,C-M-003,Familiar,316,3829200
+VL01513,2025-06,Alba,Centro,Tradicional,C-T-001,Individual,626,2586700
+VL01514,2025-06,Alba,Centro,Tradicional,C-T-002,Individual,760,3278200
+VL01515,2025-06,Alba,Centro,Tradicional,C-T-003,Individual,832,3427700
+VL01516,2025-06,Alba,Centro,Tradicional,C-T-001,Familiar,602,6959000
+VL01517,2025-06,Alba,Centro,Tradicional,C-T-002,Familiar,855,9510800
+VL01518,2025-06,Alba,Centro,Tradicional,C-T-003,Familiar,858,9820900
+VL01519,2025-06,Alba,Centro,Moderno,C-M-001,Individual,750,3053600
+VL01520,2025-06,Alba,Centro,Moderno,C-M-002,Individual,486,1927600
+VL01521,2025-06,Alba,Centro,Moderno,C-M-003,Individual,549,2449000
+VL01522,2025-06,Alba,Centro,Moderno,C-M-001,Familiar,488,5528400
+VL01523,2025-06,Alba,Centro,Moderno,C-M-002,Familiar,858,10104300
+VL01524,2025-06,Alba,Centro,Moderno,C-M-003,Familiar,605,6905000
+VL01525,2025-06,Alba,Centro-Oriente,Tradicional,CO-T-001,Individual,196,778200
+VL01526,2025-06,Alba,Centro-Oriente,Tradicional,CO-T-002,Individual,245,1028000
+VL01527,2025-06,Alba,Centro-Oriente,Tradicional,CO-T-003,Individual,253,1116700
+VL01528,2025-06,Alba,Centro Oriente,Tradicional,CO-T-001,Familiar,266,3055400
+VL01529,2025-06,Alba,Centro-Oriente,Tradicional,CO-T-002,Familiar,304,3469200
+VL01530,2025-06,Alba,Centro Oriente,Tradicional,CO-T-003,Familiar,218,2620800
+VL01531,2025-06,Alba,Centro Oriente,Moderno,CO-M-001,Individual,265,1051000
+VL01532,2025-06,Alba,Centro-Oriente,Moderno,CO-M-002,Individual,258,1124800
+VL01533,2025-06,Alba,Centro Oriente,Moderno,CO-M-003,Individual,195,774500
+VL01534,2025-06,Alba,Centro Oriente,Moderno,CO-M-001,Familiar,196,2220500
+VL01535,2025-06,Alba,Centro Oriente,Moderno,CO-M-002,Familiar,275,3404900
+VL01536,2025-06,Alba,Centro Oriente,Moderno,CO-M-003,Familiar,175,2046900
+VL01537,2025-06,Alba,Antioquia,Tradicional,A-T-001,Individual,326,1364300
+VL01538,2025-06,Alba,Antioquia,Tradicional,A-T-002,Individual,399,1581300
+VL01539,2025-06,Alba,Antioquia,Tradicional,A-T-003,Individual,417,1840100
+VL01540,2025-06,Alba,Antioquia,Tradicional,A-T-001,Familiar,291,3340900
+VL01541,2025-06,Alba,Antioquia,Tradicional,A-T-002,Familiar,259,2972200
+VL01542,2025-06,Alba,Antioquia,Tradicional,A-T-003,Familiar,283,3271100
+VL01543,2025-06,Alba,Antioquia,Moderno,A-M-001,Individual,301,1232800
+VL01544,2025-06,Alba,Antioquia,Moderno,A-M-002,Individual,309,1367200
+VL01545,2025-06,Alba,Antioquia,Moderno,A-M-003,Individual,273,1126000
+VL01546,2025-06,Alba,Antioquia,Moderno,A-M-001,Familiar,249,3106300
+VL01547,2025-06,Alba,Antioquia,Moderno,A-M-002,Familiar,236,2973100
+VL01548,2025-06,Alba,Antioquia,Moderno,A-M-003,Familiar,245,2764200
+VL01549,2025-06,Alba,Pacífico,Tradicional,P-T-001,Individual,55,233100
+VL01550,2025-06,Alba,Pacífico,Tradicional,P-T-002,Individual,72,289500
+VL01551,2025-06,Alba,Pacífico,Tradicional,P-T-003,Individual,61,256000
+VL01552,2025-06,Alba,Pacífico,Tradicional,P-T-001,Familiar,65,738200
+VL01553,2025-06,Alba,Pacífico,Tradicional,P-T-002,Familiar,72,868700
+VL01554,2025-06,Alba,Pacífico,Tradicional,P-T-003,Familiar,72,833000
+VL01555,2025-06,Alba,Pacífico,Moderno,P-M-001,Individual,59,241900
+VL01556,2025-06,Alba,Pacífico,Moderno,P-M-002,Individual,52,203300
+VL01557,2025-06,Alba,Pacífico,Moderno,P-M-003,Individual,58,244800
+VL01558,2025-06,Alba,Pacífico,Moderno,P-M-001,Familiar,58,659400
+VL01559,2025-06,Alba,Pacífico,Moderno,P-M-002,Familiar,76,881600
+VL01560,2025-06,Alba,Pacífico,Moderno,P-M-003,Familiar,67,802700
+VL01561,2025-06,Peña,Caribe,Tradicional,C-T-001,Individual,267,1194900
+VL01562,2025-06,Peña,Caribe,Tradicional,C-T-002,Individual,180,721900
+VL01563,2025-06,Peña,Caribe,Tradicional,C-T-003,Individual,199,863500
+VL01564,2025-06,Peña,Caribe,Tradicional,C-T-001,Familiar,266,2993100
+VL01565,2025-06,Peña,Caribe,Tradicional,C-T-002,Familiar,255,3043700
+VL01566,2025-06,Peña,Caribe,Tradicional,C-T-003,Familiar,216,2585800
+VL01567,2025-06,Peña,Caribe,Moderno,C-M-001,Individual,170,733000
+VL01568,2025-06,Peña,Caribe,Moderno,C-M-002,Individual,177,712600
+VL01569,2025-06,Peña,Caribe,Moderno,C-M-003,Individual,190,779200
+VL01570,2025-06,Peña,Caribe,Moderno,C-M-001,Familiar,210,2351700
+VL01571,2025-06,Peña,Caribe,Moderno,C-M-002,Familiar,260,2990900
+VL01572,2025-06,Peña,Caribe,Moderno,C-M-003,Familiar,244,2798800
+VL01573,2025-06,Peña,Centro,Tradicional,C-T-001,Individual,272,1214100
+VL01574,2025-06,Peña,Centro,Tradicional,C-T-002,Individual,263,1034100
+VL01575,2025-06,Peña,Centro,Tradicional,C-T-003,Individual,252,1062900
+VL01576,2025-06,Peña,Centro,Tradicional,C-T-001,Familiar,255,2889100
+VL01577,2025-06,Peña,Centro,Tradicional,C-T-002,Familiar,247,3021600
+VL01578,2025-06,Peña,Centro,Tradicional,C-T-003,Familiar,178,2136400
+VL01579,2025-06,Peña,Centro,Moderno,C-M-001,Individual,198,828800
+VL01580,2025-06,Peña,Centro,Moderno,C-M-002,Individual,189,740400
+VL01581,2025-06,Peña,Centro,Moderno,C-M-003,Individual,238,950800
+VL01582,2025-06,Peña,Centro,Moderno,C-M-001,Familiar,181,2177200
+VL01583,2025-06,Peña,Centro,Moderno,C-M-002,Familiar,272,3246200
+VL01584,2025-06,Peña,Centro,Moderno,C-M-003,Familiar,177,2228800
+VL01585,2025-06,Peña,Centro Oriente,Tradicional,CO-T-001,Individual,145,640600
+VL01586,2025-06,Peña,Centro Oriente,Tradicional,CO-T-002,Individual,186,743100
+VL01587,2025-06,Peña,Centro Oriente,Tradicional,CO-T-003,Individual,202,811900
+VL01588,2025-06,Peña,Centro Oriente,Tradicional,CO-T-001,Familiar,237,2703300
+VL01589,2025-06,Peña,Centro Oriente,Tradicional,CO-T-002,Familiar,172,2163500
+VL01590,2025-06,Peña,Centro Oriente,Tradicional,CO-T-003,Familiar,145,1670100
+VL01591,2025-06,Peña,Centro Oriente,Moderno,CO-M-001,Individual,170,731600
+VL01592,2025-06,Peña,Centro Oriente,Moderno,CO-M-002,Individual,228,980700
+VL01593,2025-06,Peña,Centro Oriente,Moderno,CO-M-003,Individual,223,902800
+VL01594,2025-06,Peña,Centro Oriente,Moderno,CO-M-001,Familiar,144,1583200
+VL01595,2025-06,Peña,Centro Oriente,Moderno,CO-M-002,Familiar,266,2935800
+VL01596,2025-06,Peña,Centro Oriente,Moderno,CO-M-003,Familiar,145,1758400
+VL01597,2025-06,Peña,Antioquia,Tradicional,A-T-001,Individual,190,766000
+VL01598,2025-06,Peña,Antioquia,Tradicional,A-T-002,Individual,164,715000
+VL01599,2025-06,Peña,Antioquia,Tradicional,A-T-003,Individual,218,918800
+VL01600,2025-06,Peña,Antioquia,Tradicional,A-T-001,Familiar,204,2365600
+VL01601,2025-06,Peña,Antioquia,Tradicional,A-T-002,Familiar,210,2619700
+VL01602,2025-06,Peña,Antioquia,Tradicional,A-T-003,Familiar,210,2411300
+VL01603,2025-06,Peña,Antioquia,Moderno,A-M-001,Individual,219,875500
+VL01604,2025-06,Peña,Antioquia,Moderno,A-M-002,Individual,193,837200
+VL01605,2025-06,Peña,Antioquia,Moderno,A-M-003,Individual,166,686200
+VL01606,2025-06,Peña,Antioquia,Moderno,A-M-001,Familiar,243,3053900
+VL01607,2025-06,Peña,Antioquia,Moderno,A-M-002,Familiar,262,2977000
+VL01608,2025-06,Peña,Antioquia,Moderno,A-M-003,Familiar,272,3066900
+VL01609,2025-06,Peña,Pacífico,Tradicional,P-T-001,Individual,240,947100
+VL01610,2025-06,Peña,Pacífico,Tradicional,P-T-002,Individual,173,689200
+VL01611,2025-06,Peña,Pacífico,Tradicional,P-T-003,Individual,209,883300
+VL01612,2025-06,Peña,Pacífico,Tradicional,P-T-001,Familiar,222,2639300
+VL01613,2025-06,Peña,Pacífico,Tradicional,P-T-002,Familiar,256,3222600
+VL01614,2025-06,Peña,Pacífico,Tradicional,P-T-003,Familiar,154,1691800
+VL01615,2025-06,Peña,Pacífico,Moderno,P-M-001,Individual,233,968100
+VL01616,2025-06,Peña,Pacífico,Moderno,P-M-002,Individual,168,733300
+VL01617,2025-06,Peña,Pacífico,Moderno,P-M-003,Individual,162,692200
+VL01618,2025-06,Peña,Pacífico,Moderno,P-M-001,Familiar,167,1965700
+VL01619,2025-06,Peña,Pacífico,Moderno,P-M-002,Familiar,241,2651300
+VL01620,2025-06,Peña,Pacífico,Moderno,P-M-003,Familiar,226,2626800
+VL01621,2025-06,Pena,Caribe,Tradicional,C-T-001,Individual,346,1506700
+VL01622,2025-06,Pena,Caribe,Tradicional,C-T-002,Individual,315,1365200
+VL01623,2025-06,Pena,Caribe,Tradicional,C-T-003,Individual,244,1052900
+VL01624,2025-06,Pena,Caribe,Tradicional,C-T-001,Familiar,239,2664900
+VL01625,2025-06,Pena,Caribe,Tradicional,C-T-002,Familiar,344,3853100
+VL01626,2025-06,Pena,Caribe,Tradicional,C-T-003,Familiar,330,4112300
+VL01627,2025-06,Pena,Caribe,Moderno,C-M-001,Individual,365,1446700
+VL01628,2025-06,Pena,Caribe,Moderno,C-M-002,Individual,364,1451600
+VL01629,2025-06,Pena,Caribe,Moderno,C-M-003,Individual,238,939300
+VL01630,2025-06,Pena,Caribe,Moderno,C-M-001,Familiar,371,4507800
+VL01631,2025-06,Pena,Caribe,Moderno,C-M-002,Familiar,299,3648100
+VL01632,2025-06,Pena,Caribe,Moderno,C-M-003,Familiar,267,3099000
+VL01633,2025-06,Pena,Centro,Tradicional,C-T-001,Individual,353,1405600
+VL01634,2025-06,Pena,Centro,Tradicional,C-T-002,Individual,364,1501700
+VL01635,2025-06,Pena,Centro,Tradicional,C-T-003,Individual,219,957100
+VL01636,2025-06,Pena,Centro,Tradicional,C-T-001,Familiar,257,2974800
+VL01637,2025-06,Pena,Centro,Tradicional,C-T-002,Familiar,242,2929700
+VL01638,2025-06,Pena,Centro,Tradicional,C-T-003,Familiar,358,4029700
+VL01639,2025-06,Pena,Centro,Moderno,C-M-001,Individual,246,989700
+VL01640,2025-06,Pena,Centro,Moderno,C-M-002,Individual,285,1189300
+VL01641,2025-06,Pena,Centro,Moderno,C-M-003,Individual,322,1332300
+VL01642,2025-06,Pena,Centro,Moderno,C-M-001,Familiar,343,4326200
+VL01643,2025-06,Pena,Centro,Moderno,C-M-002,Familiar,367,4394600
+VL01644,2025-06,Pena,Centro,Moderno,C-M-003,Familiar,316,3711100
+VL01645,2025-06,Pena,Centro Oriente,Tradicional,CO-T-001,Individual,304,1343900
+VL01646,2025-06,Pena,Centro Oriente,Tradicional,CO-T-002,Individual,230,982600
+VL01647,2025-06,Pena,Centro Oriente,Tradicional,CO-T-003,Individual,340,1370500
+VL01648,2025-06,Pena,Centro Oriente,Tradicional,CO-T-001,Familiar,362,4543000
+VL01649,2025-06,Pena,Centro Oriente,Tradicional,CO-T-002,Familiar,223,2468600
+VL01650,2025-06,Pena,Centro Oriente,Tradicional,CO-T-003,Familiar,318,3542700
+VL01651,2025-06,Pena,Centro Oriente,Moderno,CO-M-001,Individual,276,1171400
+VL01652,2025-06,Pena,Centro Oriente,Moderno,CO-M-002,Individual,221,884100
+VL01653,2025-06,Pena,Centro Oriente,Moderno,CO-M-003,Individual,234,972700
+VL01654,2025-06,Pena,Centro Oriente,Moderno,CO-M-001,Familiar,314,3819900
+VL01655,2025-06,Pena,Centro Oriente,Moderno,CO-M-002,Familiar,337,3944500
+VL01656,2025-06,Pena,Centro Oriente,Moderno,CO-M-003,Familiar,356,4022300
+VL01657,2025-06,Pena,Antioquia,Tradicional,A-T-001,Individual,239,1024100
+VL01658,2025-06,Pena,Antioquia,Tradicional,A-T-002,Individual,345,1396700
+VL01659,2025-06,Pena,Antioquia,Tradicional,A-T-003,Individual,206,918700
+VL01660,2025-06,Pena,Antioquia,Tradicional,A-T-001,Familiar,366,4363600
+VL01661,2025-06,Pena,Antioquia,Tradicional,A-T-002,Familiar,318,3905300
+VL01662,2025-06,Pena,Antioquia,Tradicional,A-T-003,Familiar,239,2791900
+VL01663,2025-06,Pena,Antioquia,Moderno,A-M-001,Individual,302,1347000
+VL01664,2025-06,Pena,Antioquia,Moderno,A-M-002,Individual,306,1272400
+VL01665,2025-06,Pena,Antioquia,Moderno,A-M-003,Individual,320,1338500
+VL01666,2025-06,Pena,Antioquia,Moderno,A-M-001,Familiar,317,3704400
+VL01667,2025-06,Pena,Antioquia,Moderno,A-M-002,Familiar,268,3017400
+VL01668,2025-06,Pena,Antioquia,Moderno,A-M-003,Familiar,258,3244000
+VL01669,2025-06,Pena,Pacífico,Tradicional,P-T-001,Individual,324,1298000
+VL01670,2025-06,Pena,Pacífico,Tradicional,P-T-002,Individual,288,1187900
+VL01671,2025-06,Pena,Pacífico,Tradicional,P-T-003,Individual,296,1260600
+VL01672,2025-06,Pena,Pacífico,Tradicional,P-T-001,Familiar,310,3436900
+VL01673,2025-06,Pena,Pacífico,Tradicional,P-T-002,Familiar,217,2602800
+VL01674,2025-06,Pena,Pacífico,Tradicional,P-T-003,Familiar,283,3225800
+VL01675,2025-06,Pena,Pacífico,Moderno,P-M-001,Individual,230,915100
+VL01676,2025-06,Pena,Pacífico,Moderno,P-M-002,Individual,226,900500
+VL01677,2025-06,Pena,Pacífico,Moderno,P-M-003,Individual,346,1501800
+VL01678,2025-06,Pena,Pacífico,Moderno,P-M-001,Familiar,369,4262200
+VL01679,2025-06,Pena,Pacífico,Moderno,P-M-002,Familiar,322,3914100
+VL01680,2025-06,Pena,Pacífico,Moderno,P-M-003,Familiar,282,3384700
+VL01681,2025-06,Trébol,Caribe,Tradicional,C-T-001,Individual,260,1064900
+VL01682,2025-06,Trébol,Caribe,Tradicional,C-T-002,Individual,327,1309000
+VL01683,2025-06,Trébol,Caribe,Tradicional,C-T-003,Individual,315,1334000
+VL01684,2025-06,Trébol,Caribe,Tradicional,C-T-001,Familiar,232,2712400
+VL01685,2025-06,Trébol,Caribe,Tradicional,C-T-002,Familiar,330,3783800
+VL01686,2025-06,Trébol,Caribe,Tradicional,C-T-003,Familiar,235,2650100
+VL01687,2025-06,Trébol,Caribe,Moderno,C-M-001,Individual,288,1288700
+VL01688,2025-06,Trébol,Caribe,Moderno,C-M-002,Individual,232,976100
+VL01689,2025-06,Trébol,Caribe,Moderno,C-M-003,Individual,181,765200
+VL01690,2025-06,Trébol,Caribe,Moderno,C-M-001,Familiar,232,2667900
+VL01691,2025-06,Trébol,Caribe,Moderno,C-M-002,Familiar,326,3915000
+VL01692,2025-06,Trébol,Caribe,Moderno,C-M-003,Familiar,265,2963700
+VL01693,2025-06,Trébol,Centro,Tradicional,C-T-001,Individual,236,947000
+VL01694,2025-06,Trébol,Centro,Tradicional,C-T-002,Individual,207,856400
+VL01695,2025-06,Trébol,Centro,Tradicional,C-T-003,Individual,224,931400
+VL01696,2025-06,Trébol,Centro,Tradicional,C-T-001,Familiar,191,2142100
+VL01697,2025-06,Trébol,Centro,Tradicional,C-T-002,Familiar,288,3457500
+VL01698,2025-06,Trébol,Centro,Tradicional,C-T-003,Familiar,296,3269700
+VL01699,2025-06,Trébol,Centro,Moderno,C-M-001,Individual,248,1089000
+VL01700,2025-06,Trébol,Centro,Moderno,C-M-002,Individual,288,1269300
+VL01701,2025-06,Trébol,Centro,Moderno,C-M-003,Individual,217,903900
+VL01702,2025-06,Trébol,Centro,Moderno,C-M-001,Familiar,279,3519700
+VL01703,2025-06,Trébol,Centro,Moderno,C-M-002,Familiar,225,2655300
+VL01704,2025-06,Trébol,Centro,Moderno,C-M-003,Familiar,223,2589400
+VL01705,2025-06,Trébol,Centro Oriente,Tradicional,CO-T-001,Individual,270,1107500
+VL01706,2025-06,Trébol,Centro Oriente,Tradicional,CO-T-002,Individual,244,961600
+VL01707,2025-06,Trébol,Centro Oriente,Tradicional,CO-T-003,Individual,217,904300
+VL01708,2025-06,Trébol,Centro Oriente,Tradicional,CO-T-001,Familiar,278,3273500
+VL01709,2025-06,Trébol,Centro Oriente,Tradicional,CO-T-002,Familiar,324,3775300
+VL01710,2025-06,Trébol,Centro Oriente,Tradicional,CO-T-003,Familiar,323,3947700
+VL01711,2025-06,Trébol,Centro Oriente,Moderno,CO-M-001,Individual,184,732700
+VL01712,2025-06,Trébol,Centro Oriente,Moderno,CO-M-002,Individual,226,1009100
+VL01713,2025-06,Trébol,Centro Oriente,Moderno,CO-M-003,Individual,337,1370300
+VL01714,2025-06,Trébol,Centro Oriente,Moderno,CO-M-001,Familiar,284,3124400
+VL01715,2025-06,Trébol,Centro Oriente,Moderno,CO-M-002,Familiar,282,3315100
+VL01716,2025-06,Trébol,Centro Oriente,Moderno,CO-M-003,Familiar,210,2318300
+VL01717,2025-06,Trébol,Antioquia,Tradicional,A-T-001,Individual,238,946900
+VL01718,2025-06,Trébol,Antioquia,Tradicional,A-T-002,Individual,270,1073500
+VL01719,2025-06,Trébol,Antioquia,Tradicional,A-T-003,Individual,298,1272100
+VL01720,2025-06,Trébol,Antioquia,Tradicional,A-T-001,Familiar,180,2115900
+VL01721,2025-06,Trébol,Antioquia,Tradicional,A-T-002,Familiar,328,4102600
+VL01722,2025-06,Trébol,Antioquia,Tradicional,A-T-003,Familiar,183,2169900
+VL01723,2025-06,Trébol,Antioquia,Moderno,A-M-001,Individual,250,1026400
+VL01724,2025-06,Trébol,Antioquia,Moderno,A-M-002,Individual,249,1071300
+VL01725,2025-06,Trébol,Antioquia,Moderno,A-M-003,Individual,299,1320600
+VL01726,2025-06,Trébol,Antioquia,Moderno,A-M-001,Familiar,226,2851100
+VL01727,2025-06,Trébol,Antioquia,Moderno,A-M-002,Familiar,311,3696700
+VL01728,2025-06,Trébol,Antioquia,Moderno,A-M-003,Familiar,289,3434600
+VL01729,2025-06,Trébol,Pacífico,Tradicional,P-T-001,Individual,298,1182200
+VL01730,2025-06,Trébol,Pacífico,Tradicional,P-T-002,Individual,336,1383500
+VL01731,2025-06,Trébol,Pacífico,Tradicional,P-T-003,Individual,193,776600
+VL01732,2025-06,Trébol,Pacífico,Tradicional,P-T-001,Familiar,289,3334600
+VL01733,2025-06,Trébol,Pacífico,Tradicional,P-T-002,Familiar,201,2461000
+VL01734,2025-06,Trébol,Pacífico,Tradicional,P-T-003,Familiar,203,2555600
+VL01735,2025-06,Trébol,Pacífico,Moderno,P-M-001,Individual,281,1212100
+VL01736,2025-06,Trébol,Pacífico,Moderno,P-M-002,Individual,277,1082400
+VL01737,2025-06,Trébol,Pacífico,Moderno,P-M-003,Individual,318,1381300
+VL01738,2025-06,Trébol,Pacífico,Moderno,P-M-001,Familiar,271,3256900
+VL01739,2025-06,Trébol,Pacífico,Moderno,P-M-002,Familiar,278,3257100
+VL01740,2025-06,Trébol,Pacífico,Moderno,P-M-003,Familiar,237,2608600
+VL01741,2025-06,Cumbre,Caribe,Tradicional,C-T-001,Individual,223,927600
+VL01742,2025-06,Cumbre,Caribe,Tradicional,C-T-002,Individual,182,785800
+VL01743,2025-06,Cumbre,Caribe,Tradicional,C-T-003,Individual,184,797800
+VL01744,2025-06,Cumbre,Caribe,Tradicional,C-T-001,Familiar,220,2631600
+VL01745,2025-06,Cumbre,Caribe,Tradicional,C-T-002,Familiar,306,3438300
+VL01746,2025-06,Cumbre,Caribe,Tradicional,C-T-003,Familiar,273,3270600
+VL01747,2025-06,Cumbre,Caribe,Moderno,C-M-001,Individual,213,950600
+VL01748,2025-06,Cumbre,Caribe,Moderno,C-M-002,Individual,268,1157400
+VL01749,2025-06,Cumbre,Caribe,Moderno,C-M-003,Individual,183,794800
+VL01750,2025-06,Cumbre,Caribe,Moderno,C-M-001,Familiar,288,3400200
+VL01751,2025-06,Cumbre,Caribe,Moderno,C-M-002,Familiar,340,4187100
+VL01752,2025-06,Cumbre,Caribe,Moderno,C-M-003,Familiar,202,2323600
+VL01753,2025-06,Cumbre,Centro,Tradicional,C-T-001,Individual,303,1336000
+VL01754,2025-06,Cumbre,Centro,Tradicional,C-T-002,Individual,327,1356700
+VL01755,2025-06,Cumbre,Centro,Tradicional,C-T-003,Individual,325,1373800
+VL01756,2025-06,Cumbre,Centro,Tradicional,C-T-001,Familiar,232,2801800
+VL01757,2025-06,Cumbre,Centro,Tradicional,C-T-002,Familiar,243,2973800
+VL01758,2025-06,Cumbre,Centro,Tradicional,C-T-003,Familiar,319,3601100
+VL01759,2025-06,Cumbre,Centro,Moderno,C-M-001,Individual,231,913100
+VL01760,2025-06,Cumbre,Centro,Moderno,C-M-002,Individual,278,1215600
+VL01761,2025-06,Cumbre,Centro,Moderno,C-M-003,Individual,306,1234900
+VL01762,2025-06,Cumbre,Centro,Moderno,C-M-001,Familiar,316,3580300
+VL01763,2025-06,Cumbre,Centro,Moderno,C-M-002,Familiar,259,3266100
+VL01764,2025-06,Cumbre,Centro,Moderno,C-M-003,Familiar,218,2684000
+VL01765,2025-06,Cumbre,Centro Oriente,Tradicional,CO-T-001,Individual,320,1397600
+VL01766,2025-06,Cumbre,Centro Oriente,Tradicional,CO-T-002,Individual,322,1423400
+VL01767,2025-06,Cumbre,Centro Oriente,Tradicional,CO-T-003,Individual,248,1081300
+VL01768,2025-06,Cumbre,Centro Oriente,Tradicional,CO-T-001,Familiar,229,2669400
+VL01769,2025-06,Cumbre,Centro Oriente,Tradicional,CO-T-002,Familiar,305,3458500
+VL01770,2025-06,Cumbre,Centro Oriente,Tradicional,CO-T-003,Familiar,227,2692400
+VL01771,2025-06,Cumbre,Centro Oriente,Moderno,CO-M-001,Individual,229,909500
+VL01772,2025-06,Cumbre,Centro Oriente,Moderno,CO-M-002,Individual,224,924900
+VL01773,2025-06,Cumbre,Centro Oriente,Moderno,CO-M-003,Individual,322,1317200
+VL01774,2025-06,Cumbre,Centro Oriente,Moderno,CO-M-001,Familiar,232,2837200
+VL01775,2025-06,Cumbre,Centro Oriente,Moderno,CO-M-002,Familiar,189,2154000
+VL01776,2025-06,Cumbre,Centro Oriente,Moderno,CO-M-003,Familiar,234,2706100
+VL01777,2025-06,Cumbre,Antioquia,Tradicional,A-T-001,Individual,265,1048000
+VL01778,2025-06,Cumbre,Antioquia,Tradicional,A-T-002,Individual,307,1295100
+VL01779,2025-06,Cumbre,Antioquia,Tradicional,A-T-003,Individual,308,1367900
+VL01780,2025-06,Cumbre,Antioquia,Tradicional,A-T-001,Familiar,292,3673600
+VL01781,2025-06,Cumbre,Antioquia,Tradicional,A-T-002,Familiar,182,2021700
+VL01782,2025-06,Cumbre,Antioquia,Tradicional,A-T-003,Familiar,269,3193500
+VL01783,2025-06,Cumbre,Antioquia,Moderno,A-M-001,Individual,327,1306300
+VL01784,2025-06,Cumbre,Antioquia,Moderno,A-M-002,Individual,304,1276600
+VL01785,2025-06,Cumbre,Antioquia,Moderno,A-M-003,Individual,187,840000
+VL01786,2025-06,Cumbre,Antioquia,Moderno,A-M-001,Familiar,261,3159700
+VL01787,2025-06,Cumbre,Antioquia,Moderno,A-M-002,Familiar,298,3407800
+VL01788,2025-06,Cumbre,Antioquia,Moderno,A-M-003,Familiar,284,3259100
+VL01789,2025-06,Cumbre,Pacífico,Tradicional,P-T-001,Individual,292,1196900
+VL01790,2025-06,Cumbre,Pacífico,Tradicional,P-T-002,Individual,300,1324000
+VL01791,2025-06,Cumbre,Pacífico,Tradicional,P-T-003,Individual,330,1392500
+VL01792,2025-06,Cumbre,Pacífico,Tradicional,P-T-001,Familiar,228,2757100
+VL01793,2025-06,Cumbre,Pacífico,Tradicional,P-T-002,Familiar,281,3247900
+VL01794,2025-06,Cumbre,Pacífico,Tradicional,P-T-003,Familiar,213,2594600
+VL01795,2025-06,Cumbre,Pacífico,Moderno,P-M-001,Individual,312,1247800
+VL01796,2025-06,Cumbre,Pacífico,Moderno,P-M-002,Individual,322,1365700
+VL01797,2025-06,Cumbre,Pacífico,Moderno,P-M-003,Individual,210,831900
+VL01798,2025-06,Cumbre,Pacífico,Moderno,P-M-001,Familiar,301,3350600
+VL01799,2025-06,Cumbre,Pacífico,Moderno,P-M-002,Familiar,215,2459500
+VL01800,2025-06,Cumbre,Pacífico,Moderno,P-M-003,Familiar,221,2642200
+DEV001,2025-04,Alba,Caribe,Moderno,CA-M-001,Familiar,-120,-1416000
+DEV002,2025-05,Alba,Caribe,Moderno,CA-M-001,Familiar,-120,-1416000
+DEV003,2025-06,Alba,Caribe,Moderno,CA-M-001,Familiar,-120,-1416000
+DEV004,2025-04,Alba,Caribe,Moderno,CA-M-001,Familiar,-120,-1416000
+DEV005,2025-05,Alba,Caribe,Moderno,CA-M-001,Familiar,-120,-1416000
+DEV006,2025-06,Alba,Caribe,Moderno,CA-M-001,Familiar,-120,-1416000
+VL01249,2025-05,Alba,Pacífico,Tradicional,P-T-001,Individual,0,0
+,2025-01,Alba,Caribe,Moderno,C-M-002,Familiar,266,3199900

@@ -1,0 +1,49 @@
+mes,registro_id,marca,region,canal,punto_venta_id,presentacion,unidades,venta_neta_cop
+2025-07,CD00001,Montaña,Caribe,Tienda propia,T-0001,Bolsa 500 g,200,3600000
+2025-07,CD00002,Montaña,Caribe,Tienda propia,T-0002,Caja x12 cápsulas,200,4800000
+2025-07,CD00003,Montaña,Caribe,Supermercado,T-0003,Bolsa 500 g,200,3600000
+2025-07,CD00004,Montaña,Caribe,Supermercado,T-0004,Caja x12 cápsulas,200,4800000
+2025-07,CD00005,Montaña,Valle,Tienda propia,T-0005,Bolsa 500 g,200,3600000
+2025-07,CD00006,Montaña,Valle,Tienda propia,T-0006,Caja x12 cápsulas,200,4800000
+2025-07,CD00007,Montaña,Valle,Supermercado,T-0007,Bolsa 500 g,200,3600000
+2025-07,CD00008,Montaña,Valle,Supermercado,T-0008,Caja x12 cápsulas,200,4800000
+2025-08,CD00009,Montaña,Caribe,Tienda propia,T-0009,Bolsa 500 g,200,3600000
+2025-08,CD00010,Montaña,Caribe,Tienda propia,T-0010,Caja x12 cápsulas,200,4800000
+2025-08,CD00011,Montaña,Caribe,Supermercado,T-0011,Bolsa 500 g,200,3600000
+2025-08,CD00012,Montaña,Caribe,Supermercado,T-0012,Caja x12 cápsulas,200,4800000
+2025-08,CD00013,Montaña,Valle,Tienda propia,T-0013,Bolsa 500 g,200,3600000
+2025-08,CD00014,Montaña,Valle,Tienda propia,T-0014,Caja x12 cápsulas,200,4800000
+2025-08,CD00015,Montaña,Valle,Supermercado,T-0015,Bolsa 500 g,200,3600000
+2025-08,CD00016,Montaña,Valle,Supermercado,T-0016,Caja x12 cápsulas,200,4800000
+2025-09,CD00017,Montaña,Caribe,Tienda propia,T-0017,Bolsa 500 g,200,3600000
+2025-09,CD00018,Montaña,Caribe,Tienda propia,T-0018,Caja x12 cápsulas,200,4800000
+2025-09,CD00019,Montaña,Caribe,Supermercado,T-0019,Bolsa 500 g,200,3600000
+2025-09,CD00020,Montaña,Caribe,Supermercado,T-0020,Caja x12 cápsulas,200,4800000
+2025-09,CD00021,Montaña,Valle,Tienda propia,T-0021,Bolsa 500 g,200,3600000
+2025-09,CD00022,Montaña,Valle,Tienda propia,T-0022,Caja x12 cápsulas,200,4800000
+2025-09,CD00023,Montaña,Valle,Supermercado,T-0023,Bolsa 500 g,200,3600000
+2025-09,CD00024,Montaña,Valle,Supermercado,T-0024,Caja x12 cápsulas,200,4800000
+2025-10,CD00025,Montaña,Caribe,Tienda propia,T-0025,Bolsa 500 g,140,2520000
+2025-10,CD00026,Montaña,Caribe,Tienda propia,T-0026,Caja x12 cápsulas,140,3360000
+2025-10,CD00027,Montaña,Caribe,Supermercado,T-0027,Bolsa 500 g,140,2520000
+2025-10,CD00028,Montaña,Caribe,Supermercado,T-0028,Caja x12 cápsulas,140,3360000
+2025-10,CD00029,Montaña,Valle,Tienda propia,T-0029,Bolsa 500 g,210,3780000
+2025-10,CD00030,Montaña,Valle,Tienda propia,T-0030,Caja x12 cápsulas,210,5040000
+2025-10,CD00031,Montaña,Valle,Supermercado,T-0031,Bolsa 500 g,210,3780000
+2025-10,CD00032,Montaña,Valle,Supermercado,T-0032,Caja x12 cápsulas,210,5040000
+2025-11,CD00033,Montaña,Caribe,Tienda propia,T-0033,Bolsa 500 g,140,2520000
+2025-11,CD00034,Montaña,Caribe,Tienda propia,T-0034,Caja x12 cápsulas,140,3360000
+2025-11,CD00035,Montaña,Caribe,Supermercado,T-0035,Bolsa 500 g,140,2520000
+2025-11,CD00036,Montaña,Caribe,Supermercado,T-0036,Caja x12 cápsulas,140,3360000
+2025-11,CD00037,Montaña,Valle,Tienda propia,T-0037,Bolsa 500 g,210,3780000
+2025-11,CD00038,Montaña,Valle,Tienda propia,T-0038,Caja x12 cápsulas,210,5040000
+2025-11,CD00039,Montaña,Valle,Supermercado,T-0039,Bolsa 500 g,210,3780000
+2025-11,CD00040,Montaña,Valle,Supermercado,T-0040,Caja x12 cápsulas,210,5040000
+2025-12,CD00041,Montaña,Caribe,Tienda propia,T-0041,Bolsa 500 g,140,2520000
+2025-12,CD00042,Montaña,Caribe,Tienda propia,T-0042,Caja x12 cápsulas,140,3360000
+2025-12,CD00043,Montaña,Caribe,Supermercado,T-0043,Bolsa 500 g,140,2520000
+2025-12,CD00044,Montaña,Caribe,Supermercado,T-0044,Caja x12 cápsulas,140,3360000
+2025-12,CD00045,Montaña,Valle,Tienda propia,T-0045,Bolsa 500 g,210,3780000
+2025-12,CD00046,Montaña,Valle,Tienda propia,T-0046,Caja x12 cápsulas,210,5040000
+2025-12,CD00047,Montaña,Valle,Supermercado,T-0047,Bolsa 500 g,210,3780000
+2025-12,CD00048,Montaña,Valle,Supermercado,T-0048,Caja x12 cápsulas,210,5040000

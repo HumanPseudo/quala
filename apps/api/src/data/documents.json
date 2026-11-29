@@ -1,0 +1,54 @@
+[
+  {
+    "id": "doc-7b3278f21155",
+    "name": "Contexto de negocio",
+    "file": "01_Contexto_Negocio.md",
+    "source": "otro",
+    "code": "CN",
+    "sha256": "7b3278f21155a1938dbbd943db4a76a8cfb4e5381c47684c96c352b1c2ff29f4",
+    "bytes": 2682,
+    "created_at": "2026-01-01T00:00:00.000Z",
+    "chunk_count": 23,
+    "flagged_count": 0,
+    "built_in": true
+  },
+  {
+    "id": "doc-50da6763915d",
+    "name": "Investigación de consumidor",
+    "file": "03_Investigacion_Consumidor.pdf",
+    "source": "consumidor",
+    "code": "IC",
+    "sha256": "50da6763915d02559f287fc7fc112a091560d231d0eed123ec552e91464e93ff",
+    "bytes": 0,
+    "created_at": "2026-01-01T00:00:00.000Z",
+    "chunk_count": 28,
+    "flagged_count": 0,
+    "built_in": true
+  },
+  {
+    "id": "doc-fbffe46fdc55",
+    "name": "Observaciones de canales",
+    "file": "04_Observaciones_Canales.docx",
+    "source": "canales",
+    "code": "OC",
+    "sha256": "fbffe46fdc55f02998e49a0922e6b3675e44dcf8bf57d2ba3bb702a2c8bbae73",
+    "bytes": 40687,
+    "created_at": "2026-01-01T00:00:00.000Z",
+    "chunk_count": 29,
+    "flagged_count": 1,
+    "built_in": true
+  },
+  {
+    "id": "doc-7477ece696de",
+    "name": "Reporte comercial",
+    "file": "05_Reporte_Comercial.pdf",
+    "source": "reporte",
+    "code": "RC",
+    "sha256": "7477ece696de58ae72bf99b846c800c1d7b567778751440ee086d99da7571a34",
+    "bytes": 0,
+    "created_at": "2026-01-01T00:00:00.000Z",
+    "chunk_count": 18,
+    "flagged_count": 0,
+    "built_in": true
+  }
+]

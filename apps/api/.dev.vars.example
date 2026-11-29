@@ -1,0 +1,24 @@
+# Copia a .dev.vars para desarrollo local. Nunca commitees .dev.vars.
+# auto = prueba Gemini (GOOGLE_API_KEY) y NVIDIA (NVIDIA_API_KEY) si hay clave, y llama.cpp local como respaldo.
+LLM_PROVIDER=auto
+LLAMA_CPP_URL=http://127.0.0.1:8080/v1
+LLM_MODEL_ID=qwen2.5-3b-instruct-q4_k_m
+LLM_MODEL_DIGEST=sha256:626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d
+# CPU sin GPU: el prefill frío puede tardar minutos. 360000 ms cubre ese caso.
+LLM_TIMEOUT_MS=360000
+GOOGLE_API_KEY=
+GEMINI_MODEL_ID=gemini-3.5-flash-lite
+
+# NVIDIA (build.nvidia.com, API compatible con OpenAI)
+NVIDIA_API_KEY=
+NVIDIA_MODEL_ID=minimaxai/minimax-m3.1-flash
+ALLOWED_ORIGIN=http://localhost:4321,http://127.0.0.1:4321
+# Hosts que pueden servir la API. Si la publicas tras un reverse proxy, añade
+# también su nombre (sin esquema ni puerto), p. ej. localhost,127.0.0.1,mi-dex.
+ALLOWED_HOSTS=localhost,127.0.0.1,[::1]
+# true = cargar el corpus de data/raw/ al arrancar; false = empezar sin documentos.
+PRELOAD_DOCUMENTS=false
+
+# Login (opcional): con estas dos variables la app pide usuario y contraseña.
+# DEMO_USER=
+# DEMO_PASSWORD=

@@ -1,0 +1,13 @@
+registro_id,mes,marca,region,canal,punto_venta_id,presentacion,unidades,venta_neta_cop
+CSV00001,2025-07,Montaña,Caribe,Tienda propia,T-0001,Bolsa 500 g,200,0
+CSV00002,2025-07,Montaña,Valle,Tienda propia,T-0002,Bolsa 500 g,200,0
+CSV00003,2025-08,Montaña,Caribe,Tienda propia,T-0003,Bolsa 500 g,200,0
+CSV00004,2025-08,Montaña,Valle,Tienda propia,T-0004,Bolsa 500 g,200,0
+CSV00005,2025-09,Montaña,Caribe,Tienda propia,T-0005,Bolsa 500 g,200,0
+CSV00006,2025-09,Montaña,Valle,Tienda propia,T-0006,Bolsa 500 g,200,0
+CSV00007,2025-10,Montaña,Caribe,Tienda propia,T-0007,Bolsa 500 g,200,0
+CSV00008,2025-10,Montaña,Valle,Tienda propia,T-0008,Bolsa 500 g,200,0
+CSV00009,2025-11,Montaña,Caribe,Tienda propia,T-0009,Bolsa 500 g,200,0
+CSV00010,2025-11,Montaña,Valle,Tienda propia,T-0010,Bolsa 500 g,200,0
+CSV00011,2025-12,Montaña,Caribe,Tienda propia,T-0011,Bolsa 500 g,200,0
+CSV00012,2025-12,Montaña,Valle,Tienda propia,T-0012,Bolsa 500 g,200,0

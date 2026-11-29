@@ -1,0 +1,40 @@
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  "name": "quala-brio-api",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-27",
+  "vars": {
+    "LLM_PROVIDER": "auto",
+    "LLAMA_CPP_URL": "http://127.0.0.1:8080/v1",
+    "LLM_MODEL_ID": "qwen2.5-3b-instruct-q4_k_m",
+    "LLM_MODEL_DIGEST": "sha256:626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+    "LLM_TIMEOUT_MS": "360000",
+    "GOOGLE_API_KEY": "",
+    "GEMINI_MODEL_ID": "gemini-3.5-flash-lite",
+    "NVIDIA_MODEL_ID": "minimaxai/minimax-m3.1-flash",
+    "ALLOWED_ORIGIN": "http://localhost:4321,http://127.0.0.1:4321",
+    "ALLOWED_HOSTS": "localhost,127.0.0.1,[::1]",
+    "PRELOAD_DOCUMENTS": "false"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "quala-brio-db",
+      "database_id": "local-quala-brio-db",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  },
+  // Escucha solo en loopback: el reverse proxy de la LAN ya se encarga de publicar.
+  "workers_dev": false,
+  "preview_urls": false,
+  "dev": {
+    "ip": "127.0.0.1",
+    "port": 8787
+  }
+}

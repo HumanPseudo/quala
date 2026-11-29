@@ -1,0 +1,42 @@
+# Dependencias y artefactos
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+.astro/
+.wrangler/
+
+# Paquete original duplicado; las fuentes versionadas están en data/raw/
+data/archive/
+
+# Configuración local y secretos
+.env
+.env.*
+!.env.example
+.dev.vars
+!**/.dev.vars.example
+credenciales.env
+apps/api/wrangler.demo.jsonc
+
+# Modelos y cachés locales (no versionar)
+models/
+.cache/
+*.gguf
+
+# Logs / SO
+*.log
+.DS_Store
+
+# Resultados de las baterías de evaluación (npm run eval)
+.eval/
+__pycache__/
+
+# Configuración local de asistentes de IA
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+.cursor/
+.cursorrules
+.aider*
+.codex/
+.gemini/

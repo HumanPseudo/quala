@@ -1,0 +1,29 @@
+{
+  "name": "quala-brio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/api",
+    "apps/web"
+  ],
+  "scripts": {
+    "prepare:data": "python3 scripts/prepare_data.py && npm run corpus -w @quala/api",
+    "dev": "concurrently -n api,web -c cyan,magenta \"npm:dev:api\" \"npm:dev:web\"",
+    "dev:api": "npm run dev -w @quala/api",
+    "dev:web": "npm run dev -w @quala/web",
+    "build": "npm run build -w @quala/web",
+    "typecheck": "npm run typecheck -w @quala/api && npm run typecheck -w @quala/web",
+    "test": "npm run test -w @quala/api",
+    "verify": "npm run prepare:data && npm run lint && npm run typecheck && npm test && npm run build && npm run audit",
+    "lint": "biome lint",
+    "audit": "npm audit --audit-level=moderate"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.9",
+    "concurrently": "10.0.7"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}

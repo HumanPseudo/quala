@@ -1,0 +1,17 @@
+{
+  "csv_sha256": "05a505ecdee72a7e7ad810f81a45d1438856d8c68224f6d8862edb533cf7719a",
+  "csv_rows": 4000,
+  "csv_columns": 9,
+  "bom_detected": true,
+  "source_files": {
+    "02_Ventas_2026.csv": {
+      "sha256": "05a505ecdee72a7e7ad810f81a45d1438856d8c68224f6d8862edb533cf7719a",
+      "bytes": 279173
+    }
+  },
+  "model": {
+    "local_file": "~/.cache/quala/models/qwen2.5-3b-instruct-q4_k_m.gguf",
+    "local_sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+    "quant": "Q4_K_M"
+  }
+}

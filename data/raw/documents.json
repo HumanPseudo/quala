@@ -1,0 +1,9 @@
+{
+  "$comment": "Corpus precargado. Cada documento declara su tipo de fuente (reporte | consumidor | canales | otro), igual que al cargarlo por la API.",
+  "documents": [
+    { "file": "01_Contexto_Negocio.md", "name": "Contexto de negocio", "source": "otro" },
+    { "file": "03_Investigacion_Consumidor.pdf", "name": "Investigación de consumidor", "source": "consumidor" },
+    { "file": "04_Observaciones_Canales.docx", "name": "Observaciones de canales", "source": "canales" },
+    { "file": "05_Reporte_Comercial.pdf", "name": "Reporte comercial", "source": "reporte" }
+  ]
+}

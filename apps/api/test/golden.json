@@ -1,0 +1,32 @@
+{
+  "csv_sha256": "05a505ecdee72a7e7ad810f81a45d1438856d8c68224f6d8862edb533cf7719a",
+  "raw_rows": 4000,
+  "clean_rows": 3997,
+  "period_rows": { "T1": 393, "T2": 393 },
+  "totals": {
+    "T1": 1433250000,
+    "T2": 1282713700,
+    "abs": -150536300,
+    "pct": -10.5031,
+    "unitsT1": 142833,
+    "unitsT2": 127738,
+    "unitsPct": -10.5683,
+    "implicitPriceT1": 10034.4458,
+    "implicitPriceT2": 10041.755,
+    "pricePct": 0.0728
+  },
+  "regions": [
+    { "key": "Sur", "T1": 363431600, "T2": 253404600, "abs": -110027000, "pct": -30.2745, "unitsPct": -30.2854, "shareOfDecline": 73.09 },
+    { "key": "Centro", "T1": 314314900, "T2": 285924400, "abs": -28390500, "pct": -9.0325, "unitsPct": -8.989, "shareOfDecline": 18.86 },
+    { "key": "Occidente", "T1": 253170900, "T2": 239821500, "abs": -13349400, "pct": -5.2729, "unitsPct": -5.3292, "shareOfDecline": 8.87 },
+    { "key": "Norte", "T1": 272236000, "T2": 262773400, "abs": -9462600, "pct": -3.4759, "unitsPct": -3.4519, "shareOfDecline": 6.29 },
+    { "key": "Oriente", "T1": 230096600, "T2": 240789800, "abs": 10693200, "pct": 4.6473, "unitsPct": 4.6166, "shareOfDecline": -7.1 }
+  ],
+  "decomposition": {
+    "volumeEffect": -151469959.67,
+    "priceMixEffect": 933659.67,
+    "sum": -150536300,
+    "totalDelta": -150536300
+  },
+  "worstRegion": "Sur"
+}
