@@ -2,6 +2,22 @@
 
 Historial de cambios del proyecto hasta la versión inicial consolidada. Resume los 54 commits que había antes de reiniciar el historial de git. Agrupados por día; dentro de cada día, por tipo de cambio.
 
+## Sin publicar
+
+### Corregido
+- `registro_id` repetido: se conserva la última ocurrencia, como dice el contrato de datos (antes se conservaba la primera).
+- `/api/ask` responde `400` para datos o entradas no válidos (antes `503`), `503` solo si ningún proveedor de LLM responde, y `500` para el resto.
+- Auditoría limpia: `ws` 8.23.1 por `override` para corregir GHSA-37g9-w4hg-h9qr sin degradar `wrangler` (que fija 8.21.0).
+
+### Pruebas
+- Calificativos de magnitud («leve», «fuerte») junto a un cambio se descartan por el verificador; la prueba de debilidad pasa a ser una prueba normal.
+- Pruebas del criterio de A1 y de los códigos HTTP de `/api/ask`.
+
+### Documentación
+- `DATA_CONTRACT.md`: `quarterly` en los IDs de cálculo, regla de calificativos y códigos HTTP.
+- `docs/metodologia_y_referencias.md`: proveedor NVIDIA en el orden automático.
+- `docs/evidencia_verify.txt` regenerado; `make verify` pasa completo, auditoría incluida.
+
 ## 2026-11-29
 
 ### Agregado

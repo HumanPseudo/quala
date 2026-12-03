@@ -73,8 +73,23 @@ describe("CSV que intentan romper la carga", () => {
     expect((await analyze("csv_07_un_solo_mes.csv")).preview.valid).toBe(false);
   });
 
-  it("registro_id repetidos: se conserva la última fila y se avisa", async () => {
+  it("registro_id repetido: se conserva la última fila y se avisa", async () => {
     expect((await analyze("csv_11_ids_duplicados.csv")).quarantined.filter((d) => d.includes("duplicado"))).toHaveLength(2);
+  });
+
+  it("registro_id repetido con valores distintos: gana la última ocurrencia, no la primera", () => {
+    const row = (unidades: string, venta: string) => ({
+      registro_id: "R1", mes: "2026-01", marca: "Brío", region: "Norte", canal: "Tradicional",
+      punto_venta_id: "X", presentacion: "Familiar", unidades, venta_neta_cop: venta,
+    });
+    const { clean, report } = normalizeSales([row("1", "100"), row("2", "999")], {
+      allowedMonths: new Set(["2026-01", "2026-02"]),
+    });
+    expect(clean.map((item) => item.venta)).toEqual([999]);
+    expect(report.counts.A1).toBe(1);
+    expect(report.quarantined).toEqual([
+      expect.objectContaining({ registro_id: "R1", reason: "A1" }),
+    ]);
   });
 
   it("HTML en una celda se guarda como texto (la interfaz lo muestra con textContent)", async () => {
@@ -252,9 +267,13 @@ describe("verificador: frases falsas de la IA que no deben publicarse", () => {
 });
 
 describe("verificador: calificativos", () => {
-  // Visto con Gemini: «descenso moderado» para una caída de −30 %. Las palabras de magnitud no se revisan.
-  it.fails("DEBILIDAD: «leve» o «moderado» para una caída de 30 % no debe publicarse", async () => {
+  // Visto con Gemini: «descenso moderado» para una caída de −30 %. El código no calcula magnitudes verbales.
+  it("«leve» o «moderado» junto a un cambio no se publica", async () => {
     expect(await published("Caribe tuvo un descenso leve [F2].")).toBe(false);
+    expect(await published("La caída en Caribe fue moderada [F2].")).toBe(false);
+  });
+  it("un calificativo no pasa aunque la cifra sea correcta: «Caribe cayó 30,0 % de forma fuerte»", async () => {
+    expect(await published("Caribe cayó 30,0 % de forma fuerte [F2].")).toBe(false);
   });
 });
 

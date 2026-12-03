@@ -106,7 +106,9 @@ Todo se puede hacer con `make` (cada atajo llama al script npm equivalente, decl
 | `make build` | Build estático de Astro |
 | `make verify` | Datos + lint + tipos + pruebas + build + auditoría |
 
-Para comprobar la instalación antes de la demo: `make verify` debe terminar con 17 archivos de prueba, 190 pruebas aprobadas y 1 fallo esperado, y `found 0 vulnerabilities`. Si quedaron datos de pruebas anteriores en la D1 local, `make reset-db` la deja como al principio.
+Para comprobar la instalación antes de la demo: `make verify` debe terminar con 17 archivos de prueba, 194 pruebas aprobadas y `found 0 vulnerabilities`. Si quedaron datos de pruebas anteriores en la D1 local, `make reset-db` la deja como al principio.
+
+El `override` de `ws` en `package.json` mantiene la auditoría en cero: `wrangler` 4.169.0 fija `ws` 8.21.0, afectado por GHSA-37g9-w4hg-h9qr, y se usa 8.23.1, corregido y compatible. Ver [`docs/evidencia_verify.txt`](docs/evidencia_verify.txt).
 
 Evidencia: [`docs/evidencia_verify.txt`](docs/evidencia_verify.txt), [`docs/evidencia_consultas.md`](docs/evidencia_consultas.md) y [`ejemplos/RESPUESTAS.md`](ejemplos/RESPUESTAS.md).
 

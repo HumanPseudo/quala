@@ -2,7 +2,7 @@
 """Genera los datos de ventas derivados que consume el Worker Hono.
 
 Solo biblioteca estándar. Lee el CSV original y construye:
-- apps/api/src/data/sales.json: filas crudas del CSV (la limpieza A1–A9 se
+- apps/api/src/data/sales.json: filas crudas del CSV (la limpieza A1–A11 se
   aplica en el Worker, donde también se aplica a los CSV cargados).
 - apps/api/src/data/manifest.json: hash, filas, columnas, BOM y modelo local.
 

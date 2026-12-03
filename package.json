@@ -23,6 +23,9 @@
     "@biomejs/biome": "2.6.9",
     "concurrently": "10.0.7"
   },
+  "overrides": {
+    "ws": "8.23.1"
+  },
   "engines": {
     "node": ">=22.12.0"
   }

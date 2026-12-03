@@ -232,6 +232,21 @@ describe("endpoints HTTP", () => {
     expect(invalid.status).toBe(400);
   });
 
+  it("errores de /api/ask: dataset inexistente responde 400 y un proveedor caído 503", async () => {
+    const env = makeEnv(new StubD1());
+    const unknown = await post("/api/ask", { query: "¿Cuál región cayó más?", dataset_ids: ["ds_nope"] }, env);
+    expect(unknown.status).toBe(400);
+    const unknownBody = (await unknown.json()) as Record<string, unknown>;
+    expect(unknownBody).toMatchObject({ status: "error" });
+    expect(unknownBody).not.toHaveProperty("httpStatus");
+    expect(unknownBody).toHaveProperty("trace");
+    const down = await post("/api/ask", { query: "¿Cuál región cayó más?", llm_provider: "gemini" }, env);
+    expect(down.status).toBe(503);
+    const downBody = (await down.json()) as Record<string, unknown>;
+    expect(downBody).toMatchObject({ status: "error" });
+    expect(downBody).toHaveProperty("trace");
+  });
+
   it("valida solapes antes de guardar y permite cargar H2", async () => {
     const env = makeEnv(new StubD1());
     const overlap = await post(

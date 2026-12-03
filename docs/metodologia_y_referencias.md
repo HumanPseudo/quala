@@ -83,7 +83,7 @@ Para preguntas explicativas, `triangulate` arma una matriz de convergencia por t
 
 **Atribución.** El LLM cita `[F#]` en la síntesis e IDs de evidencia en cada hipótesis, como en la generación con citas de [Gao et al. (2023) — ALCE](#ref-alce). Una hipótesis sin fuente válida se descarta.
 
-**Revisión por oración.** Inspirada en RARR ([Gao et al., 2023](#ref-rarr)), pero determinista: en vez de abstenerse por una sola frase mala, el verificador elimina solo la oración no atribuible y registra el motivo. Los motivos son: cifra que no aparece en hechos ni en evidencia, causalidad afirmada, región que contradice el ranking o atribución falsa a una fuente («el reporte dice Sur» cuando dice Centro). Los descartes se muestran en la interfaz y en la traza.
+**Revisión por oración.** Inspirada en RARR ([Gao et al., 2023](#ref-rarr)), pero determinista: en vez de abstenerse por una sola frase mala, el verificador elimina solo la oración no atribuible y registra el motivo. Los motivos son: cifra que no aparece en hechos ni en evidencia, causalidad afirmada, calificativo de magnitud («leve», «fuerte») junto a un cambio, región que contradice el ranking o atribución falsa a una fuente («el reporte dice Sur» cuando dice Centro). Los descartes se muestran en la interfaz y en la traza.
 
 **Abstención.** Si tras el filtrado falla la estructura (IDs inexistentes, `calc_id` desconocido, falta el bloque de límites en una pregunta de confiabilidad), la API responde `abstain`. Es la opción de rechazo clásica ([Chow, 1970](#ref-chow)): mejor no responder que responder sin respaldo.
 
@@ -91,8 +91,8 @@ Para preguntas explicativas, `triangulate` arma una matriz de convergencia por t
 
 Se usa un solo modelo por consulta, para dos llamadas: intención y redacción.
 
-- `LLM_PROVIDER=auto`: Gemini 3.5 Flash-Lite (modalidad gratuita) si hay `GOOGLE_API_KEY`; si no hay clave o Gemini falla, Qwen2.5-3B-Instruct local con llama.cpp.
-- `local` o `gemini` fuerzan un proveedor.
+- `LLM_PROVIDER=auto`: Gemini 3.5 Flash-Lite (modalidad gratuita) si hay `GOOGLE_API_KEY`; después NVIDIA si hay `NVIDIA_API_KEY`; si ninguno está disponible o falla, Qwen2.5-3B-Instruct local con llama.cpp.
+- `local`, `gemini` o `nvidia` fuerzan un proveedor.
 - La clave solo vive en `apps/api/.dev.vars` (no versionado). Sin ningún proveedor disponible, la API responde `503` en vez de inventar.
 
 ## 10. Preguntas abiertas y períodos

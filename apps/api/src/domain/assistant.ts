@@ -13,11 +13,18 @@ import { BRAND_NAMES, deriveDimensions } from "./catalog";
 import { listDocuments, loadChunks, type DocumentEnv } from "./document_store";
 import { documentSubjectBrand, SOURCE_LABELS, sourceOf } from "./claims";
 import { securityReason } from "./documents";
-import { AmbiguousQuery } from "./errors";
+import { AmbiguousQuery, DataContractError } from "./errors";
 import { retrieveEvidence } from "./evidence";
 import { generateAnswer } from "./generate";
 import { cueIntents, extractIntent } from "./intent";
-import { createLlm, type LlmEnv, type LlmProviderChoice, modelIdFor, providerOrder } from "./llm";
+import {
+  createLlm,
+  type LlmEnv,
+  type LlmProviderChoice,
+  ProviderUnavailableError,
+  modelIdFor,
+  providerOrder,
+} from "./llm";
 import { calendarQuarters, planPeriods, type Window } from "./quarters";
 import { comparePeriods, describePeriod } from "./periods";
 import { normalizeSales } from "./quality";
@@ -74,6 +81,17 @@ export interface AskResponse {
   reasons: string[];
   evidence: EvidenceView[];
   trace: Trace;
+  /** Solo en `error`: código HTTP. La API lo usa y no lo envía en el cuerpo. */
+  httpStatus?: ErrorStatus;
+}
+
+export type ErrorStatus = 400 | 500 | 503;
+
+/** Entrada o datos no válidos → 400; proveedor de LLM caído → 503; resto → 500. */
+function errorStatus(error: unknown): ErrorStatus {
+  if (error instanceof ProviderUnavailableError) return 503;
+  if (error instanceof DataContractError) return 400;
+  return 500;
 }
 
 function newTrace(
@@ -435,6 +453,7 @@ export async function ask(
       reasons: trace.reasons,
       evidence: [],
       trace,
+      httpStatus: errorStatus(error),
     };
   }
 }

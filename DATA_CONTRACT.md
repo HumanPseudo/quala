@@ -40,7 +40,7 @@ Las filas en cuarentena se excluyen de los cálculos y se informan en `quality`.
 
 Solo estos IDs pueden aparecer como `calc_id` en una respuesta aprobada:
 
-`dataset_range`, `total`, `region_pct`, `region_abs`, `channel`, `presentation`, `monthly`, `monthly_region`, `decomposition`, `decline_share`, `inference_ci`, `quality`.
+`dataset_range`, `total`, `region_pct`, `region_abs`, `channel`, `presentation`, `monthly`, `monthly_region`, `quarterly`, `decomposition`, `decline_share`, `inference_ci`, `quality`.
 
 Fórmulas: `Δ = V_T2 − V_T1`; `Δ% = (V_T2 / V_T1 − 1) × 100`; `efecto volumen + efecto precio/mezcla = Δ`. `ranking.worstRegion` es la región con la variación porcentual más negativa; si todas son positivas, es la de menor variación y **no se llama caída**. `ranking.tiedWorst` reúne todas las regiones empatadas (diferencia < 0,005 pp) para nombrarlas juntas.
 
@@ -69,6 +69,7 @@ La conclusión y los hallazgos `F1…Fn` los escribe el código; el LLM aporta l
 5. es una hipótesis sin `evidence_id` válido;
 6. cita un fragmento que no menciona ni el tema ni la región de lo afirmado;
 7. presenta como coincidente una cifra que el sistema ya marcó como refutada.
+8. usa un calificativo de magnitud («leve», «fuerte», «moderado») junto a un cambio: el código no calcula magnitudes verbales.
 
 Reglas deterministas adicionales, derivadas del propio dataset y de la pregunta (no de respuestas fijas):
 
@@ -81,3 +82,5 @@ Reglas deterministas adicionales, derivadas del propio dataset y de la pregunta 
 - Una cifra documental de canal o formato se compara con la serie unificada (tolerancia 0,05 pp), no con una grafía suelta.
 
 Después, la respuesta se publica solo si: `answer_type` coincide con la intención, todo `calc_id` existe, todo `evidence_id` existe y no está bloqueado, y las preguntas de confiabilidad incluyen un bloque de límites. Si no, la API devuelve `status: "abstain"` (o `clarify` si falta una marca) con las razones en la traza.
+
+Códigos HTTP de `POST /api/ask`: `200` para `ok`, `abstain` y `clarify`; `400` si la entrada o los datos no son válidos (por ejemplo, un dataset inexistente); `503` si ningún proveedor de LLM responde; `500` para fallos internos, como una base de datos sin configurar. Los errores que produce `ask` incluyen la traza; los rechazos previos del esquema (por ejemplo, un JSON mal formado) responden `{ status, message }` sin traza.

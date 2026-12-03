@@ -1,5 +1,9 @@
-Evidencia de ejecución — 2026-11-29. Comando: npm run verify (salida íntegra, exit 0).
+Evidencia de ejecución — 2026-12-03. Comando: make verify (salida íntegra).
+Resultado: datos, lint, tipos, pruebas (17 archivos, 194 pruebas aprobadas), build y auditoría OK.
+Auditoría: 0 vulnerabilidades. Se fija ws 8.23.1 con un override en package.json para corregir
+GHSA-37g9-w4hg-h9qr, que afecta a la versión 8.21.0 que fija wrangler 4.169.0.
 
+npm run verify
 
 > quala-brio@0.1.0 verify
 > npm run prepare:data && npm run lint && npm run typecheck && npm test && npm run build && npm run audit
@@ -22,7 +26,7 @@ OK: 4 documentos, 98 fragmentos, 1 bloqueados
 > quala-brio@0.1.0 lint
 > biome lint
 
-Checked 49 files in 46ms. No fixes applied.
+Checked 53 files in 54ms. No fixes applied.
 
 > quala-brio@0.1.0 typecheck
 > npm run typecheck -w @quala/api && npm run typecheck -w @quala/web
@@ -35,9 +39,9 @@ Checked 49 files in 46ms. No fixes applied.
 > @quala/web@0.1.0 typecheck
 > astro check
 
-00:27:04 [types] Generated 55ms
-00:27:04 [check] Getting diagnostics for Astro files in /home/human/Dev/quala/apps/web...
-Result (5 files): 
+13:10:38 [types] Generated 65ms
+13:10:38 [check] Getting diagnostics for Astro files in /home/human/Dev/quala/apps/web...
+Result (7 files):
 - 0 errors
 - 0 warnings
 - 0 hints
@@ -54,10 +58,13 @@ Result (5 files):
  RUN  v5.1.2 /home/human/Dev/quala/apps/api
 
 
- Test Files  16 passed (16)
-      Tests  176 passed | 1 expected fail (177)
-   Start at  00:27:07
-   Duration  2.41s (tests 59%, import 37%, transform 3%, worker 1%)
+ Test Files  17 passed (17)
+      Tests  194 passed (194)
+   Start at  13:10:43
+   Duration  3.00s (tests 61%, import 35%, transform 3%, worker 1%)
+
+    Isolate  17 workers spawned · ~238ms startup each (spawn + environment, per file)
+             at least ~340ms faster with isolate: false — reuses workers across files instead of one per file
 
 
 > quala-brio@0.1.0 build
@@ -67,24 +74,25 @@ Result (5 files):
 > @quala/web@0.1.0 build
 > astro build
 
-00:27:10 [types] Generated 40ms
-00:27:10 [build] output: "static"
-00:27:10 [build] mode: "static"
-00:27:10 [build] directory: /home/human/Dev/quala/apps/web/dist/
-00:27:10 [build] Collecting build info...
-00:27:10 [build] ✓ Completed in 59ms.
-00:27:10 [build] Building static entrypoints...
-00:27:10 [vite] ✓ built in 183ms
-00:27:10 [vite] ✓ built in 40ms
-00:27:10 [build] Rearranging server assets...
+13:10:47 [types] Generated 52ms
+13:10:47 [build] output: "static"
+13:10:47 [build] mode: "static"
+13:10:47 [build] directory: /home/human/Dev/quala/apps/web/dist/
+13:10:47 [build] Collecting build info...
+13:10:47 [build] ✓ Completed in 75ms.
+13:10:47 [build] Building static entrypoints...
+13:10:47 [vite] ✓ built in 260ms
+13:10:47 [vite] ✓ built in 39ms
+13:10:47 [build] Rearranging server assets...
 
- generating static routes 
-00:27:10   ├─ /index.html (+10ms) 
-00:27:10 ✓ Completed in 22ms.
+ generating static routes
+13:10:47   ├─ /login/index.html (+24ms)
+13:10:47   ├─ /index.html (+3ms)
+13:10:47 ✓ Completed in 46ms.
 
-00:27:10 [build] ✓ Completed in 287ms.
-00:27:10 [build] 1 page(s) built in 349ms
-00:27:10 [build] Complete!
+13:10:47 [build] ✓ Completed in 405ms.
+13:10:47 [build] 2 page(s) built in 482ms
+13:10:47 [build] Complete!
 
 > quala-brio@0.1.0 audit
 > npm audit --audit-level=moderate

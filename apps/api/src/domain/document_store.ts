@@ -128,7 +128,7 @@ function assertCorpusCapacity(stored: number, incoming: number): void {
 }
 
 export async function addDocument(env: DocumentEnv, input: AddDocumentInput): Promise<AddDocumentResult> {
-  if (!env.DB) throw new DataContractError("DB no configurada; no se puede guardar el documento");
+  if (!env.DB) throw new Error("DB no configurada; no se puede guardar el documento");
   const ext = fileExtension(input.filename);
   if (!(SUPPORTED_EXTENSIONS as readonly string[]).includes(ext)) {
     throw new DataContractError(`Formato no soportado: .${ext}. Usa PDF, DOCX, MD o TXT.`);

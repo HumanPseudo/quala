@@ -239,7 +239,9 @@ const chain = app
     const { query, dataset_ids: datasetIds, document_ids: documentIds, llm_provider: llmProvider, context } = c.req.valid("json");
     const result = await ask(query, c.env, datasetIds, documentIds, context, llmProvider);
     console.log(JSON.stringify({ event: "ask", run_id: result.trace.run_id, trace: result.trace }));
-    return c.json(result, result.status === "error" ? 503 : 200);
+    if (result.status !== "error") return c.json(result, 200);
+    const { httpStatus, ...body } = result;
+    return c.json(body, httpStatus ?? 500);
   });
 
 app.notFound((c) => {

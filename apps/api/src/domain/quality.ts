@@ -171,22 +171,14 @@ export function normalizeSales(
       });
     }
 
-    // Un ID repetido es una corrección contable: manda la última fila.
+    // Un ID repetido es una corrección contable: manda la última fila. La
+    // primera ocurrencia sale del análisis y la nueva ocupa su lugar.
     const previous = byId.get(registroId);
     if (previous !== undefined) {
-      if (!flags.includes("A1")) {
-        flags.push("A1");
-        issues.push({
-          code: "A1",
-          registro_id: registroId,
-          detail: "registro_id duplicado; se conserva la última ocurrencia",
-        });
-        quarantined.push({
-          registro_id: registroId,
-          reason: "A1",
-          detail: "registro_id duplicado; se conserva la última ocurrencia",
-        });
-      }
+      const detail = "registro_id duplicado; se conserva la última ocurrencia";
+      issues.push({ code: "A1", registro_id: registroId, detail });
+      quarantined.push({ registro_id: registroId, reason: "A1", detail });
+      clean[previous] = candidate;
       continue;
     }
     byId.set(registroId, clean.length);

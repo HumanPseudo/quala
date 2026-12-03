@@ -155,7 +155,7 @@ export async function listDatasets(env: DatasetEnv): Promise<DatasetMeta[]> {
 
 export async function getDatasetRows(env: DatasetEnv, id: string): Promise<RawSale[]> {
   if (id === DEFAULT_DATASET_ID) return defaultRows;
-  if (!env.DB) throw new DataContractError(`Dataset ${id} no disponible sin base de datos`);
+  if (!env.DB) throw new Error(`Dataset ${id} no disponible sin base de datos`);
   const row = await env.DB.prepare("SELECT rows_json FROM datasets WHERE id = ?")
     .bind(id)
     .first<{ rows_json: string }>();
@@ -388,7 +388,7 @@ export async function addDataset(
     return { status: "duplicate", preview, dataset };
   }
   if (!preview.valid) return { status: "invalid", preview, dataset: null };
-  if (!env.DB) throw new DataContractError("DB no configurada; no se puede guardar el CSV");
+  if (!env.DB) throw new Error("DB no configurada; no se puede guardar el CSV");
 
   const parsed = parseCsv(csv);
   const normalizedRows = parsed.rows.map((row) => ({

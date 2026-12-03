@@ -32,6 +32,11 @@ const REGION_ASSERTION =
   /mayor ca[ií]da|m[aá]s afectad[ao]|se concentra|concentra|m[aá]s cay[oó]|peor desempeño|peor le fue|peor resultado|m[aá]s golpead[ao]|m[aá]s perdi[oó]|m[aá]s baj[oó]/i;
 const CONTRAST_MARKER =
   /contradice|contradicci[oó]n|refuta|discrepa|no coincide|no concuerda|afirma|considera|sostiene|señala|según|pero los datos|mientras que los datos/i;
+/** Calificativos de magnitud: el código no calcula «leve» ni «fuerte», así que no pueden afirmarse. */
+const MAGNITUDE_WORD =
+  /\b(leve|levemente|ligeras?|moderad[oa]s?|fuert[ea]s?|fuertemente|severas?|graves?|pronunciad[oa]s?|dr[aá]stic[oa]s?|marcad[oa]s?|profund[oa]s?|suaves?|notables?|significativ[oa]s?)\b/i;
+const CHANGE_NOUN =
+  /\b(descenso|ca[ií]da|baja|disminuci[oó]n|aumento|incremento|crecimiento|alza|retroceso|reducci[oó]n|variaci[oó]n)\b/i;
 
 export function normalizeNumberToken(raw: string): string | null {
   let token = raw.trim().replace(/^[−–]/, "-");
@@ -146,6 +151,9 @@ export function sentenceProblem(sentence: string, ctx: GroundingContext): string
   if (badNumbers.length > 0) return `cifra no verificable (${badNumbers.join(", ")})`;
   const percent = percentProblem(sentence, ctx);
   if (percent) return percent;
+  if (MAGNITUDE_WORD.test(sentence) && (CHANGE_NOUN.test(sentence) || DOWN.test(sentence) || UP.test(sentence))) {
+    return "calificativo de magnitud no calculado por el sistema";
+  }
 
   if (CAUSAL_PATTERN.test(sentence) && !HEDGE_PATTERN.test(sentence)) {
     return "afirma causalidad sin diseño causal";
